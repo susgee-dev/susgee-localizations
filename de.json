@@ -1868,6 +1868,10 @@
         "cft": {
             "usage": "<Nachricht>",
             "description": "Zeigt, was die Moderation mit einer Nachricht machen würde, ohne etwas zu tun"
+        },
+        "modstats": {
+            "usage": "[User]",
+            "description": "Zeigt die Mod-Aktionen eines Mods in diesem Channel der letzten 30 Tage"
         }
     },
     "whisper": {
@@ -2667,7 +2671,10 @@
             "testModeration": "Der Test ist fehlgeschlagen.",
             "loadModerationLog": "Das Log konnte nicht geladen werden.",
             "loadBlockedTerms": "Die Blocked Terms konnten nicht geladen werden.",
-            "blockedTerms": "Die Blocked Terms konnten nicht geändert werden."
+            "blockedTerms": "Die Blocked Terms konnten nicht geändert werden.",
+            "loadModStats": "Mod-Stats konnten nicht geladen werden.",
+            "exportModStats": "Der Export hat nicht geklappt.",
+            "undoModAction": "Das liess sich nicht rückgängig machen."
         },
         "dashboard": {
             "title": "Dashboard",
@@ -2684,13 +2691,15 @@
                 "notifications": "Benachrichtigungen",
                 "joinFirst": "Verfügbar, sobald Susgeebot diesem Channel beigetreten ist",
                 "audit": "Verlauf",
-                "moderation": "Moderation"
+                "moderation": "Moderation",
+                "modstats": "Mod-Stats"
             },
             "selector": {
                 "label": "Channel",
                 "you": "(Du)",
                 "adminAccess": "Admin-Zugriff",
-                "suspended": "gesperrt"
+                "suspended": "gesperrt",
+                "mod": "(Mod)"
             },
             "join": {
                 "title": "Susgeebot verbinden",
@@ -3161,6 +3170,12 @@
                             "replace": "Twitch Blocked Terms durch {count} eigene Phrasen ersetzt",
                             "remove": "{count} Twitch Blocked Terms gelöscht"
                         }
+                    },
+                    "modstats": {
+                        "undo": {
+                            "ban": "{user} über die Mod-Stats entbannt",
+                            "timeout": "Timeout von {user} über die Mod-Stats aufgehoben"
+                        }
                     }
                 }
             },
@@ -3494,6 +3509,102 @@
                         "score": "Verdächtig",
                         "follow": "Follow-Bot"
                     }
+                },
+                "readOnly": "Als Mod siehst du hier alles, ändern kann es nur der Streamer oder ein Ambassador. Den Tester kannst du benutzen."
+            },
+            "metaModStats": "Mod-Stats von {name}",
+            "modstats": {
+                "denied": "Susgeebot sieht in diesem Channel keine Mod-Aktionen. Er braucht Mod-Rechte, danach füllt sich die Seite von selbst.",
+                "range": "Letzte {days|plural(one|Tag, other|Tage)}",
+                "empty": "Noch keine Mod-Aktionen in diesem Zeitraum.",
+                "retention": "Mod-Aktionen bleiben {days} Tage, der Text gelöschter Nachrichten {messages} Tage. Von Usern, die sich bei den Logs abgemeldet haben, speichert Susgeebot keinen Text.",
+                "overview": {
+                    "title": "Übersicht",
+                    "description": "Was im Chat moderiert wurde, von Mods und von Susgeebot.",
+                    "total": "Aktionen",
+                    "bans": "Bans",
+                    "timeouts": "Timeouts",
+                    "deletes": "Gelöscht",
+                    "warns": "Verwarnungen",
+                    "bucket": "{date}: {total|plural(one|Aktion, other|Aktionen)}, {bans|plural(one|Ban, other|Bans)}, {timeouts|plural(one|Timeout, other|Timeouts)}, {deletes} gelöscht"
+                },
+                "leaderboard": {
+                    "title": "Rangliste",
+                    "description": "Wer wie viel moderiert hat. Ein Klick filtert das Log auf diesen Mod.",
+                    "split": "{bans|plural(one|Ban, other|Bans)} · {timeouts|plural(one|Timeout, other|Timeouts)} · {deletes} gelöscht · {warns|plural(one|Verwarnung, other|Verwarnungen)}"
+                },
+                "log": {
+                    "title": "Log",
+                    "description": "Jede Mod-Aktion im gewählten Zeitraum. Gelöschte Nachrichten stehen {days} Tage mit Text drin.",
+                    "search": "Suche nach User, Mod oder Grund",
+                    "group": "Art",
+                    "apply": "Suchen",
+                    "export": "CSV exportieren",
+                    "more": "Ältere laden",
+                    "by": "von {moderator}",
+                    "onlyMod": "nur dieser Mod",
+                    "moderatorFilter": "Mod: {moderator} ×",
+                    "unban": "Entbannen",
+                    "untimeout": "Timeout aufheben",
+                    "undone": "Aufgehoben"
+                },
+                "groups": {
+                    "all": "Alle",
+                    "bans": "Bans",
+                    "timeouts": "Timeouts",
+                    "deletes": "Gelöschte Nachrichten",
+                    "warns": "Verwarnungen",
+                    "roles": "Mods und VIPs",
+                    "chat": "Chat-Modi",
+                    "terms": "Begriffe",
+                    "other": "Sonstiges"
+                },
+                "streams": {
+                    "title": "Pro Stream",
+                    "description": "Die letzten Streams mit ihren Mod-Aktionen. Aufklappen zeigt, was passiert ist.",
+                    "empty": "Noch keine Streams erfasst. Ab dem nächsten Stream stehen sie hier.",
+                    "live": "läuft gerade",
+                    "hours": "{hours} h",
+                    "summary": "{total|plural(one|Aktion, other|Aktionen)} · {bans|plural(one|Ban, other|Bans)} · {timeouts|plural(one|Timeout, other|Timeouts)} · {deletes} gelöscht",
+                    "topMod": "Am meisten moderiert hat {login}.",
+                    "quiet": "Ein ruhiger Stream, keine Mod-Aktionen.",
+                    "truncated": "Es gibt mehr, das ganze Log findest du oben."
+                },
+                "rules": {
+                    "phrase": "Gesperrte Phrase",
+                    "keyword": "Keyword",
+                    "automod": "AutoMod"
+                },
+                "actions": {
+                    "ban": "Ban",
+                    "unban": "Unban",
+                    "timeout": "Timeout",
+                    "untimeout": "Timeout aufgehoben",
+                    "delete": "Nachricht gelöscht",
+                    "clear": "Chat geleert",
+                    "warn": "Verwarnung",
+                    "mod": "Mod vergeben",
+                    "unmod": "Mod entzogen",
+                    "vip": "VIP vergeben",
+                    "unvip": "VIP entzogen",
+                    "raid": "Raid",
+                    "unraid": "Raid abgebrochen",
+                    "emoteonly": "Nur Emotes an",
+                    "emoteonlyoff": "Nur Emotes aus",
+                    "followers": "Nur Follower an",
+                    "followersoff": "Nur Follower aus",
+                    "slow": "Slow Mode an",
+                    "slowoff": "Slow Mode aus",
+                    "subscribers": "Nur Subs an",
+                    "subscribersoff": "Nur Subs aus",
+                    "uniquechat": "Unique Chat an",
+                    "uniquechatoff": "Unique Chat aus",
+                    "add_blocked_term": "Begriff gesperrt",
+                    "add_permitted_term": "Begriff erlaubt",
+                    "remove_blocked_term": "Sperre aufgehoben",
+                    "remove_permitted_term": "Erlaubnis entfernt",
+                    "approve_unban_request": "Entbannung angenommen",
+                    "deny_unban_request": "Entbannung abgelehnt"
                 }
             }
         },
@@ -3953,6 +4064,19 @@
                     "action": "Unbekannte Aktion.",
                     "ids": "Ungültige Auswahl."
                 }
+            },
+            "modstats": {
+                "days": "Diesen Zeitraum gibt es nicht.",
+                "group": "Diese Art von Aktion gibt es nicht.",
+                "query": "Die Suche ist zu lang.",
+                "range": "Der Zeitraum ist ungültig.",
+                "undo": {
+                    "user": "Zu dieser Aktion fehlt der User.",
+                    "action": "Nur Bans und Timeouts lassen sich rückgängig machen.",
+                    "notActive": "Der User ist gerade weder gebannt noch im Timeout.",
+                    "denied": "Susgeebot darf das in diesem Channel nicht, er braucht Mod-Rechte.",
+                    "failed": "Twitch hat das nicht angenommen. Versuch es später nochmal."
+                }
             }
         },
         "admin": {
@@ -4346,5 +4470,9 @@
             "score": "Verdacht auf Spam-Bot ({total} Punkte)",
             "follow": "Follow-Bot"
         }
+    },
+    "modstats": {
+        "summary": "{user} hat in den letzten {days} Tagen {total|plural(one|Mod-Aktion, other|Mod-Aktionen)} gemacht: {bans|plural(one|Ban, other|Bans)}, {timeouts|plural(one|Timeout, other|Timeouts)}, {deletes|plural(one|gelöschte Nachricht, other|gelöschte Nachrichten)}, {warns|plural(one|Verwarnung, other|Verwarnungen)}",
+        "none": "{user} hat in den letzten {days} Tagen keine Mod-Aktionen gemacht"
     }
 }
