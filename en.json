@@ -1840,6 +1840,34 @@
                 "modluck": "Tickets for mods (1 to 10)",
                 "subonly": "Only subs can enter"
             }
+        },
+        "permit": {
+            "usage": "<user> [seconds]",
+            "description": "Lets a user past the filters for a moment, e.g. for a link"
+        },
+        "immune": {
+            "usage": "[list | add | remove] <user>",
+            "description": "Exempts a user from moderation entirely"
+        },
+        "resetescalation": {
+            "usage": "<user>",
+            "description": "Resets the timeout escalation for a user"
+        },
+        "nuke": {
+            "usage": "<phrase | /regex/> [-r <duration>] [lookback] [timeout | timeout:<duration> | delete | ban]",
+            "description": "Punishes everyone who recently wrote the phrase. With -r also new messages"
+        },
+        "undonuke": {
+            "usage": "<id>",
+            "description": "Lifts the timeouts and bans of a nuke"
+        },
+        "clearnuke": {
+            "usage": "[id]",
+            "description": "Stops running nukes"
+        },
+        "cft": {
+            "usage": "<message>",
+            "description": "Shows what moderation would do with a message without doing anything"
         }
     },
     "whisper": {
@@ -2628,7 +2656,18 @@
             "loadGiveaways": "The giveaways could not be loaded.",
             "startGiveaway": "The giveaway could not be started.",
             "giveawayAction": "The giveaway could not be updated.",
-            "giveawayTicket": "The live connection could not be established."
+            "giveawayTicket": "The live connection could not be established.",
+            "saveModeration": "Moderation could not be saved.",
+            "addModerationPhrase": "The phrase could not be added.",
+            "removeModerationPhrase": "The phrase could not be removed.",
+            "saveKeyword": "The keyword could not be saved.",
+            "deleteKeyword": "The keyword could not be deleted.",
+            "addModerationImmune": "The user could not be exempted.",
+            "removeModerationImmune": "The user could not be removed.",
+            "testModeration": "The test failed.",
+            "loadModerationLog": "The log could not be loaded.",
+            "loadBlockedTerms": "The blocked terms could not be loaded.",
+            "blockedTerms": "The blocked terms could not be changed."
         },
         "dashboard": {
             "title": "Dashboard",
@@ -2644,7 +2683,8 @@
                 "alerts": "Events",
                 "notifications": "Notifications",
                 "joinFirst": "Available once Susgeebot has joined this channel",
-                "audit": "History"
+                "audit": "History",
+                "moderation": "Moderation"
             },
             "selector": {
                 "label": "Channel",
@@ -2984,7 +3024,8 @@
                     "commands": "Commands",
                     "alerts": "Events",
                     "notifications": "Notifications",
-                    "settings": "Settings"
+                    "settings": "Settings",
+                    "moderation": "Moderation"
                 },
                 "persons": "Everyone",
                 "bot": "Susgeebot",
@@ -3010,7 +3051,9 @@
                     "messages": "Messages",
                     "minutes": "Interval",
                     "minLines": "Minimum messages",
-                    "rewards": "Rewards"
+                    "rewards": "Rewards",
+                    "automod": "Check AutoMod too",
+                    "escalation": "Escalation"
                 },
                 "values": {
                     "on": "on",
@@ -3092,6 +3135,32 @@
                         "reroll": "Rerolled {replaced} for {keyword}: {winners}",
                         "end": "Ended giveaway {keyword} ({entries} entrants)",
                         "cancel": "Cancelled giveaway {keyword} ({entries} entrants)"
+                    },
+                    "moderation": {
+                        "settings": "Moderation changed: {changes}",
+                        "settingsSaved": "Moderation saved",
+                        "settingsFilters": "filters {filters}",
+                        "settingsLinks": "allowed domains",
+                        "settingsProtection": "bot protection",
+                        "phrase": {
+                            "add": "Blocked phrase {phrase}",
+                            "remove": "Unblocked phrase {phrase}"
+                        },
+                        "keyword": {
+                            "create": "Created keyword {name}",
+                            "update": "Changed keyword {name}",
+                            "delete": "Deleted keyword {name}"
+                        },
+                        "immune": {
+                            "add": "Exempted {user} from moderation",
+                            "remove": "{user} is moderated again"
+                        },
+                        "blockedTerms": {
+                            "add": "Added {count} Twitch blocked terms",
+                            "copy": "Copied {count} Twitch blocked terms into the phrases",
+                            "replace": "Replaced Twitch blocked terms with {count} own phrases",
+                            "remove": "Deleted {count} Twitch blocked terms"
+                        }
                     }
                 }
             },
@@ -3217,6 +3286,215 @@
                 "draw": "Draw",
                 "history": "Recent giveaways",
                 "historyEntries": "{count} entrant(s)"
+            },
+            "metaModeration": "Moderation for {name}",
+            "moderation": {
+                "title": "Moderation",
+                "description": "Susgeebot deletes, warns, times out or bans by your rules. Mods, the broadcaster, ambassadors and exempt users are never affected.",
+                "enabled": "Moderation on",
+                "enabledHint": "Off means filters, phrases, keywords and bot protection rest. Nukes and commands still work.",
+                "escalation": "Escalation",
+                "escalationOff": "Off",
+                "escalationFactor": "×{factor} per repeat",
+                "automod": "Check AutoMod too",
+                "denied": "Twitch refused this. Susgeebot is missing a permission for it.",
+                "immune": "Exempt users",
+                "immuneLogin": "Username",
+                "removeImmune": "Remove {login}",
+                "action": "Action",
+                "duration": "Duration (seconds)",
+                "level": "Level",
+                "audience": "Applies to",
+                "reason": "Reason",
+                "reasonPlaceholder": "Empty means the default reason",
+                "hints": {
+                    "escalation": "Breaking the same rule again within 24 hours gets a longer timeout.",
+                    "automod": "Messages held by AutoMod also run through your rules. If one matches, Susgeebot denies the message.",
+                    "immune": "Susgeebot never moderates these users. In chat this works with immune add."
+                },
+                "actions": {
+                    "none": "Reply only",
+                    "delete": "Delete",
+                    "timeout": "Timeout",
+                    "ban": "Ban",
+                    "warn": "Warn"
+                },
+                "levels": {
+                    "loose": "Loose",
+                    "normal": "Normal",
+                    "strict": "Strict"
+                },
+                "audiences": {
+                    "viewers": "Viewers",
+                    "subs": "Viewers and subs",
+                    "vips": "Viewers, subs and VIPs",
+                    "everyone": "Everyone"
+                },
+                "tiers": {
+                    "viewer": "Viewer",
+                    "sub": "Sub",
+                    "vip": "VIP",
+                    "mod": "Mod"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "description": "Spam filters with three levels. Each filter has its own action and audience.",
+                    "edit": "Edit {name}",
+                    "summary": "{level}, {action}, {audience}",
+                    "allow": "Allowed domains",
+                    "allowHint": "Links to these domains and their subdomains are always allowed.",
+                    "footnote": "With permit a user may pass the filters for a moment.",
+                    "names": {
+                        "caps": "Caps",
+                        "symbols": "Symbols",
+                        "links": "Links",
+                        "repetition": "Repetition",
+                        "mentions": "Mass mentions",
+                        "ascii": "ASCII art",
+                        "zalgo": "Zalgo",
+                        "longwords": "Long words",
+                        "length": "Long messages",
+                        "copypasta": "Copypasta",
+                        "selfpromo": "Self-promotion"
+                    },
+                    "hints": {
+                        "caps": "Messages made almost entirely of capital letters.",
+                        "symbols": "Messages made mostly of special characters.",
+                        "links": "Links except to allowed domains. Strict also catches “site dot com”.",
+                        "repetition": "The same word or character many times in a row.",
+                        "mentions": "Many @mentions in one message.",
+                        "ascii": "Pictures made of braille and block characters.",
+                        "zalgo": "Text with stacked accents.",
+                        "longwords": "Single, very long words without spaces.",
+                        "length": "Very long messages.",
+                        "copypasta": "Sending the same message several times within an hour.",
+                        "selfpromo": "Phrases like “follow my channel” or “f4f”."
+                    }
+                },
+                "phrases": {
+                    "title": "Blocked phrases",
+                    "description": "Words and sentences that may not appear in chat. Lookalikes, fancy fonts and invisible characters are removed first.",
+                    "phrase": "Phrase",
+                    "type": "Type",
+                    "types": {
+                        "word": "Word",
+                        "exact": "Whole message",
+                        "regex": "Regex"
+                    },
+                    "hints": {
+                        "word": "Also catches stretched and spaced spellings like “n i i c e”.",
+                        "exact": "Only if the whole message is exactly this.",
+                        "regex": "Without slashes. Case does not matter."
+                    },
+                    "expiry": "Expires",
+                    "expiries": {
+                        "never": "Never",
+                        "hour": "After 1 hour",
+                        "day": "After 1 day",
+                        "week": "After 7 days",
+                        "month": "After 30 days"
+                    },
+                    "add": "Add phrase",
+                    "duplicate": "This phrase already exists.",
+                    "empty": "No blocked phrases yet.",
+                    "until": "until {date}",
+                    "remove": "Remove {phrase}",
+                    "footnote": "Phrases apply to everyone except mods and exempt users.",
+                    "search": "Search phrases"
+                },
+                "blockedTerms": {
+                    "title": "Twitch blocked terms",
+                    "description": "The list Twitch filters itself. You can copy it into your phrases or replace it with your phrases.",
+                    "load": "Load",
+                    "empty": "Twitch has no blocked terms for this channel.",
+                    "remove": "Remove {term}",
+                    "term": "Term",
+                    "copy": "Copy into my phrases",
+                    "replace": "Replace with my phrases",
+                    "clear": "Delete all",
+                    "done": {
+                        "copy": "{added} terms added as phrases.",
+                        "replace": "{removed} removed, {added} added.",
+                        "clear": "{removed} terms deleted."
+                    }
+                },
+                "keywords": {
+                    "title": "Keywords",
+                    "description": "When all phrases of a keyword are in a message, Susgeebot replies, acts or both.",
+                    "add": "Add keyword",
+                    "empty": "No keywords yet.",
+                    "enable": "Enable {name}",
+                    "edit": "Edit {name}",
+                    "delete": "Delete {name}",
+                    "editTitle": "Edit {name}",
+                    "name": "Name",
+                    "phrase": "Phrase {number}",
+                    "removePhrase": "Remove phrase",
+                    "addPhrase": "Another phrase",
+                    "response": "Response",
+                    "cooldown": "Cooldown (seconds)",
+                    "replies": "replies",
+                    "hints": {
+                        "phrases": "All phrases must appear.",
+                        "response": "Empty means no reply. {user} is the name of the user.",
+                        "cooldown": "Susgeebot does not reply again for this long."
+                    }
+                },
+                "protection": {
+                    "title": "Bot protection",
+                    "description": "Detects spam bots by their first message and by fresh follows.",
+                    "enabled": "Bot protection on",
+                    "obvious": "Ban obvious spam bots",
+                    "followBan": "Ban follow bots",
+                    "score": "Points for suspicious users",
+                    "threshold": "Act from",
+                    "hints": {
+                        "obvious": "Typical spam texts like “cheap viewers on …”. Accounts younger than 30 days are banned, older ones get two points.",
+                        "followBan": "Anyone following with an account younger than 15 minutes is banned.",
+                        "threshold": "Checked on the first message of viewers without sub or VIP."
+                    },
+                    "points": {
+                        "young": "Account younger than 30 days",
+                        "noFollow": "Not following",
+                        "first": "First message in the channel",
+                        "avatar": "Default avatar",
+                        "bio": "No bio",
+                        "color": "No chat color",
+                        "name": "Name looks generated",
+                        "count": "{count} points"
+                    }
+                },
+                "tester": {
+                    "title": "Tester",
+                    "description": "Checks a message against all rules without anything happening. In chat this works with cft.",
+                    "message": "Message",
+                    "run": "Test",
+                    "nothing": "nothing",
+                    "disabled": "Moderation is off, nothing would happen in chat right now.",
+                    "replies": "replies with {names}",
+                    "obvious": "Looks like a spam bot. With bot protection an account under 30 days is banned."
+                },
+                "log": {
+                    "title": "Log",
+                    "description": "What Susgeebot did recently.",
+                    "empty": "No entries yet.",
+                    "failed": "failed",
+                    "more": "Load older",
+                    "retention": "Entries are kept for 30 days.",
+                    "sources": {
+                        "filter": "Filter",
+                        "phrase": "Blocked phrase",
+                        "keyword": "Keyword",
+                        "nuke": "Nuke",
+                        "protection": "Bot protection",
+                        "automod": "AutoMod"
+                    },
+                    "protection": {
+                        "obvious": "Spam bot",
+                        "score": "Suspicious",
+                        "follow": "Follow bot"
+                    }
+                }
             }
         },
         "settings": {
@@ -3615,6 +3893,66 @@
                 "noEntries": "There are no entrants to draw from.",
                 "noWinner": "There is no such winner.",
                 "busy": "A draw is in progress, wait a moment."
+            },
+            "moderation": {
+                "escalation": {
+                    "invalid": "Invalid escalation factor."
+                },
+                "links": {
+                    "invalid": "One of the allowed domains is invalid, or there are too many."
+                },
+                "filter": {
+                    "unknown": "Unknown filter {name}.",
+                    "level": "Invalid level for {name}.",
+                    "audience": "Invalid audience for {name}."
+                },
+                "action": {
+                    "invalid": "Invalid action."
+                },
+                "duration": {
+                    "invalid": "The duration is invalid, at most 14 days."
+                },
+                "reason": {
+                    "invalid": "The reason is too long."
+                },
+                "protection": {
+                    "threshold": "The threshold must be between 2 and 7 points."
+                },
+                "phrase": {
+                    "type": "Unknown phrase type.",
+                    "invalid": "The phrase is empty or too long.",
+                    "regex": "The regex is invalid.",
+                    "expiry": "Invalid expiry.",
+                    "limit": "At most {limit} phrases per channel.",
+                    "ids": "Invalid selection."
+                },
+                "keyword": {
+                    "name": "The name is missing or too long.",
+                    "phrases": "A keyword needs 1 to 10 phrases.",
+                    "response": "The response is too long.",
+                    "empty": "A keyword needs a response or an action.",
+                    "cooldown": "Invalid cooldown, at most 24 hours.",
+                    "audience": "Invalid audience.",
+                    "notFound": "This keyword no longer exists.",
+                    "limit": "At most {limit} keywords per channel."
+                },
+                "immune": {
+                    "login": "Enter a username.",
+                    "notFound": "There is no Twitch user called “{login}”."
+                },
+                "test": {
+                    "text": "The message must be 1 to 500 characters long."
+                },
+                "log": {
+                    "cursor": "Invalid page."
+                },
+                "blockedTerms": {
+                    "failed": "Twitch did not return the blocked terms. Is Susgeebot missing a permission?",
+                    "invalid": "A term needs 2 to 500 characters.",
+                    "empty": "You have no phrases yet that Susgeebot could send to Twitch.",
+                    "action": "Unknown action.",
+                    "ids": "Invalid selection."
+                }
             }
         },
         "admin": {
@@ -3921,6 +4259,92 @@
             "noEntries": "There are no entrants to draw from.",
             "noWinner": "There is no such winner.",
             "busy": "A draw is in progress, wait a moment."
+        }
+    },
+    "moderation": {
+        "inactive": "This only works while Susgeebot is a mod in this channel.",
+        "permit": {
+            "done": "{user} may post links and such for {seconds} seconds."
+        },
+        "immune": {
+            "added": "{user} is now exempt from moderation.",
+            "removed": "{user} is moderated again.",
+            "list": "Exempt: {users}",
+            "none": "Nobody is exempt."
+        },
+        "escalation": {
+            "reset": "Escalation reset for {user} ({count} rules)."
+        },
+        "nuke": {
+            "done": "Nuke #{id}: {users} users, {messages} messages.",
+            "running": "Nuke #{id}: {users} users, {messages} messages. Keeps going for {repeat} seconds, stop it with clearnuke.",
+            "undone": "Nuke #{id} undone: {lifted} of {users} users released.",
+            "cleared": "Stopped: {ids}",
+            "noneRunning": "No nuke is running.",
+            "lookback": "You can look back at most {max} seconds.",
+            "repeat": "-r can run for at most {max} seconds."
+        },
+        "errors": {
+            "phrase": {
+                "type": "Unknown phrase type.",
+                "invalid": "The phrase is empty or too long.",
+                "regex": "The regex is invalid."
+            },
+            "nuke": {
+                "notFound": "Nuke #{id} does not exist or is older than 24 hours.",
+                "deleteOnly": "Nuke #{id} only deleted messages, that cannot be undone."
+            }
+        },
+        "test": {
+            "disabled": "Moderation is off",
+            "obvious": "looks like a spam bot"
+        },
+        "tiers": {
+            "viewer": "Viewer",
+            "sub": "Sub",
+            "vip": "VIP",
+            "mod": "Mod"
+        },
+        "actions": {
+            "none": "nothing",
+            "delete": "delete",
+            "timeout": "timeout",
+            "ban": "ban",
+            "warn": "warning"
+        },
+        "filters": {
+            "caps": "Caps",
+            "symbols": "Symbols",
+            "links": "Links",
+            "repetition": "Repetition",
+            "mentions": "Mass mentions",
+            "ascii": "ASCII art",
+            "zalgo": "Zalgo",
+            "longwords": "Long words",
+            "length": "Long messages",
+            "copypasta": "Copypasta",
+            "selfpromo": "Self-promotion"
+        },
+        "reasons": {
+            "caps": "Too many capital letters",
+            "symbols": "Too many symbols",
+            "links": "Links are not allowed here",
+            "repetition": "Too much repetition",
+            "mentions": "Too many mentions",
+            "ascii": "ASCII art",
+            "zalgo": "Zalgo text",
+            "longwords": "Words too long",
+            "length": "Message too long",
+            "copypasta": "Same message too often",
+            "selfpromo": "Self-promotion",
+            "phrase": "Blocked phrase",
+            "keyword": "Keyword",
+            "nuke": "Nuke",
+            "protection": "Bot protection",
+            "automod": "AutoMod",
+            "obvious": "Spam bot",
+            "score": "Suspected spam bot ({total} points)",
+            "follow": "Follow bot"
         }
     }
 }
