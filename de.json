@@ -565,7 +565,8 @@
         "cooldown": "Cooldown: {cooldown}s",
         "everyone": "alle",
         "usage": "Benutzung: {usage|include}",
-        "category": "Kategorie {category} • {count} Commands • {link}"
+        "category": "Kategorie {category} • {count} Commands • {link}",
+        "flags": "flags: {flags}"
     },
     "hug": {
         "bot": "MrDestructoid // 🤗",
@@ -741,6 +742,11 @@
         "paste": {
             "header": "Aktive Benachrichtigungen in {channel}",
             "ping": "ping: {users}"
+        },
+        "in": {
+            "notJoined": "Susgeebot ist nicht in {channel}",
+            "noAccess": "Du bist in {channel} kein Mod",
+            "where": "in {channel}"
         }
     },
     "optOut": {
@@ -1466,7 +1472,10 @@
         },
         "notify": {
             "description": "Abonniere Benachrichtigungen für verschiedene Ereignisse",
-            "usage": "<Typ> (<Channel>)"
+            "usage": "<Typ> (<Channel>)",
+            "flags": {
+                "in": "Ändert die Benachrichtigungen eines anderen Channels, in dem du Mod bist"
+            }
         },
         "notifications": {
             "description": "Zeigt, welche Benachrichtigungen in diesem Channel aktiv sind"
@@ -1477,7 +1486,10 @@
         },
         "unnotify": {
             "description": "Deaktiviert eine Benachrichtigung für diesen Channel",
-            "usage": "<Typ> (<Channel>)"
+            "usage": "<Typ> (<Channel>)",
+            "flags": {
+                "in": "Ändert die Benachrichtigungen eines anderen Channels, in dem du Mod bist"
+            }
         },
         "optOut": {
             "description": "Schliesst dich als Ziel von einem oder allen Commands aus",
@@ -1908,7 +1920,8 @@
                 "notFoundMessage": "Es gibt keinen Command mit diesem Namen.",
                 "aliases": "Aliase",
                 "permission": "Berechtigung",
-                "cooldown": "Cooldown"
+                "cooldown": "Cooldown",
+                "flags": "Flags"
             },
             "bans": {
                 "description": "Suche Bans nach Channel und/oder User",
@@ -3429,5 +3442,14 @@
     "autopresence": {
         "disabled": "susgeeOK Auto presence deaktiviert",
         "enabled": "susgeeOK Auto presence aktiviert"
+    },
+    "flags": {
+        "invalid": "{flag}: \"{value}\" ist kein gültiger Wert, erwartet wird {type}",
+        "types": {
+            "string": "ein Text",
+            "number": "eine Zahl",
+            "boolean": "true oder false",
+            "channel": "ein Channel-Name"
+        }
     }
 }

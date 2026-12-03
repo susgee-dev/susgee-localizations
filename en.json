@@ -565,7 +565,8 @@
         "cooldown": "cooldown: {cooldown}s",
         "everyone": "everyone",
         "usage": "usage: {usage|include}",
-        "category": "category {category} • {count} commands • {link}"
+        "category": "category {category} • {count} commands • {link}",
+        "flags": "flags: {flags}"
     },
     "hug": {
         "bot": "MrDestructoid // 🤗",
@@ -741,6 +742,11 @@
         "paste": {
             "header": "Active notifications in {channel}",
             "ping": "ping: {users}"
+        },
+        "in": {
+            "notJoined": "Susgeebot is not in {channel}",
+            "noAccess": "You are not a mod in {channel}",
+            "where": "in {channel}"
         }
     },
     "optOut": {
@@ -1463,7 +1469,10 @@
         },
         "notify": {
             "description": "Subscribe to notifications for various events",
-            "usage": "<type> (<channel>)"
+            "usage": "<type> (<channel>)",
+            "flags": {
+                "in": "Changes the notifications of another channel where you are a mod"
+            }
         },
         "notifications": {
             "description": "Shows which notifications are active in this channel"
@@ -1474,7 +1483,10 @@
         },
         "unnotify": {
             "description": "Disables a notification for this channel",
-            "usage": "<type> (<channel>)"
+            "usage": "<type> (<channel>)",
+            "flags": {
+                "in": "Changes the notifications of another channel where you are a mod"
+            }
         },
         "nextBirthday": {
             "description": "displays the upcoming birthdays"
@@ -1908,7 +1920,8 @@
                 "notFoundMessage": "Could not find a command with that name.",
                 "aliases": "Aliases",
                 "permission": "Permission",
-                "cooldown": "Cooldown"
+                "cooldown": "Cooldown",
+                "flags": "Flags"
             },
             "bans": {
                 "description": "Search for bans by channel and/or user",
@@ -3429,5 +3442,14 @@
     "autopresence": {
         "disabled": "susgeeOK Auto presence disabled",
         "enabled": "susgeeOK Auto presence enabled"
+    },
+    "flags": {
+        "invalid": "{flag}: \"{value}\" is not a valid value, expected {type}",
+        "types": {
+            "string": "text",
+            "number": "a number",
+            "boolean": "true or false",
+            "channel": "a channel name"
+        }
     }
 }
