@@ -904,7 +904,15 @@
         "resub": "$(user) hat den $(tier) Sub erneuert - insgesamt schon $(months) Monat(e) dabei sheCrazy",
         "gift": "$(user) verschenkt $(count) Sub(s)!! sheCrazy insgesamt $(total) Sub(s) verschenkt!",
         "raid": "$(user) raidet mit $(viewers) Zuschauer(n) sheCrazy",
-        "bits": "$(user) hat $(bits) Bits gecheert, danke sheCrazy"
+        "bits": "$(user) hat $(bits) Bits gecheert, danke sheCrazy",
+        "follow": "Danke für den Follow, $(users) sheCrazy",
+        "followMore": "und {count} weitere",
+        "shoutout": "$(user) hat uns einen Shoutout gegeben, danke sheCrazy",
+        "charity": "$(user) hat $(amount) an $(charity) gespendet sheCrazy",
+        "hypetrain": "Hype Train gestartet! sheCrazy",
+        "hypetrainend": "Der Hype Train ist vorbei, erreicht: Level $(level) sheCrazy",
+        "redemption": "$(user) hat $(reward) eingelöst",
+        "adbreak": "Werbepause für $(duration), gleich gehts weiter"
     },
     "subinfo": {
         "noEntries": "Im Channel {channel|antiPing} wurden {delta|include} keine Subs verteilt",
@@ -1813,6 +1821,25 @@
                 "lines": "Wie viele Chat-Nachrichten seit dem letzten Post nötig sind",
                 "live": "Wann der Timer postet: always, online oder offline"
             }
+        },
+        "giveaway": {
+            "description": "Giveaways im Chat: Teilnahme per Keyword, Ziehung mit Abholzeit und mehr Losen für Subs, VIPs und Mods",
+            "usage": "[start | stop | draw | reroll | end | cancel | info] <Keyword>",
+            "usages": {
+                "start": "<Keyword> [duration:5m] [winners:<Anzahl>] [claim:<Sekunden>] [followage:7d] [accountage:30d] [subluck:<Lose>] [vipluck:<Lose>] [modluck:<Lose>] [subonly:true]",
+                "draw": "[Anzahl]"
+            },
+            "flags": {
+                "duration": "Wie lange die Teilnahme offen ist, z. B. 5m oder 1h",
+                "winners": "Wie viele Gewinner gezogen werden",
+                "claim": "In wie vielen Sekunden sich Gewinner im Chat melden müssen",
+                "followage": "Wie lange Teilnehmer mindestens folgen müssen, z. B. 7d (0 = nur folgen)",
+                "accountage": "Wie alt der Account mindestens sein muss, z. B. 30d",
+                "subluck": "Lose für Subs (1 bis 10)",
+                "vipluck": "Lose für VIPs (1 bis 10)",
+                "modluck": "Lose für Mods (1 bis 10)",
+                "subonly": "Nur Subs dürfen mitmachen"
+            }
         }
     },
     "whisper": {
@@ -2596,7 +2623,12 @@
             "lookupSevenTvEmotes": "7TV-Emotes konnten nicht gesucht werden.",
             "searchCategories": "Die Kategorien konnten nicht gesucht werden.",
             "previewImport": "Die Commands konnten nicht geladen werden.",
-            "runImport": "Der Import ist fehlgeschlagen."
+            "runImport": "Der Import ist fehlgeschlagen.",
+            "loadRewards": "Die Belohnungen konnten nicht geladen werden.",
+            "loadGiveaways": "Die Giveaways konnten nicht geladen werden.",
+            "startGiveaway": "Das Giveaway konnte nicht gestartet werden.",
+            "giveawayAction": "Das Giveaway konnte nicht geändert werden.",
+            "giveawayTicket": "Die Live-Verbindung konnte nicht aufgebaut werden."
         },
         "dashboard": {
             "title": "Dashboard",
@@ -2674,25 +2706,41 @@
             },
             "alerts": {
                 "title": "Events",
-                "description": "Susgeebot meldet Subs, Geschenke, Bits-Badges und Raids in deinem Chat. Leere Nachricht heisst Standardtext.",
-                "affiliateOnly": "Events gibt es für Affiliate- und Partner-Channels.",
+                "description": "Susgeebot meldet Subs, Bits, Raids, Follows, Shoutouts, Hype Trains, Belohnungen und Werbepausen in deinem Chat. Leere Nachricht heisst Standardtext.",
+                "affiliateOnly": "Alerts für Subs, Bits, Raids und Co. gibt es nur für Affiliate- und Partner-Channels. Giveaways kannst du trotzdem starten.",
                 "minValue": {
                     "raid": "Ab so vielen Zuschauern",
-                    "bits": "Ab so vielen Bits"
+                    "bits": "Ab so vielen Bits",
+                    "shoutout": "Ab so vielen Zuschauern",
+                    "charity": "Ab diesem Betrag"
                 },
                 "types": {
                     "sub": "Neue Subs",
                     "resub": "Resubs",
                     "gift": "Verschenkte Subs",
                     "raid": "Raids",
-                    "bits": "Bits"
+                    "bits": "Bits",
+                    "follow": "Follows",
+                    "shoutout": "Shoutouts",
+                    "charity": "Spenden",
+                    "hypetrain": "Hype Train Start",
+                    "hypetrainend": "Hype Train Ende",
+                    "redemption": "Belohnungen",
+                    "adbreak": "Werbepausen"
                 },
                 "hints": {
                     "sub": "Jemand subscribt zum ersten Mal",
                     "resub": "Jemand erneuert den Sub",
                     "gift": "Jemand verschenkt einen oder mehrere Subs",
                     "raid": "Ein anderer Channel raidet deinen",
-                    "bits": "Jemand cheert Bits"
+                    "bits": "Jemand cheert Bits",
+                    "follow": "Neue Follower, alle 30 Sekunden gesammelt in einer Nachricht",
+                    "shoutout": "Ein anderer Channel gibt dir einen Shoutout",
+                    "charity": "Jemand spendet über Twitch Charity",
+                    "hypetrain": "Ein Hype Train startet",
+                    "hypetrainend": "Ein Hype Train ist vorbei",
+                    "redemption": "Jemand löst eine Kanalpunkte-Belohnung ein",
+                    "adbreak": "Eine Werbepause beginnt"
                 },
                 "message": "Nachricht für {type}",
                 "variables": "Variablen",
@@ -2703,7 +2751,24 @@
                 "saveAndEnable": "Speichern und einschalten",
                 "from": {
                     "raid": "ab {value} Zuschauern",
-                    "bits": "ab {value} Bits"
+                    "bits": "ab {value} Bits",
+                    "shoutout": "ab {value} Zuschauern",
+                    "charity": "ab {value}"
+                },
+                "requires": {
+                    "mod": "Susgeebot muss Mod in deinem Channel sein",
+                    "scope": "Braucht deine Zustimmung beim Login"
+                },
+                "denied": {
+                    "mod": "Twitch lehnt das ab: Mach Susgeebot zum Mod und schalte den Alert neu ein.",
+                    "scope": "Twitch lehnt das ab: Log dich neu ein und schalte den Alert neu ein."
+                },
+                "rewards": {
+                    "title": "Belohnungen",
+                    "loading": "Belohnungen werden geladen …",
+                    "empty": "Du hast keine eigenen Belohnungen.",
+                    "all": "Nichts ausgewählt: Der Bot meldet alle Belohnungen.",
+                    "selected": "Der Bot meldet nur die {count} ausgewählten Belohnungen."
                 }
             },
             "ambassadors": {
@@ -2944,7 +3009,8 @@
                     "commandsWhenOffline": "Commands offline",
                     "messages": "Nachrichten",
                     "minutes": "Intervall",
-                    "minLines": "Mindestens Nachrichten"
+                    "minLines": "Mindestens Nachrichten",
+                    "rewards": "Belohnungen"
                 },
                 "values": {
                     "on": "an",
@@ -3018,6 +3084,14 @@
                     "stream": {
                         "title": "Titel von {before} zu {after} geändert",
                         "game": "Kategorie von {before} zu {after} geändert"
+                    },
+                    "giveaway": {
+                        "start": "Giveaway {keyword} gestartet",
+                        "close": "Teilnahme an {keyword} geschlossen ({entries} Teilnehmer)",
+                        "draw": "Bei {keyword} gezogen: {winners}",
+                        "reroll": "Bei {keyword} neu gezogen statt {replaced}: {winners}",
+                        "end": "Giveaway {keyword} beendet ({entries} Teilnehmer)",
+                        "cancel": "Giveaway {keyword} abgebrochen ({entries} Teilnehmer)"
                     }
                 }
             },
@@ -3089,6 +3163,60 @@
                     "variables": "Unbekannte Variablen: {variables}",
                     "permission": "Berechtigung nicht übertragbar, gilt für alle"
                 }
+            },
+            "giveaways": {
+                "title": "Giveaways",
+                "description": "Wer das Keyword in den Chat schreibt, macht mit. Neue Teilnehmer erscheinen hier live.",
+                "live": "Live",
+                "offline": "Nicht verbunden",
+                "keyword": "Keyword",
+                "duration": "Dauer (Minuten)",
+                "winnerCount": "Gewinner",
+                "claim": "Abholzeit (Sekunden)",
+                "followage": "Follow-Alter (Tage)",
+                "accountage": "Account-Alter (Tage)",
+                "luck": "Lose pro Rolle",
+                "roles": {
+                    "sub": "Subs",
+                    "vip": "VIPs",
+                    "mod": "Mods"
+                },
+                "subOnly": "Nur Subs",
+                "hints": {
+                    "keyword": "Ein Wort, z. B. !join",
+                    "duration": "Leer heisst: offen, bis du schliesst",
+                    "winners": "Höchstens {max}",
+                    "claim": "Leer heisst: kein Abholen nötig. Sonst {min} bis {max} Sekunden",
+                    "followage": "Leer heisst egal, 0 heisst: muss folgen",
+                    "accountage": "Leer heisst egal",
+                    "luck": "Wer mehrere Rollen hat, bekommt den höchsten Wert. Höchstens {max} Lose"
+                },
+                "start": "Giveaway starten",
+                "status": {
+                    "open": "Offen",
+                    "closed": "Geschlossen",
+                    "ended": "Beendet",
+                    "cancelled": "Abgebrochen"
+                },
+                "endsIn": "Schliesst in {time}",
+                "entries": "Teilnehmer",
+                "tickets": "Lose",
+                "winners": "Gewinner",
+                "winnerStatus": {
+                    "pending": "Muss abholen",
+                    "claimed": "Abgeholt",
+                    "won": "Gewonnen",
+                    "expired": "Nicht abgeholt",
+                    "rerolled": "Neu gezogen"
+                },
+                "recent": "Neueste Teilnehmer",
+                "reroll": "Neu ziehen",
+                "close": "Teilnahme schliessen",
+                "end": "Beenden",
+                "cancel": "Abbrechen",
+                "draw": "Ziehen",
+                "history": "Letzte Giveaways",
+                "historyEntries": "{count} Teilnehmer"
             }
         },
         "settings": {
@@ -3301,7 +3429,12 @@
                     "tooLong": "Die Nachricht darf höchstens {limit} Zeichen lang sein.",
                     "unknownVariable": "Unbekannte Variable {variable}. Verfügbar: {variables}"
                 },
-                "affiliateOnly": "Alerts gibt es nur für Affiliate- und Partner-Channels."
+                "affiliateOnly": "Alerts gibt es nur für Affiliate- und Partner-Channels.",
+                "rewards": {
+                    "invalid": "Ungültige Auswahl an Belohnungen (höchstens {limit}).",
+                    "noToken": "Für die Belohnungen musst du dich neu einloggen.",
+                    "failed": "Die Belohnungen konnten nicht geladen werden."
+                }
             },
             "ping": {
                 "affiliateChatOnly": "Affiliate-Pings können nur über den Chat-Command eingerichtet werden.",
@@ -3450,6 +3583,38 @@
                 "names": {
                     "missing": "Wähle mindestens einen Command aus."
                 }
+            },
+            "giveaway": {
+                "keyword": {
+                    "invalid": "Das Keyword muss ein einzelnes Wort mit höchstens {max} Zeichen sein."
+                },
+                "duration": {
+                    "invalid": "Die Dauer muss zwischen {min} Sekunden und {max} Stunden liegen."
+                },
+                "claim": {
+                    "invalid": "Die Abholzeit muss zwischen {min} und {max} Sekunden liegen."
+                },
+                "followage": {
+                    "invalid": "Ungültiges Follow-Alter."
+                },
+                "accountage": {
+                    "invalid": "Ungültiges Account-Alter."
+                },
+                "winners": {
+                    "invalid": "Es braucht zwischen 1 und {max} Gewinner."
+                },
+                "luck": {
+                    "invalid": "Lose pro Rolle: 1 bis {max}."
+                },
+                "action": {
+                    "invalid": "Unbekannte Aktion."
+                },
+                "running": "Es läuft schon ein Giveaway ({keyword}).",
+                "none": "Gerade läuft kein Giveaway.",
+                "notOpen": "Die Teilnahme ist schon geschlossen.",
+                "noEntries": "Es gibt keine Teilnehmer zum Ziehen.",
+                "noWinner": "Diesen Gewinner gibt es nicht.",
+                "busy": "Es wird gerade gezogen, warte kurz."
             }
         },
         "admin": {
@@ -3699,6 +3864,63 @@
             "enabled": {
                 "invalid": "susgeeDank enabled muss true oder false sein"
             }
+        }
+    },
+    "giveaways": {
+        "started": "Giveaway gestartet! Schreib {keyword} in den Chat, um mitzumachen. Es gibt {winners} Gewinner.",
+        "startedTimed": "Giveaway gestartet! Schreib {keyword} in den Chat, um mitzumachen. Du hast {duration} Zeit, es gibt {winners} Gewinner.",
+        "closed": "Die Teilnahme an {keyword} ist geschlossen, {count} Teilnehmer. Gleich wird gezogen!",
+        "noEntries": "Es gibt keine passenden Teilnehmer mehr zum Ziehen.",
+        "winner": "{users} hat das Giveaway gewonnen! ({count} Teilnehmer)",
+        "winners": "Gewonnen haben: {users}! ({count} Teilnehmer)",
+        "claimHint": "Schreib innerhalb von {seconds} Sekunden etwas in den Chat, sonst wird neu gezogen.",
+        "claimed": "{user} hat den Gewinn abgeholt susgeeOK",
+        "expired": "{user} hat sich nicht gemeldet, es wird neu gezogen.",
+        "ended": "Das Giveaway {keyword} ist beendet.",
+        "cancelled": "Das Giveaway {keyword} wurde abgebrochen.",
+        "conditions": {
+            "subOnly": "nur Subs",
+            "follow": "nur Follower",
+            "followage": "Follow seit mindestens {age}",
+            "accountage": "Account älter als {age}",
+            "luck": "mehr Lose für {luck}"
+        },
+        "info": {
+            "none": "Gerade läuft kein Giveaway. Starten kannst du es auch im Dashboard: {link}",
+            "open": "Giveaway {keyword}: offen, {count} Teilnehmer, noch {remaining}",
+            "closed": "Giveaway {keyword}: geschlossen, {count} Teilnehmer, Gewinner: {winners}"
+        },
+        "errors": {
+            "keyword": {
+                "invalid": "Das Keyword muss ein einzelnes Wort mit höchstens {max} Zeichen sein."
+            },
+            "duration": {
+                "invalid": "Die Dauer muss zwischen {min} Sekunden und {max} Stunden liegen, z. B. 5m oder 1h."
+            },
+            "claim": {
+                "invalid": "Die Abholzeit muss zwischen {min} und {max} Sekunden liegen."
+            },
+            "followage": {
+                "invalid": "Ungültiges Follow-Alter, z. B. 7d. Mit 0 müssen Teilnehmer nur folgen."
+            },
+            "accountage": {
+                "invalid": "Ungültiges Account-Alter, z. B. 30d."
+            },
+            "winners": {
+                "invalid": "Es braucht zwischen 1 und {max} Gewinner."
+            },
+            "luck": {
+                "invalid": "Lose pro Rolle: 1 bis {max}."
+            },
+            "action": {
+                "invalid": "Unbekannte Aktion."
+            },
+            "running": "Es läuft schon ein Giveaway ({keyword}). Schliess oder beende es zuerst.",
+            "none": "Gerade läuft kein Giveaway.",
+            "notOpen": "Die Teilnahme ist schon geschlossen.",
+            "noEntries": "Es gibt keine Teilnehmer zum Ziehen.",
+            "noWinner": "Diesen Gewinner gibt es nicht.",
+            "busy": "Es wird gerade gezogen, warte kurz."
         }
     }
 }
