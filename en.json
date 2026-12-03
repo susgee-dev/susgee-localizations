@@ -469,6 +469,14 @@
             "taken": "susgeeDank {name} is already taken by a command or alias",
             "brokenSource": "susgeeDank that command points at a deleted command",
             "isLink": "susgeeDank {name} runs another channel's command, edit it over there"
+        },
+        "flagInvalid": "susgeeDank invalid value for {flag}: {value}",
+        "variables": {
+            "notLive": "{channel} is not live",
+            "live": "{channel} is live right now",
+            "unknown": "unknown",
+            "notFollowing": "{user} doesn't follow {channel}",
+            "noPermission": "(mods only)"
         }
     },
     "deleteSuggest": {
@@ -1222,7 +1230,17 @@
                 "live": "<name> [always | online | offline]",
                 "info": "<name>"
             },
-            "description": "manages custom commands (add, remove, settings, aliases, copy, link)"
+            "description": "manages custom commands (add, remove, settings, aliases, copy, link)",
+            "flags": {
+                "cooldown": "Cooldown for everyone in seconds",
+                "usercooldown": "Cooldown per user in seconds",
+                "type": "How to answer: say, reply or me",
+                "perm": "Who may use the command: everyone, vip, mod or broadcaster",
+                "live": "When the command answers: always, online or offline",
+                "public": "Show on the public command page",
+                "enabled": "Turn the command on or off",
+                "disabled": "Create the command turned off"
+            }
         },
         "deleteSuggest": {
             "usage": "<id>",
@@ -1772,6 +1790,29 @@
         "error": {
             "usage": "[finish | delete] <ID> or list",
             "description": "manage stored errors"
+        },
+        "setTitle": {
+            "usage": "[new title]",
+            "description": "Shows or changes the stream title"
+        },
+        "setGame": {
+            "usage": "[category]",
+            "description": "Shows or changes the stream category"
+        },
+        "timer": {
+            "usage": "[list | add | edit | append | enable | disable | remove | info | test] <name> <message>",
+            "usages": {
+                "add": "<name> [interval:<minutes>] [lines:<count>] [live:always|online|offline] <message>",
+                "edit": "<name> [interval:<minutes>] [lines:<count>] [live:always|online|offline] [new message]",
+                "append": "<name> <another message>",
+                "name": "<name>"
+            },
+            "description": "Messages the bot sends to chat regularly",
+            "flags": {
+                "interval": "Every how many minutes the timer posts (at least 5)",
+                "lines": "How many chat messages are needed since the last post",
+                "live": "When the timer posts: always, online or offline"
+            }
         }
     },
     "whisper": {
@@ -2552,7 +2593,10 @@
             "lookupNetworkEmoteUsage": "Failed to load network emote usage.",
             "loadApiUsage": "An error occurred while loading API usage.",
             "lookupPaint": "Could not look up this paint",
-            "lookupSevenTvEmotes": "Could not search 7TV emotes."
+            "lookupSevenTvEmotes": "Could not search 7TV emotes.",
+            "searchCategories": "The categories couldn't be searched.",
+            "previewImport": "The commands couldn't be loaded.",
+            "runImport": "The import failed."
         },
         "dashboard": {
             "title": "Dashboard",
@@ -2742,7 +2786,8 @@
                     "aliases": "Extra triggers for the same command, at most {limit}",
                     "count": "Current value of $(count). Set it to any number to reset it",
                     "enabled": "A disabled command stays saved but does not answer",
-                    "public": "Public commands are listed on your public command page"
+                    "public": "Public commands are listed on your public command page",
+                    "userCooldown": "How long the same user has to wait. 0 means no per-user cooldown"
                 },
                 "count": "Counter",
                 "linked": "Runs {name} from {channel}",
@@ -2768,7 +2813,16 @@
                     "date": "Current date in an IANA timezone (defaults to UTC)",
                     "count": "Counts up by one on every use",
                     "customApi": "Fetch data from an external URL (allowlisted hosts only). The URL can include any variable, arguments like $(1) included - every value is URL encoded",
-                    "allowlist": "Custom API allowlist (requests outside it are blocked). Contact us if you need an addition"
+                    "allowlist": "Custom API allowlist (requests outside it are blocked). Contact us if you need an addition",
+                    "counters": "Named counters several commands can share. increment adds one or the given number",
+                    "if": "Condition with ==, !=, <, >, <=, >= or contains. Put text with commas in \"…\"",
+                    "math": "Calculates the expression",
+                    "uptime": "How long the stream has been live or offline",
+                    "followage": "How long the sender or the given user has been following",
+                    "accountage": "How old the account of the sender or the given user is",
+                    "randomChatter": "A random user who is in chat right now",
+                    "urlencode": "Encodes text for a URL. querystring encodes all arguments",
+                    "setStream": "Changes title or category. Only works when a mod uses the command"
                 },
                 "docsExamples": {
                     "channel": "Welcome to $(channel)'s stream!",
@@ -2788,8 +2842,19 @@
                     "count": "$(channel) has said something questionable $(count) times",
                     "customApi1": "$(channel) has $(customapi https://decapi.me/twitch/followcount/$(channel)) followers!",
                     "customApi2": "$(user) has been following for $(customapi https://decapi.me/twitch/followage/$(channel)/$(user))",
-                    "customApi3": "$(1) is live: $(customapi https://decapi.me/twitch/status/$(1))"
-                }
+                    "customApi3": "$(1) is live: $(customapi https://decapi.me/twitch/status/$(1))",
+                    "counters": "Deaths: $(count.increment deaths)",
+                    "if1": "$(if $(1) == hello, Hello $(sender)!, Bye $(sender))",
+                    "if2": "$(if $(count.get deaths) > 10, \"Oof, already $(count.get deaths)\", All good)",
+                    "math": "$(1) euros are $(math $(1) * 1.08) dollars",
+                    "uptime": "$(channel) has been live for $(uptime)",
+                    "followage": "$(sender) has been following for $(followage)",
+                    "accountage": "Your account is $(accountage) old",
+                    "randomChatter": "$(sender) hugs $(chatters.random)",
+                    "urlencode": "$(customapi https://decapi.me/youtube/latest_video?id=$(urlencode $(1)))",
+                    "setStream": "New title: $(settitle $(1:))"
+                },
+                "userCooldown": "Cooldown per user (seconds)"
             },
             "builtin": {
                 "title": "Built-in commands",
@@ -2876,7 +2941,10 @@
                     "hideFromLookups": "Hide channel from lookups",
                     "logging": "Log messages",
                     "commandsWhenLive": "Commands while live",
-                    "commandsWhenOffline": "Commands while offline"
+                    "commandsWhenOffline": "Commands while offline",
+                    "messages": "Messages",
+                    "minutes": "Interval",
+                    "minLines": "Minimum messages"
                 },
                 "values": {
                     "on": "on",
@@ -2900,7 +2968,8 @@
                         "aliases": "Aliases of {name}: {aliases}",
                         "aliasesCleared": "All aliases of {name} removed",
                         "link": "Command {name} linked to {command} from {channel}",
-                        "copy": "Command {name} copied from {channel}"
+                        "copy": "Command {name} copied from {channel}",
+                        "import": "Imported command {name} from {source}"
                     },
                     "builtin": {
                         "enable": "{name} enabled",
@@ -2939,7 +3008,86 @@
                         "part": "Susgeebot left the channel",
                         "rejoin": "Susgeebot rejoined the channel",
                         "downgrade": "Susgeebot downgraded to logging: {reason}"
+                    },
+                    "timer": {
+                        "create": "Created timer {name} (every {minutes} min)",
+                        "update": "Changed timer {name}: {changes}",
+                        "saved": "Saved timer {name}",
+                        "delete": "Deleted timer {name}"
+                    },
+                    "stream": {
+                        "title": "Changed title from {before} to {after}",
+                        "game": "Changed category from {before} to {after}"
                     }
+                }
+            },
+            "timers": {
+                "title": "Timers",
+                "description": "Messages the bot sends to chat regularly while chat is active.",
+                "add": "Add timer",
+                "empty": "No timers yet.",
+                "timer": "Timer",
+                "schedule": "Interval",
+                "every": "every {minutes} min, after {lines} messages",
+                "moreMessages": "+{count} more messages",
+                "enable": "Enable {name}",
+                "edit": "Edit {name}",
+                "delete": "Delete {name}",
+                "editTitle": "Edit {name}",
+                "name": "Name",
+                "namePlaceholder": "e.g. discord",
+                "message": "Message {number}",
+                "messagePlaceholder": "What the bot should say",
+                "removeMessage": "Remove message {number}",
+                "addMessage": "Another message",
+                "minutes": "Interval (minutes)",
+                "minLines": "Minimum messages",
+                "liveState": "Post when the stream is",
+                "hints": {
+                    "name": "Just for you, so you can address the timer in chat with ?timer",
+                    "messages": "Several messages take turns, at most {limit}",
+                    "personal": "Nobody triggers a timer: $(sender), $(user) and arguments stay empty",
+                    "minutes": "Between {min} and {max} minutes",
+                    "minLines": "How many chat messages have to arrive since the last post"
+                },
+                "footnote": "The bot posts at most one timer per channel per minute. In chat you can use ?timer as well."
+            },
+            "stream": {
+                "title": "Stream",
+                "description": "Change title and category without opening the Twitch dashboard.",
+                "locked": "The streamer has to log in to susgee again once before title and category can be changed.",
+                "streamTitle": "Title",
+                "category": "Search category",
+                "noCategory": "no category",
+                "current": "Current: {game}",
+                "saved": "Saved."
+            },
+            "import": {
+                "open": "Import",
+                "title": "Import commands",
+                "description": "Fetches {channel}'s public commands from another bot. Existing commands stay as they are.",
+                "source": "Bot",
+                "prefix": "Prefix",
+                "load": "Load",
+                "empty": "No commands found there.",
+                "hint": "Variables are translated where possible. Check commands with a warning after the import.",
+                "run": "Import {count}",
+                "close": "Close",
+                "done": "{imported} imported, {skipped} skipped.",
+                "sources": {
+                    "nightbot": "Nightbot",
+                    "streamelements": "StreamElements",
+                    "fossabot": "Fossabot",
+                    "moobot": "Moobot"
+                },
+                "warnings": {
+                    "name": "Invalid name",
+                    "exists": "Already exists",
+                    "empty": "Empty response",
+                    "tooLong": "Longer than 500 characters",
+                    "reserved": "Starts with / or .",
+                    "variables": "Unknown variables: {variables}",
+                    "permission": "Permission can't be carried over, applies to everyone"
                 }
             }
         },
@@ -3124,6 +3272,9 @@
                 },
                 "cooldown": {
                     "invalid": "The cooldown must be a whole number of seconds between 0 and 86400."
+                },
+                "userCooldown": {
+                    "invalid": "The per-user cooldown must be a whole number of seconds between 0 and 86400."
                 }
             },
             "field": {
@@ -3256,7 +3407,50 @@
             "changelogItemTooLong": "Title or description is too long.",
             "changelogTooManyItems": "Too many items in this release.",
             "changelogInvalidEmote": "That emote cannot be used as a reaction.",
-            "changelogTooManyReactions": "You can add at most {max} reactions per release."
+            "changelogTooManyReactions": "You can add at most {max} reactions per release.",
+            "timer": {
+                "exists": "A timer called \"{name}\" already exists.",
+                "notFound": "There is no timer called \"{name}\".",
+                "tooMany": "A channel may have at most {max} timers.",
+                "name": {
+                    "invalid": "The name may only contain letters, numbers, - and _ (at most {max} characters)."
+                },
+                "messages": {
+                    "empty": "Enter at least one message.",
+                    "tooMany": "A timer may have at most {max} messages.",
+                    "tooLong": "A message may be at most {max} characters long.",
+                    "reserved": "A message may not start with a reserved character."
+                },
+                "minutes": {
+                    "invalid": "The interval has to be between {min} and {max} minutes."
+                },
+                "lines": {
+                    "invalid": "The minimum number of messages has to be between 0 and {max}."
+                },
+                "liveState": {
+                    "invalid": "Invalid live state."
+                },
+                "enabled": {
+                    "invalid": "Enabled has to be on or off."
+                }
+            },
+            "stream": {
+                "noToken": "The streamer has to log in again once so susgee may change title and category.",
+                "failed": "Twitch rejected the change.",
+                "empty": "The title can't be empty.",
+                "tooLong": "The title may be at most {max} characters long.",
+                "notFound": "No category found for \"{query}\".",
+                "game": "Pick a category from the list."
+            },
+            "import": {
+                "source": {
+                    "invalid": "Unknown source."
+                },
+                "notFound": "No commands found for {channel} on {source}.",
+                "names": {
+                    "missing": "Select at least one command."
+                }
+            }
         },
         "admin": {
             "metaTitle": "Admin",
@@ -3450,6 +3644,61 @@
             "number": "a number",
             "boolean": "true or false",
             "channel": "a channel name"
+        }
+    },
+    "stream": {
+        "title": {
+            "current": "current title: {title}",
+            "done": "susgeeOK title changed: {title}"
+        },
+        "game": {
+            "current": "current category: {game}",
+            "done": "susgeeOK category changed: {game}"
+        },
+        "errors": {
+            "noToken": "susgeeDank {channel} has to log in on susgee.dev once so I may change title and category",
+            "failed": "susgeeDank Twitch rejected the change",
+            "empty": "susgeeDank give me a title or a category",
+            "tooLong": "susgeeDank the title may be at most {max} characters long",
+            "notFound": "susgeeDank no category found for {query}"
+        }
+    },
+    "timers": {
+        "empty": "susgeeDank this channel doesn't have any timers",
+        "list": "timers: {timers} susgeePoint {link}",
+        "added": "susgeeOK timer {name} created: every {minutes} minutes once at least {lines} messages were sent in chat",
+        "edited": "susgeeOK timer {name} edited",
+        "enabled": "susgeeOK timer {name} enabled",
+        "disabled": "susgeeOK timer {name} disabled",
+        "removed": "susgeeOK timer {name} deleted",
+        "messages": "{count} messages",
+        "errors": {
+            "exists": "susgeeDank a timer called {name} already exists",
+            "tooMany": "susgeeDank a channel may have at most {max} timers",
+            "notFound": "susgeeDank there is no timer called {name}",
+            "inactive": "susgeeDank the bot isn't active in this channel right now",
+            "failed": "susgeeDank the message couldn't be sent",
+            "name": {
+                "invalid": "susgeeDank the name may only contain letters, numbers, - and _ (at most {max} characters)"
+            },
+            "messages": {
+                "empty": "susgeeDank give at least one message",
+                "tooMany": "susgeeDank a timer may have at most {max} messages",
+                "tooLong": "susgeeDank a message may be at most {max} characters long",
+                "reserved": "susgeeDank a message may not start with a reserved character"
+            },
+            "minutes": {
+                "invalid": "susgeeDank the interval has to be between {min} and {max} minutes"
+            },
+            "lines": {
+                "invalid": "susgeeDank the minimum number of messages has to be between 0 and {max}"
+            },
+            "liveState": {
+                "invalid": "susgeeDank live has to be always, online or offline"
+            },
+            "enabled": {
+                "invalid": "susgeeDank enabled has to be true or false"
+            }
         }
     }
 }

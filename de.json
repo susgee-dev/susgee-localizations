@@ -469,6 +469,14 @@
             "taken": "susgeeDank {name} ist bereits als Command oder Alias vergeben",
             "brokenSource": "susgeeDank Dieser Command zeigt auf einen gelöschten Command",
             "isLink": "susgeeDank {name} führt den Command eines anderen Channels aus, bearbeite ihn dort"
+        },
+        "flagInvalid": "susgeeDank Ungültiger Wert für {flag}: {value}",
+        "variables": {
+            "notLive": "{channel} ist nicht live",
+            "live": "{channel} ist gerade live",
+            "unknown": "unbekannt",
+            "notFollowing": "{user} folgt {channel} nicht",
+            "noPermission": "(nur Mods dürfen das)"
         }
     },
     "deleteSuggest": {
@@ -1222,7 +1230,17 @@
                 "live": "<Name> [always | online | offline]",
                 "info": "<Name>"
             },
-            "description": "Benutzerdefinierte Commands verwalten (hinzufügen, entfernen, Settings, Aliase, kopieren, verknüpfen)"
+            "description": "Benutzerdefinierte Commands verwalten (hinzufügen, entfernen, Settings, Aliase, kopieren, verknüpfen)",
+            "flags": {
+                "cooldown": "Cooldown für alle in Sekunden",
+                "usercooldown": "Cooldown pro User in Sekunden",
+                "type": "Wie geantwortet wird: say, reply oder me",
+                "perm": "Wer den Command benutzen darf: everyone, vip, mod oder broadcaster",
+                "live": "Wann der Command antwortet: always, online oder offline",
+                "public": "Auf der öffentlichen Command-Seite zeigen",
+                "enabled": "Command ein- oder ausschalten",
+                "disabled": "Command ausgeschaltet anlegen"
+            }
         },
         "deleteSuggest": {
             "usage": "<ID>",
@@ -1772,6 +1790,29 @@
         "error": {
             "usage": "[finish | delete] <ID> oder list",
             "description": "Verwalte gespeicherte Fehler"
+        },
+        "setTitle": {
+            "usage": "[neuer Titel]",
+            "description": "Zeigt oder ändert den Stream-Titel"
+        },
+        "setGame": {
+            "usage": "[Kategorie]",
+            "description": "Zeigt oder ändert die Stream-Kategorie"
+        },
+        "timer": {
+            "usage": "[list | add | edit | append | enable | disable | remove | info | test] <Name> <Nachricht>",
+            "usages": {
+                "add": "<Name> [interval:<Minuten>] [lines:<Anzahl>] [live:always|online|offline] <Nachricht>",
+                "edit": "<Name> [interval:<Minuten>] [lines:<Anzahl>] [live:always|online|offline] [neue Nachricht]",
+                "append": "<Name> <weitere Nachricht>",
+                "name": "<Name>"
+            },
+            "description": "Nachrichten, die der Bot regelmässig in den Chat schickt",
+            "flags": {
+                "interval": "Alle wie viele Minuten der Timer postet (mindestens 5)",
+                "lines": "Wie viele Chat-Nachrichten seit dem letzten Post nötig sind",
+                "live": "Wann der Timer postet: always, online oder offline"
+            }
         }
     },
     "whisper": {
@@ -2552,7 +2593,10 @@
             "lookupNetworkEmoteUsage": "Network-Emote-Nutzung konnte nicht geladen werden.",
             "loadApiUsage": "Beim Laden der API-Nutzung ist ein Fehler aufgetreten.",
             "lookupPaint": "Paint konnte nicht geladen werden",
-            "lookupSevenTvEmotes": "7TV-Emotes konnten nicht gesucht werden."
+            "lookupSevenTvEmotes": "7TV-Emotes konnten nicht gesucht werden.",
+            "searchCategories": "Die Kategorien konnten nicht gesucht werden.",
+            "previewImport": "Die Commands konnten nicht geladen werden.",
+            "runImport": "Der Import ist fehlgeschlagen."
         },
         "dashboard": {
             "title": "Dashboard",
@@ -2742,7 +2786,8 @@
                     "aliases": "Weitere Trigger für denselben Command, höchstens {limit}",
                     "count": "Aktueller Wert von $(count). Zum Zurücksetzen einfach überschreiben",
                     "enabled": "Ein deaktivierter Command bleibt gespeichert, antwortet aber nicht",
-                    "public": "Öffentliche Commands stehen auf deiner öffentlichen Command-Seite"
+                    "public": "Öffentliche Commands stehen auf deiner öffentlichen Command-Seite",
+                    "userCooldown": "Wie lange derselbe User warten muss. 0 heisst kein Cooldown pro User"
                 },
                 "count": "Zähler",
                 "linked": "Führt {name} von {channel} aus",
@@ -2768,7 +2813,16 @@
                     "date": "Aktuelles Datum in einer IANA-Zeitzone (ohne Angabe UTC)",
                     "count": "Zählt bei jeder Benutzung um eins hoch",
                     "customApi": "Daten von einer externen URL holen (nur freigegebene Hosts). Die URL darf jede Variable enthalten, auch Argumente wie $(1) - jeder Wert wird URL-kodiert",
-                    "allowlist": "Freigegebene Hosts für die Custom API (alles andere wird blockiert). Melde dich, wenn du einen weiteren brauchst"
+                    "allowlist": "Freigegebene Hosts für die Custom API (alles andere wird blockiert). Melde dich, wenn du einen weiteren brauchst",
+                    "counters": "Benannte Zähler, die mehrere Commands teilen können. increment zählt um eins oder um die angegebene Zahl hoch",
+                    "if": "Bedingung mit ==, !=, <, >, <=, >= oder contains. Text mit Komma kommt in \"…\"",
+                    "math": "Rechnet den Ausdruck aus",
+                    "uptime": "Wie lange der Stream läuft bzw. wie lange er schon offline ist",
+                    "followage": "Wie lange der Absender oder der angegebene User folgt",
+                    "accountage": "Wie alt der Account des Absenders oder des angegebenen Users ist",
+                    "randomChatter": "Ein zufälliger User, der gerade im Chat ist",
+                    "urlencode": "Kodiert Text für eine URL. querystring kodiert alle Argumente",
+                    "setStream": "Ändert Titel oder Kategorie. Wirkt nur, wenn ein Mod den Command benutzt"
                 },
                 "docsExamples": {
                     "channel": "Willkommen im Stream von $(channel)!",
@@ -2788,8 +2842,19 @@
                     "count": "$(channel) hat schon $(count) Mal etwas Fragwürdiges gesagt",
                     "customApi1": "$(channel) has $(customapi https://decapi.me/twitch/followcount/$(channel)) followers!",
                     "customApi2": "$(user) has been following for $(customapi https://decapi.me/twitch/followage/$(channel)/$(user))",
-                    "customApi3": "$(1) is live: $(customapi https://decapi.me/twitch/status/$(1))"
-                }
+                    "customApi3": "$(1) is live: $(customapi https://decapi.me/twitch/status/$(1))",
+                    "counters": "Tode: $(count.increment tode)",
+                    "if1": "$(if $(1) == hallo, Hallo $(sender)!, Tschüss $(sender))",
+                    "if2": "$(if $(count.get tode) > 10, \"Uff, schon $(count.get tode)\", Läuft)",
+                    "math": "$(1) Euro sind $(math $(1) * 1.08) Dollar",
+                    "uptime": "$(channel) ist seit $(uptime) live",
+                    "followage": "$(sender) folgt seit $(followage)",
+                    "accountage": "Dein Account ist $(accountage) alt",
+                    "randomChatter": "$(sender) umarmt $(chatters.random)",
+                    "urlencode": "$(customapi https://decapi.me/youtube/latest_video?id=$(urlencode $(1)))",
+                    "setStream": "Neuer Titel: $(settitle $(1:))"
+                },
+                "userCooldown": "Cooldown pro User (Sekunden)"
             },
             "builtin": {
                 "title": "Built-in Commands",
@@ -2876,7 +2941,10 @@
                     "hideFromLookups": "Channel in Abfragen verstecken",
                     "logging": "Nachrichten loggen",
                     "commandsWhenLive": "Commands live",
-                    "commandsWhenOffline": "Commands offline"
+                    "commandsWhenOffline": "Commands offline",
+                    "messages": "Nachrichten",
+                    "minutes": "Intervall",
+                    "minLines": "Mindestens Nachrichten"
                 },
                 "values": {
                     "on": "an",
@@ -2900,7 +2968,8 @@
                         "aliases": "Aliase von {name}: {aliases}",
                         "aliasesCleared": "Alle Aliase von {name} entfernt",
                         "link": "Command {name} mit {command} von {channel} verknüpft",
-                        "copy": "Command {name} von {channel} kopiert"
+                        "copy": "Command {name} von {channel} kopiert",
+                        "import": "Command {name} aus {source} importiert"
                     },
                     "builtin": {
                         "enable": "{name} eingeschaltet",
@@ -2939,7 +3008,86 @@
                         "part": "Susgeebot hat den Channel verlassen",
                         "rejoin": "Susgeebot ist dem Channel neu beigetreten",
                         "downgrade": "Susgeebot auf Logging zurückgestuft: {reason}"
+                    },
+                    "timer": {
+                        "create": "Timer {name} erstellt (alle {minutes} min)",
+                        "update": "Timer {name} geändert: {changes}",
+                        "saved": "Timer {name} gespeichert",
+                        "delete": "Timer {name} gelöscht"
+                    },
+                    "stream": {
+                        "title": "Titel von {before} zu {after} geändert",
+                        "game": "Kategorie von {before} zu {after} geändert"
                     }
+                }
+            },
+            "timers": {
+                "title": "Timer",
+                "description": "Nachrichten, die der Bot regelmässig in den Chat schickt, solange der Chat aktiv ist.",
+                "add": "Timer hinzufügen",
+                "empty": "Noch keine Timer.",
+                "timer": "Timer",
+                "schedule": "Intervall",
+                "every": "alle {minutes} min, ab {lines} Nachrichten",
+                "moreMessages": "+{count} weitere Nachrichten",
+                "enable": "{name} aktivieren",
+                "edit": "{name} bearbeiten",
+                "delete": "{name} löschen",
+                "editTitle": "{name} bearbeiten",
+                "name": "Name",
+                "namePlaceholder": "z. B. discord",
+                "message": "Nachricht {number}",
+                "messagePlaceholder": "Was der Bot schreiben soll",
+                "removeMessage": "Nachricht {number} entfernen",
+                "addMessage": "Weitere Nachricht",
+                "minutes": "Intervall (Minuten)",
+                "minLines": "Mindestens Nachrichten",
+                "liveState": "Posten, wenn der Stream",
+                "hints": {
+                    "name": "Nur für dich, damit du den Timer im Chat mit ?timer ansprechen kannst",
+                    "messages": "Mehrere Nachrichten werden der Reihe nach abgewechselt, höchstens {limit}",
+                    "personal": "Timer werden von niemandem ausgelöst: $(sender), $(user) und Argumente bleiben leer",
+                    "minutes": "Zwischen {min} und {max} Minuten",
+                    "minLines": "So viele Chat-Nachrichten müssen seit dem letzten Post gekommen sein"
+                },
+                "footnote": "Pro Minute postet der Bot höchstens einen Timer pro Channel. Im Chat geht es auch mit ?timer."
+            },
+            "stream": {
+                "title": "Stream",
+                "description": "Titel und Kategorie ändern, ohne das Twitch-Dashboard zu öffnen.",
+                "locked": "Der Streamer muss sich einmal neu bei susgee anmelden, damit Titel und Kategorie geändert werden können.",
+                "streamTitle": "Titel",
+                "category": "Kategorie suchen",
+                "noCategory": "keine Kategorie",
+                "current": "Aktuell: {game}",
+                "saved": "Gespeichert."
+            },
+            "import": {
+                "open": "Importieren",
+                "title": "Commands importieren",
+                "description": "Holt die öffentlichen Commands von {channel} aus einem anderen Bot. Bestehende Commands bleiben unverändert.",
+                "source": "Bot",
+                "prefix": "Präfix",
+                "load": "Laden",
+                "empty": "Dort wurden keine Commands gefunden.",
+                "hint": "Variablen werden soweit möglich übersetzt. Commands mit Warnung solltest du nach dem Import prüfen.",
+                "run": "{count} importieren",
+                "close": "Schliessen",
+                "done": "{imported} importiert, {skipped} übersprungen.",
+                "sources": {
+                    "nightbot": "Nightbot",
+                    "streamelements": "StreamElements",
+                    "fossabot": "Fossabot",
+                    "moobot": "Moobot"
+                },
+                "warnings": {
+                    "name": "Ungültiger Name",
+                    "exists": "Gibt es schon",
+                    "empty": "Leere Antwort",
+                    "tooLong": "Länger als 500 Zeichen",
+                    "reserved": "Beginnt mit / oder .",
+                    "variables": "Unbekannte Variablen: {variables}",
+                    "permission": "Berechtigung nicht übertragbar, gilt für alle"
                 }
             }
         },
@@ -3124,6 +3272,9 @@
                 },
                 "cooldown": {
                     "invalid": "Der Cooldown muss eine ganze Zahl von Sekunden zwischen 0 und 86400 sein."
+                },
+                "userCooldown": {
+                    "invalid": "Der Cooldown pro User muss eine ganze Zahl von Sekunden zwischen 0 und 86400 sein."
                 }
             },
             "field": {
@@ -3256,7 +3407,50 @@
             "changelogItemTooLong": "Titel oder Beschreibung ist zu lang.",
             "changelogTooManyItems": "Zu viele Einträge in diesem Release.",
             "changelogInvalidEmote": "Dieses Emote kann nicht als Reaction genutzt werden.",
-            "changelogTooManyReactions": "Du kannst höchstens {max} Reactions pro Release setzen."
+            "changelogTooManyReactions": "Du kannst höchstens {max} Reactions pro Release setzen.",
+            "timer": {
+                "exists": "Einen Timer namens \"{name}\" gibt es schon.",
+                "notFound": "Es gibt keinen Timer namens \"{name}\".",
+                "tooMany": "Ein Channel darf höchstens {max} Timer haben.",
+                "name": {
+                    "invalid": "Der Name darf nur Buchstaben, Zahlen, - und _ enthalten (höchstens {max} Zeichen)."
+                },
+                "messages": {
+                    "empty": "Gib mindestens eine Nachricht ein.",
+                    "tooMany": "Ein Timer darf höchstens {max} Nachrichten haben.",
+                    "tooLong": "Eine Nachricht darf höchstens {max} Zeichen lang sein.",
+                    "reserved": "Eine Nachricht darf nicht mit einem reservierten Zeichen beginnen."
+                },
+                "minutes": {
+                    "invalid": "Das Intervall muss zwischen {min} und {max} Minuten liegen."
+                },
+                "lines": {
+                    "invalid": "Die Mindestzahl Nachrichten muss zwischen 0 und {max} liegen."
+                },
+                "liveState": {
+                    "invalid": "Ungültiger Live-Zustand."
+                },
+                "enabled": {
+                    "invalid": "Aktiv muss an oder aus sein."
+                }
+            },
+            "stream": {
+                "noToken": "Der Streamer muss sich einmal neu anmelden, damit susgee Titel und Kategorie ändern darf.",
+                "failed": "Twitch hat die Änderung abgelehnt.",
+                "empty": "Der Titel darf nicht leer sein.",
+                "tooLong": "Der Titel darf höchstens {max} Zeichen lang sein.",
+                "notFound": "Keine Kategorie gefunden für \"{query}\".",
+                "game": "Wähle eine Kategorie aus der Liste."
+            },
+            "import": {
+                "source": {
+                    "invalid": "Unbekannte Quelle."
+                },
+                "notFound": "Für {channel} wurden bei {source} keine Commands gefunden.",
+                "names": {
+                    "missing": "Wähle mindestens einen Command aus."
+                }
+            }
         },
         "admin": {
             "metaTitle": "Admin",
@@ -3450,6 +3644,61 @@
             "number": "eine Zahl",
             "boolean": "true oder false",
             "channel": "ein Channel-Name"
+        }
+    },
+    "stream": {
+        "title": {
+            "current": "Aktueller Titel: {title}",
+            "done": "susgeeOK Titel geändert: {title}"
+        },
+        "game": {
+            "current": "Aktuelle Kategorie: {game}",
+            "done": "susgeeOK Kategorie geändert: {game}"
+        },
+        "errors": {
+            "noToken": "susgeeDank {channel} muss sich einmal auf susgee.dev einloggen, damit ich Titel und Kategorie ändern darf",
+            "failed": "susgeeDank Twitch hat die Änderung abgelehnt",
+            "empty": "susgeeDank Gib einen Titel oder eine Kategorie an",
+            "tooLong": "susgeeDank Der Titel darf höchstens {max} Zeichen lang sein",
+            "notFound": "susgeeDank Keine Kategorie gefunden für {query}"
+        }
+    },
+    "timers": {
+        "empty": "susgeeDank Dieser Channel hat keine Timer",
+        "list": "Timer: {timers} susgeePoint {link}",
+        "added": "susgeeOK Timer {name} erstellt: alle {minutes} Minuten, wenn mindestens {lines} Nachrichten im Chat waren",
+        "edited": "susgeeOK Timer {name} bearbeitet",
+        "enabled": "susgeeOK Timer {name} eingeschaltet",
+        "disabled": "susgeeOK Timer {name} ausgeschaltet",
+        "removed": "susgeeOK Timer {name} gelöscht",
+        "messages": "{count} Nachrichten",
+        "errors": {
+            "exists": "susgeeDank Einen Timer namens {name} gibt es schon",
+            "tooMany": "susgeeDank Ein Channel darf höchstens {max} Timer haben",
+            "notFound": "susgeeDank Es gibt keinen Timer namens {name}",
+            "inactive": "susgeeDank Der Bot ist in diesem Channel gerade nicht aktiv",
+            "failed": "susgeeDank Die Nachricht konnte nicht gesendet werden",
+            "name": {
+                "invalid": "susgeeDank Der Name darf nur Buchstaben, Zahlen, - und _ enthalten (höchstens {max} Zeichen)"
+            },
+            "messages": {
+                "empty": "susgeeDank Gib mindestens eine Nachricht an",
+                "tooMany": "susgeeDank Ein Timer darf höchstens {max} Nachrichten haben",
+                "tooLong": "susgeeDank Eine Nachricht darf höchstens {max} Zeichen lang sein",
+                "reserved": "susgeeDank Eine Nachricht darf nicht mit einem reservierten Zeichen beginnen"
+            },
+            "minutes": {
+                "invalid": "susgeeDank Das Intervall muss zwischen {min} und {max} Minuten liegen"
+            },
+            "lines": {
+                "invalid": "susgeeDank Die Mindestzahl Nachrichten muss zwischen 0 und {max} liegen"
+            },
+            "liveState": {
+                "invalid": "susgeeDank live muss always, online oder offline sein"
+            },
+            "enabled": {
+                "invalid": "susgeeDank enabled muss true oder false sein"
+            }
         }
     }
 }
