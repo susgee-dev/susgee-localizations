@@ -3550,11 +3550,13 @@
                     "enabled": "Bot-Schutz aktiv",
                     "obvious": "Klare Spam-Bots bannen",
                     "followBan": "Follow-Bots bannen",
+                    "suspicious": "Verdächtige bestrafen",
                     "score": "Punkte für Verdächtige",
                     "threshold": "Handeln ab",
                     "hints": {
-                        "obvious": "Typische Spam-Texte wie „cheap viewers on …“. Ist der Account jünger als 30 Tage, wird gebannt, sonst gibt es zwei Punkte.",
+                        "obvious": "Typische Spam-Texte wie „cheap viewers on …“. Ist der Account jünger als 30 Tage, wird gebannt, sonst wird nur die Nachricht gelöscht.",
                         "followBan": "Wer mit einem Account folgt, der jünger als 15 Minuten ist, wird gebannt.",
+                        "suspicious": "Vergibt Punkte für typische Bot-Merkmale. Bewertet wird nur die erste Nachricht von Accounts, die jünger als 30 Tage sind.",
                         "threshold": "Geprüft wird die erste Nachricht von Viewern ohne Sub und VIP."
                     },
                     "points": {
@@ -3576,7 +3578,7 @@
                     "nothing": "nichts",
                     "disabled": "Die Moderation ist aus, im Chat würde gerade nichts passieren.",
                     "replies": "antwortet mit {names}",
-                    "obvious": "Sieht nach Spam-Bot aus. Mit Bot-Schutz wird ein Account unter 30 Tagen gebannt."
+                    "obvious": "Sieht nach Spam-Bot aus. Mit Bot-Schutz wird ein Account unter 30 Tagen gebannt, bei älteren wird die Nachricht gelöscht."
                 },
                 "log": {
                     "title": "Log",
@@ -3606,7 +3608,7 @@
                 "denied": "Susgeebot sieht in diesem Channel keine Mod-Aktionen. Er braucht Mod-Rechte, danach füllt sich die Seite von selbst.",
                 "range": "Letzte {days|plural(one|Tag, other|Tage)}",
                 "empty": "Noch keine Mod-Aktionen in diesem Zeitraum.",
-                "retention": "Mod-Aktionen bleiben {days} Tage, der Text gelöschter Nachrichten {messages} Tage. Von Usern, die sich bei den Logs abgemeldet haben, speichert Susgeebot keinen Text.",
+                "retention": "Mod-Aktionen bleiben {days} Tage, der Text gelöschter Nachrichten {messages} Tage. User, die sich bei den Logs abgemeldet haben, tauchen hier nicht auf.",
                 "overview": {
                     "title": "Übersicht",
                     "description": "Was im Chat moderiert wurde, von Mods und von Susgeebot.",
@@ -4556,8 +4558,17 @@
             "protection": "Bot-Schutz",
             "automod": "AutoMod",
             "obvious": "Spam-Bot",
-            "score": "Verdacht auf Spam-Bot ({total} Punkte)",
+            "score": "Verdacht auf Spam-Bot ({total} Punkte: {points})",
             "follow": "Follow-Bot"
+        },
+        "points": {
+            "young": "neuer Account",
+            "noFollow": "folgt nicht",
+            "first": "erste Nachricht",
+            "avatar": "Standard-Avatar",
+            "bio": "keine Bio",
+            "color": "keine Chatfarbe",
+            "name": "generierter Name"
         }
     },
     "modstats": {

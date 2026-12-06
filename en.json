@@ -3550,11 +3550,13 @@
                     "enabled": "Bot protection on",
                     "obvious": "Ban obvious spam bots",
                     "followBan": "Ban follow bots",
+                    "suspicious": "Punish suspicious users",
                     "score": "Points for suspicious users",
                     "threshold": "Act from",
                     "hints": {
-                        "obvious": "Typical spam texts like “cheap viewers on …”. Accounts younger than 30 days are banned, older ones get two points.",
+                        "obvious": "Typical spam texts like “cheap viewers on …”. Accounts younger than 30 days are banned, for older ones only the message is deleted.",
                         "followBan": "Anyone following with an account younger than 15 minutes is banned.",
+                        "suspicious": "Gives points for typical bot traits. Only the first message of accounts younger than 30 days is rated.",
                         "threshold": "Checked on the first message of viewers without sub or VIP."
                     },
                     "points": {
@@ -3576,7 +3578,7 @@
                     "nothing": "nothing",
                     "disabled": "Moderation is off, nothing would happen in chat right now.",
                     "replies": "replies with {names}",
-                    "obvious": "Looks like a spam bot. With bot protection an account under 30 days is banned."
+                    "obvious": "Looks like a spam bot. With bot protection, accounts younger than 30 days are banned, for older ones the message is deleted."
                 },
                 "log": {
                     "title": "Log",
@@ -3606,7 +3608,7 @@
                 "denied": "Susgeebot sees no mod actions in this channel. It needs to be a mod, then this page fills up on its own.",
                 "range": "Last {days|plural(one|day, other|days)}",
                 "empty": "No mod actions in this range yet.",
-                "retention": "Mod actions are kept for {days} days, the text of deleted messages for {messages} days. Susgeebot keeps no text from users who opted out of logs.",
+                "retention": "Mod actions are kept for {days} days, the text of deleted messages for {messages} days. Users who opted out of logs do not show up here.",
                 "overview": {
                     "title": "Overview",
                     "description": "What was moderated in chat, by mods and by Susgeebot.",
@@ -4556,8 +4558,17 @@
             "protection": "Bot protection",
             "automod": "AutoMod",
             "obvious": "Spam bot",
-            "score": "Suspected spam bot ({total} points)",
+            "score": "Suspected spam bot ({total} points: {points})",
             "follow": "Follow bot"
+        },
+        "points": {
+            "young": "new account",
+            "noFollow": "not following",
+            "first": "first message",
+            "avatar": "default avatar",
+            "bio": "no bio",
+            "color": "no chat color",
+            "name": "generated name"
         }
     },
     "modstats": {
