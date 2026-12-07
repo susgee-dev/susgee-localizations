@@ -3664,7 +3664,8 @@
                 "rules": {
                     "phrase": "Blocked phrase",
                     "keyword": "Keyword",
-                    "automod": "AutoMod"
+                    "automod": "AutoMod",
+                    "command": "via command {command}"
                 },
                 "actions": {
                     "ban": "Ban",
