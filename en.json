@@ -4423,15 +4423,18 @@
             },
             "botties": {
                 "kicker": "Your Botties account.",
-                "up": "You started with {start}. That is {change} more.",
-                "down": "You started with {start}. That is {change} less.",
+                "up": "On January 1st you had {start}. Now it is {change} more.",
+                "down": "On January 1st you had {start}. Now it is {change} less.",
                 "day": "{date}: {count} Botties",
-                "peak": "You had the most on {date}: {count}. Wonder where they went.",
+                "peak": "Highest: {count} on {date}.",
                 "collects": "{count}× ?botties",
                 "dailies": "{count} dailies",
                 "treasures": "{count} treasures",
                 "prestige": "{count}× prestige",
-                "pal": "You gave {login} something {count} times, {amount} Botties in total."
+                "pal": "You gave {login} something {count} times, {amount} Botties in total.",
+                "fromZero": "On January 1st you did not have a single one.",
+                "even": "Exactly as many as on January 1st.",
+                "roundtrip": "From zero to {peak} and back to zero."
             },
             "commands": {
                 "kicker": "You and Susgee.",
