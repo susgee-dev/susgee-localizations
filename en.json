@@ -3633,6 +3633,8 @@
                 "title": "Privacy",
                 "logging": "Store my chat messages",
                 "loggingHint": "Needed for commands that look up your messages, like lastline. Turn it off and Susgeebot stops storing them.",
+                "wrapped": "Allow my Wrapped",
+                "wrappedHint": "Your yearly recap on susgee.dev. Works even if Susgeebot does not store your messages. You still will not show up in other people's Wrapped.",
                 "location": "Weather location",
                 "locationPlaceholder": "e.g. Berlin",
                 "locationHint": "Used when you run weather commands without a city. Only you can see it here, and the bot never shows it in chat.",
@@ -4315,7 +4317,7 @@
                 "back": "Another Wrapped",
                 "optedOut": {
                     "title": "Nothing here",
-                    "body": "This account turned logging off. No logs, no Wrapped."
+                    "body": "This account has not enabled its Wrapped. If it is yours, you can turn it on under Privacy in the settings."
                 },
                 "notFound": {
                     "title": "Who's that?",

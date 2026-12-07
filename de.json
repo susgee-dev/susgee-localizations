@@ -3633,6 +3633,8 @@
                 "title": "Privatsphäre",
                 "logging": "Meine Chat-Nachrichten speichern",
                 "loggingHint": "Nötig für Commands, die deine Nachrichten nachschlagen, etwa lastline. Schaltest du es aus, speichert Susgeebot sie nicht mehr.",
+                "wrapped": "Mein Wrapped erlauben",
+                "wrappedHint": "Dein Jahresrückblick auf susgee.dev. Geht auch, wenn Susgeebot deine Nachrichten nicht speichert. In den Wrappeds von anderen tauchst du dann trotzdem nicht auf.",
                 "location": "Wetterstandort",
                 "locationPlaceholder": "z. B. Berlin",
                 "locationHint": "Wird benutzt, wenn du Wetter-Commands ohne Stadt ausführst. Nur du siehst ihn hier, im Chat zeigt der Bot ihn nie an.",
@@ -4315,7 +4317,7 @@
                 "back": "Anderes Wrapped",
                 "optedOut": {
                     "title": "Hier gibts nichts",
-                    "body": "Dieser Account hat das Logging ausgeschaltet. Ohne Logs kein Wrapped."
+                    "body": "Dieser Account hat sein Wrapped nicht freigegeben. Falls das deiner ist: In den Einstellungen unter Privatsphäre kannst du es einschalten."
                 },
                 "notFound": {
                     "title": "Wer soll das sein?",
