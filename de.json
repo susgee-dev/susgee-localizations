@@ -4281,7 +4281,7 @@
                 "running": "wird gerade gerechnet",
                 "waiting": "in der Schlange",
                 "hour": "in der letzten Stunde fertig",
-                "done": "Wrappeds fertig",
+                "done": "Wrapped fertig",
                 "average": "pro Wrapped im Schnitt",
                 "background": "Dazu {count}, die Susgee nebenbei vorrechnet"
             },
