@@ -4265,13 +4265,10 @@
             },
             "landing": {
                 "kicker": "Susgee Wrapped",
-                "body": "Ein Jahr Chat, zusammengezählt. Wie viel du geschrieben hast, wann, wo und mit welchen Emotes. Auch das, was du lieber vergessen würdest.",
+                "body": "Dein Jahr im Chat.",
                 "input": "Twitch-Name",
                 "placeholder": "dein_name",
-                "go": "Los",
-                "note": "Jedes Wrapped wird nur einmal ausgerechnet. Beim zweiten Mal gehts sofort.",
-                "queueTitle": "So viel ist gerade los",
-                "queueBody": "Susgee rechnet eins nach dem anderen. Wenn viel los ist, musst du kurz anstehen."
+                "go": "Los"
             },
             "queue": {
                 "running": "wird gerade gerechnet",
@@ -4282,12 +4279,11 @@
                 "background": "Dazu {count}, die Susgee nebenbei vorrechnet"
             },
             "countdown": {
-                "kicker": "Wrapped {year} gibts in",
                 "days": "Tage",
                 "hours": "Std.",
                 "minutes": "Min.",
                 "seconds": "Sek.",
-                "body": "Ab {date} ist das Jahr vorbei und fertig gezählt. Bis dahin zählt jede Nachricht noch mit."
+                "body": "Ab {date}."
             },
             "wait": {
                 "queuedKicker": "Du stehst an",
