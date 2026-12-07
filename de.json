@@ -4278,7 +4278,7 @@
                 "placeholderChat": "channel_name"
             },
             "queue": {
-                "running": "wird gerade gerechnet",
+                "running": "wird gerade erstellt",
                 "waiting": "in der Schlange",
                 "hour": "in der letzten Stunde fertig",
                 "done": "Wrapped fertig",
