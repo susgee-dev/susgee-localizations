@@ -4384,7 +4384,8 @@
             "channels": {
                 "kicker": "This is where you hung out.",
                 "home": "{share}% of everything you wrote ended up at {channel}.",
-                "total": "You were in {count} chats in total"
+                "total": "You were in {count} chats in total",
+                "others": "{count} of them stay anonymous ({messages} messages)"
             },
             "bestie": {
                 "kicker": "The person you tagged the most.",
@@ -4541,7 +4542,8 @@
             },
             "card": {
                 "messages": "messages in chat in {year}",
-                "teaser": "How was your {year} in chat?"
+                "teaser": "How was your {year} in chat?",
+                "channelMessages": "messages in this chat in {year}"
             },
             "chart": {
                 "day": "{date}: {count|plural(one|message, other|messages)}",
