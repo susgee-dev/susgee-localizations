@@ -4268,7 +4268,8 @@
                 "body": "Dein Jahr im Chat.",
                 "input": "Twitch-Name",
                 "placeholder": "dein_name",
-                "go": "Los"
+                "go": "Los",
+                "days": "{count} von {total} Tagen gezählt"
             },
             "queue": {
                 "running": "wird gerade gerechnet",
