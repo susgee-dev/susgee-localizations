@@ -2425,91 +2425,6 @@
                 "previewMessage": "Message",
                 "defaultMessage": "hello chat"
             },
-            "wrapped": {
-                "metaTitle": "Wrapped",
-                "metaDescription": "A personal year with Susgee, told in a few cards.",
-                "title": "Wrapped",
-                "description": "One Twitch account, and the year Susgee actually kept.",
-                "username": "Username",
-                "go": "Show the year",
-                "notFound": "Susgee does not know that account.",
-                "optedOut": "This account has logging turned off, so there is no year here.",
-                "failed": "The year could not be loaded.",
-                "invalid": "That username does not look right.",
-                "back": "Back",
-                "next": "Next",
-                "again": "Someone else",
-                "introKicker": "Susgee Wrapped",
-                "introBody": "Your {year}. Everything Susgee kept of it.",
-                "messagesKicker": "Messages",
-                "messagesBody": "That's how often you wrote in {year}. {channels|number} chats, across {days|number} days.",
-                "daysKicker": "Days",
-                "daysBody": "On a day you showed up, about {avg|number} messages came together.",
-                "channelKicker": "Your chat",
-                "channelBody": "This is where you stayed. {count|number} messages, {share} percent of the year.",
-                "channelAlso": "After that, {others}.",
-                "hourKicker": "Favorite hour",
-                "hourTitle": "{hour}:00",
-                "hourBody": "This is when you were loudest. {count|number} messages.",
-                "monthKicker": "Your month",
-                "monthBody": "More than any other month. {count|number} messages.",
-                "nightKicker": "Night shift",
-                "nightBody": "Between midnight and six, you were still around.",
-                "weekendKicker": "Weekend",
-                "weekendBody": "Saturday and Sunday got their share.",
-                "emotesKicker": "Emotes",
-                "emotesBody": "This one showed up most. {count|number} messages had an emote at all.",
-                "stvKicker": "7TV",
-                "stvBody": "This 7TV emote showed up most.",
-                "weekdayKicker": "Your weekday",
-                "weekdayBody": "A {weekday} is when most of you showed up.",
-                "busiestKicker": "Your day",
-                "busiestBody": "On {day} you took over the chat. {count|number} messages.",
-                "streakKicker": "Streak",
-                "streakBody": "Days in a row, without a break.",
-                "badgeKicker": "Badge",
-                "badgeBody": "You wore this on {count|number} messages.",
-                "palKicker": "Given to",
-                "palBody": "Botties handed to {login}, {count|number} times.",
-                "biggestKicker": "Biggest win",
-                "biggestBody": "That many botties in one go.",
-                "dailiesKicker": "Dailies",
-                "dailiesBody": "{dailies|number} daily bonuses and {treasures|number} chests.",
-                "sharedKicker": "Passed on",
-                "sharedBody": "Gave botties away {given|number} times, received them {received|number} times.",
-                "prestigeKicker": "Prestige",
-                "prestigeBody": "Times you prestiged in {year}.",
-                "afkKicker": "AFK",
-                "afkBody": "Times you came back from AFK in {year}.",
-                "monthsKicker": "Sub months",
-                "monthsBody": "The longest sub streak Susgee saw in {year}.",
-                "namesKicker": "Names",
-                "namesOne": "This year you went by {name}.",
-                "namesMany": "From {first} to {last}.",
-                "bottiesKicker": "Botties",
-                "bottiesRate": "{wins|number} won, {losses|number} lost.",
-                "bottiesExtra": "{dailies|number} daily bonuses, {treasures|number} chests, {given|number} given, {received|number} received.",
-                "bottiesChannel": "Most often in {channel}.",
-                "bottiesQuiet": "{dailies|number} daily bonuses and {prestige|number} prestige.",
-                "hugsKicker": "Hugs",
-                "hugsBody": "Times you hugged someone. Counted across all time, not only {year}.",
-                "remindersKicker": "Reminders",
-                "remindersBody": "Reminders you sent in {year}.",
-                "commandsKicker": "Commands",
-                "commandsBody": "{count|number} times. Also {others}.",
-                "commandsOnly": "{count|number} times in {year}.",
-                "subsKicker": "Subs",
-                "subsBody": "Subs Susgee saw for this account in {year}.",
-                "giftsKicker": "Gifts",
-                "giftsBody": "Subs gifted in {year}.",
-                "timeoutsKicker": "Timeouts",
-                "timeoutsBody": "Timed out in {year}, for {minutes|number} minutes in total.",
-                "timeoutsShort": "Timed out in {year}, for less than a minute in total.",
-                "outroKicker": "That was {year}",
-                "outroBody": "See you in chat.",
-                "emptyBody": "Susgee barely wrote anything down for this account in {year}.",
-                "lastSeen": "Last seen in {channel}."
-            },
             "badges": {
                 "metaTitle": "Twitch badges",
                 "metaDescription": "Which Twitch badges are worn most, what shows up in a chat, and what one person has.",
@@ -4336,6 +4251,442 @@
                 "kinds": {
                     "vip": "VIP",
                     "translator": "Translator"
+                }
+            }
+        },
+        "wrapped": {
+            "meta": {
+                "title": "Wrapped {year}",
+                "description": "Your year in Twitch chat, counted up by Susgee.",
+                "userTitle": "{login} · Wrapped {year}",
+                "userDescription": "What {login} got up to in chat in {year}.",
+                "channelTitle": "{login}'s chat · Wrapped {year}",
+                "channelDescription": "What went on in {login}'s chat in {year}."
+            },
+            "landing": {
+                "kicker": "Susgee Wrapped",
+                "body": "A year of chat, counted up. How much you wrote, when, where and with which emotes. Including the stuff you'd rather forget.",
+                "input": "Twitch name",
+                "placeholder": "your_name",
+                "go": "Go",
+                "note": "Every Wrapped is only computed once. The second time it loads instantly.",
+                "queueTitle": "What is going on right now",
+                "queueBody": "Susgee does one at a time. If it's busy, you might have to wait a bit."
+            },
+            "queue": {
+                "running": "being computed",
+                "waiting": "in line",
+                "hour": "finished in the last hour",
+                "done": "Wrappeds done",
+                "average": "per Wrapped on average",
+                "background": "Plus {count} that Susgee precomputes on the side"
+            },
+            "countdown": {
+                "kicker": "Wrapped {year} drops in",
+                "days": "days",
+                "hours": "hrs",
+                "minutes": "min",
+                "seconds": "sec",
+                "body": "From {date} on, the year is over and fully counted. Until then every message still counts."
+            },
+            "wait": {
+                "queuedKicker": "You're in line",
+                "runningKicker": "Your turn",
+                "joining": "One sec, getting you in line…",
+                "next": "You're up next.",
+                "ahead": "{formatted} ahead of you.",
+                "eta": "Takes about {time}",
+                "running": "Susgee is reading through your whole year.",
+                "lines": {
+                    "0": "Counting messages. There are a lot.",
+                    "1": "Skipping your 3 a.m. messages out of respect…",
+                    "2": "Counting how often you typed xD…",
+                    "3": "Looking for your favourite emote…",
+                    "4": "Checking which chat you actually live in…",
+                    "5": "Going through your timeouts. Oof.",
+                    "6": "Checking where your Botties went…",
+                    "7": "Sorting your old names…",
+                    "8": "Asking Rustlog for your logs. Rustlog takes its time.",
+                    "9": "Almost done, honestly."
+                }
+            },
+            "problem": {
+                "back": "Another Wrapped",
+                "optedOut": {
+                    "title": "Nothing here",
+                    "body": "This account turned logging off. No logs, no Wrapped."
+                },
+                "notFound": {
+                    "title": "Who's that?",
+                    "body": "Susgee doesn't know anyone by that name. Maybe a typo?"
+                },
+                "failed": {
+                    "title": "That didn't work",
+                    "body": "Something went wrong while computing. Try again in a few minutes."
+                },
+                "queueFull": {
+                    "title": "Too busy right now",
+                    "body": "The line is full. Come back in a few minutes."
+                },
+                "notJoined": {
+                    "title": "Susgee isn't there",
+                    "body": "Chat Wrappeds only exist for chats Susgee is in and is allowed to log."
+                }
+            },
+            "story": {
+                "paused": "Paused",
+                "pause": "Pause",
+                "play": "Play"
+            },
+            "intro": {
+                "kicker": "Susgee Wrapped {year}",
+                "bot": "One sec {name}, pulling your logs together…",
+                "title": "Your {year} in chat.",
+                "hint": "Tap to continue, hold to pause"
+            },
+            "messages": {
+                "kicker": "Let's just start.",
+                "body": "messages you wrote in {year}.",
+                "perDay": "On a normal day in chat it was {count}.",
+                "perMessage": "With {count} words per message on average.",
+                "top": "That's more than {share}% of people in chat."
+            },
+            "calendar": {
+                "kicker": "This is how often you showed up.",
+                "body": "You wrote something on {days|plural(one|day, other|days)}.",
+                "streak": "Your longest run was {days} days in a row, from {from} to {to}.",
+                "break": "Your longest break lasted {days} days. We won't ask."
+            },
+            "busiest": {
+                "kicker": "And then there was that one day.",
+                "body": "{count} messages in a single day.",
+                "wild": "That's {times} times a normal day. Something was going on.",
+                "calm": "Things never really got out of hand with you.",
+                "normal": "normal day"
+            },
+            "clock": {
+                "kicker": "You were most active at",
+                "night": "The middle of the night. Sleep is overrated.",
+                "morning": "In the morning. Chat first, coffee later.",
+                "day": "Middle of the day. Are you also working on the side?",
+                "evening": "In the evening, like normal people.",
+                "late": "Just before midnight. Prime time for bad takes.",
+                "nightShare": "{share}% of your messages came between midnight and 6 a.m."
+            },
+            "rhythm": {
+                "kicker": "And when in the year?",
+                "month": "was your loudest month.",
+                "quiet": "Quietest was {month}.",
+                "weekday": "Favourite day: {weekday}.",
+                "weekend": "{share}% of it on weekends."
+            },
+            "channels": {
+                "kicker": "This is where you hung out.",
+                "home": "{share}% of everything you wrote ended up at {channel}.",
+                "total": "You were in {count} chats in total"
+            },
+            "bestie": {
+                "kicker": "The person you tagged the most.",
+                "body": "Mentioned {count} times. At some point people notice."
+            },
+            "first": {
+                "kicker": "Right at the start.",
+                "title": "Your first message of {year}",
+                "reply": {
+                    "a": "Good start.",
+                    "b": "So that's how the year began.",
+                    "c": "Well, happy new year then."
+                },
+                "last": "And your last one",
+                "latest": "And your latest one"
+            },
+            "emotes": {
+                "kicker": "Your emote of the year.",
+                "count": "sent {count} times",
+                "body": "You used no other emote more often.",
+                "share": "{share}% of your messages had a Twitch emote"
+            },
+            "words": {
+                "kicker": "These words kept coming back.",
+                "body": "“{word}” alone {count} times."
+            },
+            "badge": {
+                "kicker": "The badge you wore the most.",
+                "body": "On {count} of your messages."
+            },
+            "names": {
+                "kicker": "Fancy a new name?",
+                "one": "Renamed once this year.",
+                "many": "Renamed {count} times. Who even are you?",
+                "now": "now"
+            },
+            "botties": {
+                "kicker": "Your Botties account.",
+                "up": "You started with {start}. That is {change} more.",
+                "down": "You started with {start}. That is {change} less.",
+                "day": "{date}: {count} Botties",
+                "peak": "You had the most on {date}: {count}. Wonder where they went.",
+                "collects": "{count}× ?botties",
+                "dailies": "{count} dailies",
+                "treasures": "{count} treasures",
+                "prestige": "{count}× prestige",
+                "pal": "You gave {login} something {count} times, {amount} Botties in total."
+            },
+            "commands": {
+                "kicker": "You and Susgee.",
+                "body": "commands you sent Susgee, {distinct} different ones.",
+                "reminders": "Plus {count} reminders set"
+            },
+            "support": {
+                "kicker": "Thanks for the support.",
+                "months": "months",
+                "sub": "That's how long you've been subbed to {channel}.",
+                "gifts": "subs gifted. Thanks from everyone who got one."
+            },
+            "timeouts": {
+                "kicker": "Let's get to the timeouts.",
+                "body": "timeouts, {minutes} minutes of silence in total.",
+                "short": "timeouts, not even a minute in total. Barely counts.",
+                "bans": "Plus {count} bans. Let's leave it there."
+            },
+            "facts": {
+                "kicker": "A few more numbers.",
+                "questions": "questions asked",
+                "caps": "messages in all caps",
+                "laughs": "laughs (xD, lol, haha)",
+                "links": "links sent",
+                "longest": "characters in your longest message",
+                "share": "% = share of your messages"
+            },
+            "ranks": {
+                "kicker": "Compared to everyone else.",
+                "title": "You're pretty far up there.",
+                "champion": "Nobody was further ahead.",
+                "channel": "at {channel}",
+                "channelOf": "out of {total} people in chat",
+                "commands": "in Susgee commands",
+                "commandsOf": "out of {total} people",
+                "botties": "in Botties, with +{net}",
+                "bottiesOf": "out of {total} people who gambled"
+            },
+            "persona": {
+                "kicker": "All things considered, you're",
+                "types": {
+                    "owl": {
+                        "title": "Night owl",
+                        "body": "Chat's asleep, you're not."
+                    },
+                    "bird": {
+                        "title": "Early riser",
+                        "body": "You're in chat before most people are up."
+                    },
+                    "regular": {
+                        "title": "A regular",
+                        "body": "There almost every day. Chat would feel off without you."
+                    },
+                    "local": {
+                        "title": "Loyal",
+                        "body": "One chat, and that's plenty."
+                    },
+                    "nomad": {
+                        "title": "Always moving",
+                        "body": "Here today, somewhere else tomorrow. You know them all."
+                    },
+                    "spammer": {
+                        "title": "Emote fan",
+                        "body": "Words are optional for you."
+                    },
+                    "poet": {
+                        "title": "Lots to say",
+                        "body": "Your messages are longer than almost everyone else's."
+                    },
+                    "gambler": {
+                        "title": "All in",
+                        "body": "Botties never stay with you for long."
+                    },
+                    "weekend": {
+                        "title": "Weekend person",
+                        "body": "Quiet during the week, unstoppable on Saturday."
+                    },
+                    "lurker": {
+                        "title": "Quiet observer",
+                        "body": "Read a lot, wrote little."
+                    }
+                }
+            },
+            "empty": {
+                "title": "Not much here.",
+                "body": "You barely wrote anything in {year}. Maybe {next} then."
+            },
+            "summary": {
+                "kicker": "Wrapped {year}",
+                "messages": "Messages",
+                "days": "Days in chat",
+                "channel": "Favourite chat",
+                "hour": "Favourite time",
+                "emote": "Favourite emote",
+                "type": "Type",
+                "commands": "Commands",
+                "names": "Names",
+                "copy": "Copy link",
+                "copied": "Copied",
+                "image": "Save image",
+                "again": "Watch again",
+                "other": "Someone else",
+                "chat": "How your chat did"
+            },
+            "card": {
+                "messages": "messages in chat in {year}",
+                "teaser": "How was your {year} in chat?"
+            },
+            "chart": {
+                "day": "{date}: {count|plural(one|message, other|messages)}",
+                "hour": "{hour}:00: {count|plural(one|message, other|messages)}",
+                "average": "monthly average"
+            },
+            "gamba": {
+                "kicker": "Now for the gamba.",
+                "body": "{count} bets.",
+                "lucky": "The coin liked you.",
+                "unlucky": "The coin didn't like you.",
+                "fair": "Pretty much fifty-fifty, as it should be.",
+                "wins": "won",
+                "losses": "lost",
+                "biggestWin": "biggest win",
+                "biggestLoss": "biggest loss",
+                "winStreak": "wins in a row",
+                "lossStreak": "losses in a row",
+                "wagered": "Botties bet in total",
+                "allIns": "All in {count} times, it worked {wins} times"
+            },
+            "channel": {
+                "intro": {
+                    "kicker": "Susgee Wrapped {year}",
+                    "title": "The year in {name}'s chat."
+                },
+                "messages": {
+                    "kicker": "This much got written.",
+                    "body": "messages from {count} different people.",
+                    "broadcaster": "{name} wrote {count} of them."
+                },
+                "days": {
+                    "kicker": "The loudest day was",
+                    "busiest": "{count} messages in one day.",
+                    "crowded": "The most people showed up on {date}, {count} of them.",
+                    "active": "Someone wrote something on {count|plural(one|day, other|days)}."
+                },
+                "clock": {
+                    "kicker": "Chat is busiest at",
+                    "weekday": "And on {weekday} most of all."
+                },
+                "chatters": {
+                    "kicker": "The loudest people in chat.",
+                    "title": "{name} on top, with {count} messages."
+                },
+                "regulars": {
+                    "kicker": "These people were always there.",
+                    "title": "{name} showed up on {days} of {total} days.",
+                    "days": "{count} days"
+                },
+                "emotes": {
+                    "kicker": "The chat's emote.",
+                    "share": "{share}% of messages had a Twitch emote"
+                },
+                "cleanup": {
+                    "kicker": "There were timeouts too.",
+                    "body": "About {hours} hours of silence in total.",
+                    "mods": "The busiest mods",
+                    "bans": "Plus {count} bans."
+                },
+                "support": {
+                    "kicker": "Thanks to everyone who supported.",
+                    "subs": "subs and resubs",
+                    "gifts": "gifted subs",
+                    "raids": "raids",
+                    "bits": "bits",
+                    "bomb": "gifted {count} subs at once",
+                    "raid": "came by with {count} people"
+                },
+                "susgee": {
+                    "kicker": "Susgee was busy here too.",
+                    "body": "commands, from {count|plural(one|person, other|people)}."
+                },
+                "botties": {
+                    "kicker": "Chat gambled.",
+                    "up": "{bets} bets from {players} people. All in all, chat came out ahead.",
+                    "down": "{bets} bets from {players} people. All in all, that is gone.",
+                    "gambler": "bet {count} times",
+                    "winner": "won {count} Botties",
+                    "loser": "lost {count} Botties",
+                    "lucky": "won {count} with a single bet"
+                },
+                "first": {
+                    "kicker": "The first message of the year.",
+                    "title": "Came from {name}"
+                },
+                "summary": {
+                    "kicker": "Chat Wrapped {year}",
+                    "messages": "Messages",
+                    "chatters": "People in chat",
+                    "loudest": "Loudest",
+                    "personal": "{name}'s own Wrapped"
+                }
+            },
+            "bot": {
+                "intro": {
+                    "kicker": "Susgee Wrapped {year}",
+                    "title": "This was my {year}."
+                },
+                "commands": {
+                    "kicker": "People called me a lot.",
+                    "body": "commands from {users} people in {channels} chats.",
+                    "day": "{date}: {count|plural(one|command, other|commands)}",
+                    "busiest": "My busiest day was {date}, {count} commands in one day."
+                },
+                "top": {
+                    "kicker": "My most used command.",
+                    "body": "Run {count} times by {users|plural(one|person, other|people)}."
+                },
+                "people": {
+                    "kicker": "Nobody called me more often than",
+                    "count": "{count} commands",
+                    "body": "Thanks, {name}. I think."
+                },
+                "channels": {
+                    "kicker": "This many chats I'm in.",
+                    "body": "{added} of them joined in {year}.",
+                    "homes": "Where I got used the most"
+                },
+                "clock": {
+                    "kicker": "I was busiest at",
+                    "hour": "{hour}:00: {count|plural(one|command, other|commands)}",
+                    "night": "The middle of the night. I don't sleep anyway.",
+                    "day": "And every single day again."
+                },
+                "botties": {
+                    "kicker": "Botties, the casino in my basement.",
+                    "body": "Bets from {players} people, {wagered} Botties in total.",
+                    "up": "In the end you had {count} more.",
+                    "down": "In the end you had {count} less.",
+                    "gambler": "bet {count} times, more than anyone else",
+                    "richest": "won {count} overall",
+                    "poorest": "lost {count} overall",
+                    "lucky": "won {count} with a single bet"
+                },
+                "misc": {
+                    "kicker": "What else I did.",
+                    "messages": "messages written myself",
+                    "reminders": "reminders set",
+                    "names": "name changes noticed",
+                    "collects": "times ?botties handed out",
+                    "wrappeds": "Wrappeds computed, maybe yours too"
+                },
+                "summary": {
+                    "commands": "Commands",
+                    "users": "People",
+                    "channels": "Chats",
+                    "top": "Favourite command",
+                    "own": "Your own Wrapped"
                 }
             }
         }
