@@ -4269,7 +4269,11 @@
                 "input": "Twitch name",
                 "placeholder": "your_name",
                 "go": "Go",
-                "days": "{count} of {total} days counted"
+                "modes": {
+                    "user": "Person",
+                    "chat": "Channel"
+                },
+                "placeholderChat": "channel_name"
             },
             "queue": {
                 "running": "being computed",
