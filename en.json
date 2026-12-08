@@ -4269,19 +4269,19 @@
                 "kicker": "Susgee Wrapped",
                 "body": "Your year in chat.",
                 "input": "Twitch name",
-                "placeholder": "your_name",
+                "placeholder": "username",
                 "go": "Go",
                 "modes": {
                     "user": "Person",
                     "chat": "Channel"
                 },
-                "placeholderChat": "channel_name"
+                "placeholderChat": "channel"
             },
             "queue": {
                 "running": "being computed",
                 "waiting": "in line",
                 "hour": "finished in the last hour",
-                "done": "Wrappeds done",
+                "done": "wrappeds created",
                 "average": "per Wrapped on average",
                 "background": "Plus {count} that Susgee precomputes on the side"
             },
@@ -4456,9 +4456,12 @@
             },
             "timeouts": {
                 "kicker": "Let's get to the timeouts.",
-                "body": "timeouts, {minutes} minutes of silence in total.",
+                "body": "timeouts. We just count, we don't judge.",
                 "short": "timeouts, not even a minute in total. Barely counts.",
-                "bans": "Plus {count} bans. Let's leave it there."
+                "bans": "Plus {count} bans. Let's leave it there.",
+                "total": "of silence in total",
+                "average": "per timeout",
+                "banLabel": "bans on top"
             },
             "facts": {
                 "kicker": "A few more numbers.",
