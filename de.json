@@ -4358,7 +4358,8 @@
                 "kicker": "So oft warst du da.",
                 "body": "An {days|plural(one|Tag, other|Tagen)} hast du was geschrieben.",
                 "streak": "Am längsten am Stück waren es {days} Tage, vom {from} bis {to}.",
-                "break": "Die längste Pause dauerte {days} Tage. Wir fragen nicht."
+                "break": "Die längste Pause dauerte {days} Tage. Wir fragen nicht.",
+                "breakOngoing": "Seit dem {date} ist Funkstille, {days} Tage bis jetzt. Wir fragen nicht."
             },
             "busiest": {
                 "kicker": "Und dann war da dieser eine Tag.",
@@ -4379,7 +4380,10 @@
             "rhythm": {
                 "kicker": "Und wann im Jahr?",
                 "month": "war dein lautester Monat.",
+                "monthChannel": "war der lauteste Monat im Chat.",
                 "quiet": "Am ruhigsten wars im {month}.",
+                "silentFrom": "Ab {month} kam nichts mehr.",
+                "empty": "Im {month} kam gar nichts.",
                 "weekday": "Lieblingstag: {weekday}.",
                 "weekend": "{share} % davon am Wochenende."
             },
@@ -4649,7 +4653,8 @@
                     "kicker": "Ich wurde ganz schön oft gerufen.",
                     "body": "Befehle von {users} Leuten in {channels} Chats.",
                     "day": "{date}: {count|plural(one|Befehl, other|Befehle)}",
-                    "busiest": "Am meisten zu tun hatte ich am {date}, {count} Befehle an einem Tag."
+                    "busiest": "Am meisten zu tun hatte ich am {date}, {count} Befehle an einem Tag.",
+                    "months": "war mein lautester Monat."
                 },
                 "top": {
                     "kicker": "Mein meistbenutzter Befehl.",

@@ -4358,7 +4358,8 @@
                 "kicker": "This is how often you showed up.",
                 "body": "You wrote something on {days|plural(one|day, other|days)}.",
                 "streak": "Your longest run was {days} days in a row, from {from} to {to}.",
-                "break": "Your longest break lasted {days} days. We won't ask."
+                "break": "Your longest break lasted {days} days. We won't ask.",
+                "breakOngoing": "Radio silence since {date}, {days} days so far. We won't ask."
             },
             "busiest": {
                 "kicker": "And then there was that one day.",
@@ -4379,7 +4380,10 @@
             "rhythm": {
                 "kicker": "And when in the year?",
                 "month": "was your loudest month.",
+                "monthChannel": "was the chat's loudest month.",
                 "quiet": "Quietest was {month}.",
+                "silentFrom": "From {month} on, nothing.",
+                "empty": "{month} stayed completely silent.",
                 "weekday": "Favourite day: {weekday}.",
                 "weekend": "{share}% of it on weekends."
             },
@@ -4649,7 +4653,8 @@
                     "kicker": "People called me a lot.",
                     "body": "commands from {users} people in {channels} chats.",
                     "day": "{date}: {count|plural(one|command, other|commands)}",
-                    "busiest": "My busiest day was {date}, {count} commands in one day."
+                    "busiest": "My busiest day was {date}, {count} commands in one day.",
+                    "months": "was my busiest month."
                 },
                 "top": {
                     "kicker": "My most used command.",
