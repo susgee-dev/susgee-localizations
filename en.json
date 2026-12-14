@@ -3342,6 +3342,16 @@
                 "current": "Current: {game}",
                 "saved": "Saved."
             },
+            "emotes": {
+                "title": "Emotes",
+                "platform": "Default platform for ?add",
+                "comingSoon": "(coming soon)",
+                "editor": "Susgeebot is an editor",
+                "notEditor": "Susgeebot is not an editor",
+                "addEditor": "Add as editor",
+                "unknown": "Status unknown",
+                "flagsHint": "Flags like -7tv, -bttv or from:bttv still work, no matter which platform is set here."
+            },
             "import": {
                 "open": "Import",
                 "title": "Import commands",
@@ -3989,6 +3999,9 @@
                 },
                 "audience": {
                     "invalid": "Allowed: {audiences}."
+                },
+                "emotePlatform": {
+                    "invalid": "The platform must be one of: {platforms}."
                 }
             },
             "autoPresence": {
@@ -5086,6 +5099,8 @@
         "noneFound": "susgeeDank ({platform}) None of these are in this channel: {emotes}",
         "sameName": "susgeeDank ({platform}) {emote} already has that name",
         "renameUnsupported": "susgeeDank ({platform}) can't rename emotes",
+        "whoAdded": "susgeeNoted ({platform}) emote {emote} was added by {actor|antiPing} {delta|time} ago",
+        "whoAddedUnknown": "susgeeDank ({platform}) {emote} wasn't added through Susgeebot, ({platform}) doesn't show by whom",
         "botNotEditor": "susgeeDank Susgeebot isn't a ({platform}) editor in this channel. Add me here: {url}",
         "comingSoon": "susgeeDank ({platform}) is coming soon, right now only {available} work",
         "asSingle": "susgeeDank as: only works with a single emote",

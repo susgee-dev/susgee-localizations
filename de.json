@@ -3342,6 +3342,16 @@
                 "current": "Aktuell: {game}",
                 "saved": "Gespeichert."
             },
+            "emotes": {
+                "title": "Emotes",
+                "platform": "Standard-Plattform für ?add",
+                "comingSoon": "(kommt bald)",
+                "editor": "Susgeebot ist Editor",
+                "notEditor": "Susgeebot ist kein Editor",
+                "addEditor": "Als Editor hinzufügen",
+                "unknown": "Status unbekannt",
+                "flagsHint": "Flags wie -7tv, -bttv oder from:bttv funktionieren weiterhin, egal welche Plattform hier eingestellt ist."
+            },
             "import": {
                 "open": "Importieren",
                 "title": "Commands importieren",
@@ -3989,6 +3999,9 @@
                 },
                 "audience": {
                     "invalid": "Erlaubt sind: {audiences}."
+                },
+                "emotePlatform": {
+                    "invalid": "Die Plattform muss eine von diesen sein: {platforms}."
                 }
             },
             "autoPresence": {
@@ -5086,6 +5099,8 @@
         "noneFound": "susgeeDank ({platform}) Keins davon ist in diesem Channel drin: {emotes}",
         "sameName": "susgeeDank ({platform}) {emote} heisst schon so",
         "renameUnsupported": "susgeeDank ({platform}) kann Emotes nicht umbenennen",
+        "whoAdded": "susgeeNoted ({platform}) Emote {emote} wurde von {actor|antiPing} vor {delta|time} hinzugefügt",
+        "whoAddedUnknown": "susgeeDank ({platform}) {emote} wurde nicht über Susgeebot hinzugefügt, ({platform}) zeigt nicht, von wem",
         "botNotEditor": "susgeeDank Susgeebot ist auf ({platform}) kein Editor in diesem Channel. Füge mich hier hinzu: {url}",
         "comingSoon": "susgeeDank ({platform}) kommt bald, im Moment gehen nur {available}",
         "asSingle": "susgeeDank as: geht nur mit einem Emote",
