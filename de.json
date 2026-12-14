@@ -1883,6 +1883,31 @@
         "modstats": {
             "usage": "[User]",
             "description": "Zeigt die Mod-Aktionen eines Mods in diesem Channel der letzten 30 Tage"
+        },
+        "add": {
+            "description": "Fügt Emotes hinzu, auf der Standard-Plattform des Channels oder per Flag auf 7TV, BTTV oder FFZ",
+            "usage": "<Emote> (<NeuerName>) | <Emote> <Emote> …"
+        },
+        "remove": {
+            "description": "Entfernt Emotes aus dem Channel",
+            "usage": "<Emote> (<Emote> …)"
+        },
+        "rename": {
+            "description": "Benennt ein Emote im Channel um",
+            "usage": "<Emote> <NeuerName>"
+        },
+        "replace": {
+            "description": "Ersetzt ein Emote durch ein anderes, der Name bleibt",
+            "usage": "<Altes Emote> <Neues Emote> (<NeuerName>)"
+        },
+        "emoteEditor": {
+            "flags": {
+                "from": "Plattform: 7tv, bttv oder ffz",
+                "as": "Eigener Name für das Emote",
+                "7tv": "Auf 7TV",
+                "bttv": "Auf BTTV",
+                "ffz": "Auf FFZ"
+            }
         }
     },
     "whisper": {
@@ -4812,7 +4837,8 @@
             "number": "eine Zahl",
             "boolean": "true oder false",
             "channel": "ein Channel-Name",
-            "users": "eine Liste von Namen, durch Kommas getrennt"
+            "users": "eine Liste von Namen, durch Kommas getrennt",
+            "platform": "7tv, bttv oder ffz"
         }
     },
     "stream": {
@@ -5025,5 +5051,37 @@
     "modstats": {
         "summary": "{user} hat in den letzten {days} Tagen {total|plural(one|Mod-Aktion, other|Mod-Aktionen)} gemacht: {bans|plural(one|Ban, other|Bans)}, {timeouts|plural(one|Timeout, other|Timeouts)}, {deletes|plural(one|gelöschte Nachricht, other|gelöschte Nachrichten)}, {warns|plural(one|Verwarnung, other|Verwarnungen)}",
         "none": "{user} hat in den letzten {days} Tagen keine Mod-Aktionen gemacht"
+    },
+    "emoteEditor": {
+        "added": "susgeeOK ({platform}) Emote {emote} hinzugefügt",
+        "addedMany": "susgeeOK ({platform}) Hinzugefügt: {emotes}",
+        "nothingAdded": "susgeeDank ({platform}) Nichts hinzugefügt",
+        "removed": "susgeeOK ({platform}) Emote {emote} entfernt",
+        "removedMany": "susgeeOK ({platform}) Entfernt: {emotes}",
+        "renamed": "susgeeOK ({platform}) {oldName} umbenannt in {newName}",
+        "replaced": "susgeeOK ({platform}) {oldEmote} ersetzt durch {newEmote}",
+        "replacedAs": "susgeeOK ({platform}) {oldEmote} ersetzt durch {newEmote} als {name}",
+        "replaceFailed": "susgeeDank ({platform}) {emote} konnte nicht hinzugefügt werden, {old} ist wieder drin: {reason}",
+        "slots": "({count|number}/{capacity|number})",
+        "exists": "susgeeDank ({platform}) {emote} ist schon drin als {name}",
+        "nameTaken": "susgeeDank ({platform}) Der Name {name} ist schon vergeben",
+        "full": "susgeeDank ({platform}) Das Emote-Set ist voll ({count|number}/{capacity|number})",
+        "private": "susgeeDank ({platform}) {emote} ist privat und kann nicht hinzugefügt werden",
+        "notInSet": "susgeeDank ({platform}) {emote} ist in diesem Channel nicht drin",
+        "noneFound": "susgeeDank ({platform}) Keins davon ist in diesem Channel drin: {emotes}",
+        "sameName": "susgeeDank ({platform}) {emote} heisst schon so",
+        "renameUnsupported": "susgeeDank ({platform}) kann Emotes nicht umbenennen",
+        "botNotEditor": "susgeeDank Susgeebot ist auf ({platform}) kein Editor in diesem Channel. Füge mich hier hinzu: {url}",
+        "comingSoon": "susgeeDank ({platform}) kommt bald, im Moment geht nur (7TV)",
+        "asSingle": "susgeeDank as: geht nur mit einem Emote",
+        "lists": {
+            "notFound": "Nicht gefunden: {emotes}",
+            "notInSet": "Nicht drin: {emotes}",
+            "exists": "Schon drin: {emotes}",
+            "taken": "Name vergeben: {emotes}",
+            "private": "Privat: {emotes}",
+            "full": "Kein Platz mehr: {emotes}",
+            "failed": "Fehlgeschlagen: {emotes}"
+        }
     }
 }

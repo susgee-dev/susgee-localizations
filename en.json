@@ -1883,6 +1883,31 @@
         "modstats": {
             "usage": "[user]",
             "description": "Shows a mod's actions in this channel over the last 30 days"
+        },
+        "add": {
+            "description": "Adds emotes, on the channel's default platform or via flag on 7TV, BTTV or FFZ",
+            "usage": "<emote> (<newName>) | <emote> <emote> …"
+        },
+        "remove": {
+            "description": "Removes emotes from the channel",
+            "usage": "<emote> (<emote> …)"
+        },
+        "rename": {
+            "description": "Renames an emote in the channel",
+            "usage": "<emote> <newName>"
+        },
+        "replace": {
+            "description": "Replaces an emote with another one, keeping the name",
+            "usage": "<old emote> <new emote> (<newName>)"
+        },
+        "emoteEditor": {
+            "flags": {
+                "from": "Platform: 7tv, bttv or ffz",
+                "as": "Custom name for the emote",
+                "7tv": "On 7TV",
+                "bttv": "On BTTV",
+                "ffz": "On FFZ"
+            }
         }
     },
     "whisper": {
@@ -4812,7 +4837,8 @@
             "number": "a number",
             "boolean": "true or false",
             "channel": "a channel name",
-            "users": "a list of names, separated by commas"
+            "users": "a list of names, separated by commas",
+            "platform": "7tv, bttv or ffz"
         }
     },
     "stream": {
@@ -5025,5 +5051,37 @@
     "modstats": {
         "summary": "{user} took {total|plural(one|mod action, other|mod actions)} in the last {days} days: {bans|plural(one|ban, other|bans)}, {timeouts|plural(one|timeout, other|timeouts)}, {deletes|plural(one|deleted message, other|deleted messages)}, {warns|plural(one|warning, other|warnings)}",
         "none": "{user} took no mod actions in the last {days} days"
+    },
+    "emoteEditor": {
+        "added": "susgeeOK ({platform}) Added emote {emote}",
+        "addedMany": "susgeeOK ({platform}) Added: {emotes}",
+        "nothingAdded": "susgeeDank ({platform}) Nothing added",
+        "removed": "susgeeOK ({platform}) Removed emote {emote}",
+        "removedMany": "susgeeOK ({platform}) Removed: {emotes}",
+        "renamed": "susgeeOK ({platform}) Renamed {oldName} to {newName}",
+        "replaced": "susgeeOK ({platform}) Replaced {oldEmote} with {newEmote}",
+        "replacedAs": "susgeeOK ({platform}) Replaced {oldEmote} with {newEmote} as {name}",
+        "replaceFailed": "susgeeDank ({platform}) Couldn't add {emote}, {old} is back in: {reason}",
+        "slots": "({count|number}/{capacity|number})",
+        "exists": "susgeeDank ({platform}) {emote} is already in as {name}",
+        "nameTaken": "susgeeDank ({platform}) The name {name} is already taken",
+        "full": "susgeeDank ({platform}) The emote set is full ({count|number}/{capacity|number})",
+        "private": "susgeeDank ({platform}) {emote} is private and can't be added",
+        "notInSet": "susgeeDank ({platform}) {emote} isn't in this channel",
+        "noneFound": "susgeeDank ({platform}) None of these are in this channel: {emotes}",
+        "sameName": "susgeeDank ({platform}) {emote} already has that name",
+        "renameUnsupported": "susgeeDank ({platform}) can't rename emotes",
+        "botNotEditor": "susgeeDank Susgeebot isn't a ({platform}) editor in this channel. Add me here: {url}",
+        "comingSoon": "susgeeDank ({platform}) is coming soon, only (7TV) works for now",
+        "asSingle": "susgeeDank as: only works with a single emote",
+        "lists": {
+            "notFound": "Not found: {emotes}",
+            "notInSet": "Not in: {emotes}",
+            "exists": "Already in: {emotes}",
+            "taken": "Name taken: {emotes}",
+            "private": "Private: {emotes}",
+            "full": "No room left: {emotes}",
+            "failed": "Failed: {emotes}"
+        }
     }
 }
