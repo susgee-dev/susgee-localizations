@@ -765,7 +765,14 @@
         "notOptOutCommand": "susgeeDank {command} is not a command you can opt out of",
         "list": "You have opted out of the following commands susgeePoint {list}",
         "noList": "susgeeDank You are not opted out of any commands.",
-        "optedOutOfAllList": "susgeeOK You are opted out from all commands."
+        "optedOutOfAllList": "susgeeOK You are opted out from all commands.",
+        "self": "susgeeDank you cannot list yourself, the commands always work on you",
+        "namesAndExcept": "susgeeDank use either names or except:, not both",
+        "tooMany": "susgeeDank you can list at most {max} people per command",
+        "successExcept": "susgeeOK you have opted out of {command} for everyone except {users}",
+        "blockedUsers": "susgeeOK {users} can no longer use {command} on you",
+        "listExcept": "{command} (except {users})",
+        "listOnly": "{command} (only {users})"
     },
     "optIn": {
         "success": "susgeeOK you have opted back in to command {command}",
@@ -773,7 +780,9 @@
         "optedIntoAll": "susgeeOK you are now opted in to all commands",
         "cannotOptInSingle": "susgeeDank you are opted out for all commands, you cannot opt in for one single command",
         "nothingToOptIn": "susgeeDank you are already opted in to everything",
-        "notOptOutCommand": "susgeeDank {command} is not a command you can opt out of"
+        "notOptOutCommand": "susgeeDank {command} is not a command you can opt out of",
+        "allowedUsers": "susgeeOK {users} can use {command} on you again",
+        "notInList": "susgeeDank {users} were not blocked from {command}"
     },
     "permissions": {
         "insufficient": {
@@ -825,8 +834,7 @@
         "other": "i will remind {user|antiPing}",
         "pastDate": "susgeeDank you can't set reminders for the past",
         "self": "i will remind you",
-        "tooFarAway": "susgeeDank you cannot create a reminder more than 2 years in the future",
-        "userBlocked": "susgeePoint You are blocked from reminding {user|antiPing}"
+        "tooFarAway": "susgeeDank you cannot create a reminder more than 2 years in the future"
     },
     "reminder": {
         "tooLong": "@{receiver} your reminders are too long for chat susgeePoint {paste}",
@@ -1519,11 +1527,14 @@
         },
         "optOut": {
             "description": "opts you out of being targeted by one or all commands",
-            "usage": "[all | list | <command>]"
+            "usage": "[all | list | <command>] [users…] [except:users]",
+            "flags": {
+                "except": "Opts you out for everyone except these people, e.g. except:lucas,zoe"
+            }
         },
         "optIn": {
             "description": "opts you back in to being targeted by one or all commands",
-            "usage": "[all | <command>]"
+            "usage": "[all | <command>] [users…]"
         },
         "paint": {
             "usage": "<User | Paint>",
@@ -1779,11 +1790,11 @@
             "description": "Generates a summary of the current chat history."
         },
         "block": {
-            "description": "Blocks a user from targeting you with specific commands.",
+            "description": "Blocks a user from setting reminders for you. Same as ?optout remind <user>.",
             "usage": "<User>"
         },
         "unblock": {
-            "description": "Unblocks a user from targeting you with specific commands.",
+            "description": "Lets a user set reminders for you again. Same as ?optin remind <user>.",
             "usage": "<User>",
             "notBlocked": "susgeeDank {user|antiPing} is not blocked.",
             "success": "susgeeOK You have successfully unblocked {user|antiPing}"
@@ -3640,7 +3651,17 @@
                 "locationHint": "Used when you run weather commands without a city. Only you can see it here, and the bot never shows it in chat.",
                 "optOut": "Opt out of commands",
                 "optOutPlaceholder": "Choose commands…",
-                "optOutHint": "Nobody can use these commands on you."
+                "optOutHint": "Nobody can use these commands on you. Add exceptions below.",
+                "people": "Specific people",
+                "peopleHint": "For a command you opted out of, the people listed here may still use it on you. For any other command, only the people listed here are blocked. ?block in chat adds people to remind here.",
+                "peopleEmpty": "No one listed.",
+                "peopleCommand": "Command",
+                "peoplePlaceholder": "Username…",
+                "peopleAllow": "May use it",
+                "peopleDeny": "Blocked",
+                "peopleAddAllow": "Allow",
+                "peopleAddDeny": "Block",
+                "peopleRemove": "Remove {name}"
             },
             "pings": {
                 "title": "Notifications",
@@ -3659,14 +3680,6 @@
                 "atInChannel": "{name} in #{channel}, {date}",
                 "delete": "Delete reminder {id}",
                 "empty": "No pending reminders."
-            },
-            "blocks": {
-                "title": "Blocked users",
-                "description": "These users cannot target you with commands like ?remind or ?hug. Same as ?block in chat.",
-                "empty": "You have not blocked anyone.",
-                "add": "Block",
-                "placeholder": "Username…",
-                "remove": "Unblock {name}"
             }
         },
         "guide": {
@@ -3889,13 +3902,6 @@
                 "idInvalid": "The bible ID must be a positive number.",
                 "notFound": "There is no bible entry with ID {id}."
             },
-            "block": {
-                "loginMissing": "No username given.",
-                "userNotFound": "User \"{login}\" not found.",
-                "self": "You cannot block yourself.",
-                "exists": "\"{login}\" is already blocked.",
-                "notFound": "This user is not blocked."
-            },
             "birthday": {
                 "loginMissing": "No username given.",
                 "dateInvalid": "That date does not exist.",
@@ -4086,6 +4092,14 @@
                     "denied": "Susgeebot may not do that in this channel, it needs to be a mod.",
                     "failed": "Twitch did not accept this. Try again later."
                 }
+            },
+            "optOut": {
+                "self": "You cannot add yourself.",
+                "exists": "\"{login}\" is already listed.",
+                "tooMany": "You can list at most {max} people per command.",
+                "notFound": "This user is not listed.",
+                "loginMissing": "No username given.",
+                "userNotFound": "User \"{login}\" not found."
             }
         },
         "admin": {
@@ -4729,7 +4743,8 @@
             "string": "text",
             "number": "a number",
             "boolean": "true or false",
-            "channel": "a channel name"
+            "channel": "a channel name",
+            "users": "a list of names, separated by commas"
         }
     },
     "stream": {

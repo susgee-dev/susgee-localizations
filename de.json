@@ -765,7 +765,14 @@
         "notOptOutCommand": "susgeeDank {command} ist kein Command, von dem du dich ausschliessen kannst",
         "list": "Du bist von folgenden Commands ausgeschlossen susgeePoint {list}",
         "noList": "susgeeDank Du bist von keinem Command ausgeschlossen.",
-        "optedOutOfAllList": "susgeeOK Du bist von allen Commands ausgeschlossen."
+        "optedOutOfAllList": "susgeeOK Du bist von allen Commands ausgeschlossen.",
+        "self": "susgeeDank Dich selbst kannst du nicht eintragen, auf dich wirken die Commands immer",
+        "namesAndExcept": "susgeeDank Entweder Namen oder except:, nicht beides",
+        "tooMany": "susgeeDank Du kannst pro Command höchstens {max} Leute eintragen",
+        "successExcept": "susgeeOK Du hast dich von {command} für alle ausser {users} ausgeschlossen",
+        "blockedUsers": "susgeeOK {users} kann {command} nicht mehr auf dich anwenden",
+        "listExcept": "{command} (ausser {users})",
+        "listOnly": "{command} (nur {users})"
     },
     "optIn": {
         "success": "susgeeOK Du nimmst wieder an {command} teil",
@@ -773,7 +780,9 @@
         "optedIntoAll": "susgeeOK Du nimmst jetzt wieder an allen Commands teil",
         "cannotOptInSingle": "susgeeDank Du bist von allen Commands ausgeschlossen, du kannst nicht an einzelnen Commands wieder teilnehmen",
         "nothingToOptIn": "susgeeDank Du nimmst bereits an allen Commands teil",
-        "notOptOutCommand": "susgeeDank {command} ist kein Command, an dem du wieder teilnehmen kannst"
+        "notOptOutCommand": "susgeeDank {command} ist kein Command, an dem du wieder teilnehmen kannst",
+        "allowedUsers": "susgeeOK {users} kann {command} wieder auf dich anwenden",
+        "notInList": "susgeeDank {users} war für {command} nicht gesperrt"
     },
     "permissions": {
         "insufficient": {
@@ -825,8 +834,7 @@
         "other": "Ich werde {user|antiPing} erinnern",
         "pastDate": "susgeeDank Du kannst keine Reminder für die Vergangenheit setzen",
         "self": "Ich werde dich erinnern",
-        "tooFarAway": "susgeeDank Du kannst keinen Reminder erstellen, der mehr als 2 Jahre in der Zukunft liegt",
-        "userBlocked": "susgeeDank Du bist bei {user|antiPing} für Reminder blockiert"
+        "tooFarAway": "susgeeDank Du kannst keinen Reminder erstellen, der mehr als 2 Jahre in der Zukunft liegt"
     },
     "reminder": {
         "tooLong": "@{receiver} Deine Reminder sind zu lang für den Chat susgeePoint {paste}",
@@ -1519,11 +1527,14 @@
         },
         "optOut": {
             "description": "Schliesst dich als Ziel von einem oder allen Commands aus",
-            "usage": "[all | list | <command>]"
+            "usage": "[all | list | <command>] [users…] [except:users]",
+            "flags": {
+                "except": "Schliesst dich für alle aus ausser diesen Leuten, z. B. except:lucas,zoe"
+            }
         },
         "optIn": {
             "description": "Lässt dich wieder an einem oder allen Commands teilnehmen",
-            "usage": "[all | <command>]"
+            "usage": "[all | <command>] [users…]"
         },
         "paint": {
             "usage": "<User | Paint>",
@@ -1779,11 +1790,11 @@
             "description": "Erstellt eine Zusammenfassung des aktuellen Chat-Verlaufs."
         },
         "block": {
-            "description": "Blockiert einen User, damit er dich mit bestimmten Commands nicht mehr als Ziel nehmen kann",
+            "description": "Blockiert einen User, damit er dir keine Reminder mehr setzen kann. Gleich wie ?optout remind <user>.",
             "usage": "<User>"
         },
         "unblock": {
-            "description": "Hebt die Blockierung eines Users für bestimmte Commands auf",
+            "description": "Lässt einen User dir wieder Reminder setzen. Gleich wie ?optin remind <user>.",
             "usage": "<User>",
             "notBlocked": "susgeeDank {user|antiPing} ist nicht blockiert.",
             "success": "susgeeOK Du hast die Blockierung von {user|antiPing} aufgehoben"
@@ -3640,7 +3651,17 @@
                 "locationHint": "Wird benutzt, wenn du Wetter-Commands ohne Stadt ausführst. Nur du siehst ihn hier, im Chat zeigt der Bot ihn nie an.",
                 "optOut": "Von Commands ausschliessen",
                 "optOutPlaceholder": "Commands wählen…",
-                "optOutHint": "Niemand kann diese Commands auf dich anwenden."
+                "optOutHint": "Niemand kann diese Commands auf dich anwenden. Ausnahmen trägst du unten ein.",
+                "people": "Bestimmte Personen",
+                "peopleHint": "Bei einem Command, von dem du dich ausgeschlossen hast, dürfen die Leute hier ihn trotzdem auf dich anwenden. Bei allen anderen Commands sind nur die Leute hier gesperrt. ?block im Chat trägt Leute hier bei remind ein.",
+                "peopleEmpty": "Niemand eingetragen.",
+                "peopleCommand": "Command",
+                "peoplePlaceholder": "Username…",
+                "peopleAllow": "Darf",
+                "peopleDeny": "Gesperrt",
+                "peopleAddAllow": "Erlauben",
+                "peopleAddDeny": "Sperren",
+                "peopleRemove": "{name} entfernen"
             },
             "pings": {
                 "title": "Benachrichtigungen",
@@ -3659,14 +3680,6 @@
                 "atInChannel": "{name} in #{channel}, {date}",
                 "delete": "Reminder {id} löschen",
                 "empty": "Keine offenen Reminder."
-            },
-            "blocks": {
-                "title": "Blockierte User",
-                "description": "Diese User können dich nicht mit Commands wie ?remind oder ?hug treffen. Dasselbe wie ?block im Chat.",
-                "empty": "Du hast niemanden blockiert.",
-                "add": "Blockieren",
-                "placeholder": "Username…",
-                "remove": "{name} entblocken"
             }
         },
         "guide": {
@@ -3889,13 +3902,6 @@
                 "idInvalid": "Die Bibel-ID muss eine positive Zahl sein.",
                 "notFound": "Es gibt keinen Bibel-Eintrag mit der ID {id}."
             },
-            "block": {
-                "loginMissing": "Kein Username angegeben.",
-                "userNotFound": "User \"{login}\" nicht gefunden.",
-                "self": "Dich selbst kannst du nicht blockieren.",
-                "exists": "\"{login}\" ist schon blockiert.",
-                "notFound": "Dieser User ist nicht blockiert."
-            },
             "birthday": {
                 "loginMissing": "Kein Username angegeben.",
                 "dateInvalid": "Dieses Datum gibt es nicht.",
@@ -4086,6 +4092,14 @@
                     "denied": "Susgeebot darf das in diesem Channel nicht, er braucht Mod-Rechte.",
                     "failed": "Twitch hat das nicht angenommen. Versuch es später nochmal."
                 }
+            },
+            "optOut": {
+                "self": "Dich selbst kannst du nicht eintragen.",
+                "exists": "„{login}“ ist schon eingetragen.",
+                "tooMany": "Pro Command kannst du höchstens {max} Leute eintragen.",
+                "notFound": "Dieser User ist nicht eingetragen.",
+                "loginMissing": "Kein Username angegeben.",
+                "userNotFound": "User „{login}“ nicht gefunden."
             }
         },
         "admin": {
@@ -4729,7 +4743,8 @@
             "string": "ein Text",
             "number": "eine Zahl",
             "boolean": "true oder false",
-            "channel": "ein Channel-Name"
+            "channel": "ein Channel-Name",
+            "users": "eine Liste von Namen, durch Kommas getrennt"
         }
     },
     "stream": {
