@@ -2524,6 +2524,72 @@
                     "invalidLogin": "Login filters use letters, numbers, and underscores.",
                     "api": "Could not load badge stats."
                 }
+            },
+            "channelProfile": {
+                "title": "{name}",
+                "description": "What Susgeebot does in {name}'s channel: settings, commands, notifications and emotes.",
+                "private": "This channel has turned off its public profile.",
+                "live": "Live",
+                "offline": "Offline",
+                "partner": "Partner",
+                "affiliate": "Affiliate",
+                "openTwitch": "Twitch",
+                "wrappedKicker": "Susgee Wrapped {year}",
+                "wrappedTitle": "{name}'s year in chat",
+                "wrappedCta": "Open",
+                "stats": {
+                    "commands": "Commands, last 7 days",
+                    "commandsSub": "by {users} chatters",
+                    "custom": "Custom commands",
+                    "builtins": "Built-in commands",
+                    "builtinsSub": "of {total} active",
+                    "since": "Susgeebot here since",
+                    "sinceSub": "{days} days",
+                    "hidden": "hidden",
+                    "customSub": "public"
+                },
+                "settingsTitle": "Settings",
+                "settings": {
+                    "prefix": "Prefix",
+                    "language": "Language",
+                    "botMode": "Bot",
+                    "commandsWhenLive": "Commands while live",
+                    "commandsWhenOffline": "Commands while offline",
+                    "notificationsWhenLive": "Notifications while live",
+                    "birthdayGreetings": "Birthday messages",
+                    "bottiesReminder": "Botties reminder",
+                    "logging": "Chat logging"
+                },
+                "botModes": {
+                    "active": "active",
+                    "stvOnly": "7TV only",
+                    "off": "off"
+                },
+                "on": "on",
+                "off": "off",
+                "topCommands": "Most used, last 7 days",
+                "topCommandsEmpty": "No commands used in the last 7 days.",
+                "hiddenStats": "Hidden, this channel is hidden from lookups.",
+                "customCommands": "Custom commands",
+                "customAll": "All custom commands",
+                "emotes": "Top emotes",
+                "emotesEmpty": "No emote usage recorded yet.",
+                "emotesMore": "All emotes",
+                "notifications": "Notifications",
+                "notificationsEmpty": "No global notifications.",
+                "own": {
+                    "dashboard": "Dashboard",
+                    "private": "Your public profile is turned off, only you see this. You can turn it on in the dashboard under Privacy.",
+                    "wrappedTitle": "Your year in chat",
+                    "since": "Susgeebot with you since",
+                    "settingsTitle": "Your settings",
+                    "settingsEdit": "Change in the dashboard",
+                    "customEdit": "Edit in the dashboard",
+                    "hiddenStats": "Hidden, because your channel is hidden from lookups.",
+                    "emotesEmpty": "No emote usage recorded in your chat yet.",
+                    "notificationsEmpty": "You get no global notifications yet.",
+                    "notificationsEdit": "Set up notifications"
+                }
             }
         },
         "common": {
@@ -2761,7 +2827,9 @@
                 "title": "Privacy",
                 "logging": "Log messages in my channel",
                 "hideFromLookups": "Hide my channel from lookups",
-                "hideFromLookupsHint": "The channel no longer shows up in ?ac lists or in the ban search. Commands used inside the channel itself keep working."
+                "hideFromLookupsHint": "The channel no longer shows up in ?ac lists or in the ban search. Commands used inside the channel itself keep working.",
+                "publicProfile": "Public profile page",
+                "publicProfileHint": "Shows commands, notifications and emotes of your channel on susgee.dev/c/{login}. Turned off, only your name stays visible."
             },
             "autoMessages": {
                 "title": "Automatic messages",

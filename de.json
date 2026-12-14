@@ -2524,6 +2524,72 @@
                     "invalidLogin": "Login-Filter nur mit Buchstaben, Zahlen und Unterstrich.",
                     "api": "Badge-Stats konnten nicht geladen werden."
                 }
+            },
+            "channelProfile": {
+                "title": "{name}",
+                "description": "Was Susgeebot im Channel von {name} macht: Einstellungen, Commands, Benachrichtigungen und Emotes.",
+                "private": "Dieser Channel hat sein öffentliches Profil ausgeschaltet.",
+                "live": "Live",
+                "offline": "Offline",
+                "partner": "Partner",
+                "affiliate": "Affiliate",
+                "openTwitch": "Twitch",
+                "wrappedKicker": "Susgee Wrapped {year}",
+                "wrappedTitle": "Das Jahr im Chat von {name}",
+                "wrappedCta": "Ansehen",
+                "stats": {
+                    "commands": "Commands, letzte 7 Tage",
+                    "commandsSub": "von {users} Chattern",
+                    "custom": "Custom Commands",
+                    "builtins": "Eingebaute Commands",
+                    "builtinsSub": "von {total} aktiv",
+                    "since": "Susgeebot hier seit",
+                    "sinceSub": "{days} Tage",
+                    "hidden": "ausgeblendet",
+                    "customSub": "öffentlich"
+                },
+                "settingsTitle": "Einstellungen",
+                "settings": {
+                    "prefix": "Prefix",
+                    "language": "Sprache",
+                    "botMode": "Bot",
+                    "commandsWhenLive": "Commands, wenn live",
+                    "commandsWhenOffline": "Commands, wenn offline",
+                    "notificationsWhenLive": "Benachrichtigungen, wenn live",
+                    "birthdayGreetings": "Geburtstagsnachrichten",
+                    "bottiesReminder": "Botties-Reminder",
+                    "logging": "Chat-Logging"
+                },
+                "botModes": {
+                    "active": "aktiv",
+                    "stvOnly": "nur 7TV",
+                    "off": "aus"
+                },
+                "on": "an",
+                "off": "aus",
+                "topCommands": "Meistgenutzt, letzte 7 Tage",
+                "topCommandsEmpty": "In den letzten 7 Tagen wurde kein Command benutzt.",
+                "hiddenStats": "Ausgeblendet, der Channel ist aus Lookups versteckt.",
+                "customCommands": "Custom Commands",
+                "customAll": "Alle Custom Commands",
+                "emotes": "Top-Emotes",
+                "emotesEmpty": "Noch keine Emote-Nutzung erfasst.",
+                "emotesMore": "Alle Emotes",
+                "notifications": "Benachrichtigungen",
+                "notificationsEmpty": "Keine globalen Benachrichtigungen.",
+                "own": {
+                    "dashboard": "Dashboard",
+                    "private": "Dein öffentliches Profil ist aus, nur du siehst diesen Hinweis. Einschalten kannst du es im Dashboard unter Privatsphäre.",
+                    "wrappedTitle": "Dein Jahr im Chat",
+                    "since": "Susgeebot bei dir seit",
+                    "settingsTitle": "Deine Einstellungen",
+                    "settingsEdit": "Im Dashboard ändern",
+                    "customEdit": "Im Dashboard bearbeiten",
+                    "hiddenStats": "Ausgeblendet, weil dein Channel aus Lookups versteckt ist.",
+                    "emotesEmpty": "In deinem Chat wurde noch keine Emote-Nutzung erfasst.",
+                    "notificationsEmpty": "Du bekommst noch keine globalen Benachrichtigungen.",
+                    "notificationsEdit": "Benachrichtigungen einrichten"
+                }
             }
         },
         "common": {
@@ -2761,7 +2827,9 @@
                 "title": "Privatsphäre",
                 "logging": "Nachrichten in meinem Channel loggen",
                 "hideFromLookups": "Meinen Channel in Abfragen verstecken",
-                "hideFromLookupsHint": "Der Channel taucht nicht mehr in ?ac-Listen oder in der Ban-Suche auf. Commands im Channel selbst funktionieren weiter."
+                "hideFromLookupsHint": "Der Channel taucht nicht mehr in ?ac-Listen oder in der Ban-Suche auf. Commands im Channel selbst funktionieren weiter.",
+                "publicProfile": "Öffentliche Profilseite",
+                "publicProfileHint": "Zeigt Commands, Benachrichtigungen und Emotes deines Channels auf susgee.dev/c/{login}. Ausgeschaltet bleibt nur dein Name sichtbar."
             },
             "autoMessages": {
                 "title": "Automatische Nachrichten",
