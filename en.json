@@ -208,6 +208,20 @@
         "whoAddedThisEmote": "susgeeNoted Emote {emote} was added by {actor|antiPing} {delta|time} ago",
         "yoink": "susgeeOK Emote {emote} yoinked from channel {channel|antiPing} WideHardo Clap"
     },
+    "bttv": {
+        "error": {
+            "notFound": "susgeeDank (BTTV) emote {emote} not found",
+            "notApproved": "susgeeDank (BTTV) {emote} is not approved yet and can't be added",
+            "notAllowed": "susgeeDank (BTTV) {emote} can't be added to this channel",
+            "full": "susgeeDank (BTTV) no space left for {emote}",
+            "forbidden": "susgeeDank Susgeebot isn't allowed to change anything on (BTTV) in this channel. https://betterttv.com/dashboard/editors",
+            "token": "susgeeDank Susgeebot's (BTTV) login has expired, please report this",
+            "api": "susgeeDank (BTTV) ran into an error, try again in a moment",
+            "rateLimit": "susgeeDank (BTTV) rate limit reached, try again in a moment",
+            "invalidName": "susgeeDank (BTTV) doesn't allow this name, only letters and numbers work",
+            "renameUpload": "susgeeDank (BTTV) I can't rename the channel's own uploads"
+        }
+    },
     "8ball": {
         "msg1": "most likely",
         "msg10": "very doubtful",
@@ -5073,7 +5087,7 @@
         "sameName": "susgeeDank ({platform}) {emote} already has that name",
         "renameUnsupported": "susgeeDank ({platform}) can't rename emotes",
         "botNotEditor": "susgeeDank Susgeebot isn't a ({platform}) editor in this channel. Add me here: {url}",
-        "comingSoon": "susgeeDank ({platform}) is coming soon, only (7TV) works for now",
+        "comingSoon": "susgeeDank ({platform}) is coming soon, right now only {available} work",
         "asSingle": "susgeeDank as: only works with a single emote",
         "lists": {
             "notFound": "Not found: {emotes}",
