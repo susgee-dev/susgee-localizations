@@ -3349,7 +3349,7 @@
                 "comingSoon": "(coming soon)",
                 "editor": "Susgeebot is an editor",
                 "notEditor": "Susgeebot is not an editor",
-                "addEditor": "Add as editor",
+                "addEditor": "Add Susgeebot as editor",
                 "unknown": "Status unknown",
                 "flagsHint": "Flags like -7tv, -bttv or from:bttv still work, no matter which platform is set here.",
                 "connect": "Connect {platform}",
