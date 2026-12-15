@@ -1323,8 +1323,8 @@
             "description": "Gibt alle 7TV Emote-Sets von einem Channel zurück"
         },
         "eSearch": {
-            "usage": "[bttv | ffz | seventv] <Emote>",
-            "description": "Suche ein Emote auf bttv/ffz/7tv nach Namen"
+            "usage": "[bttv | ffz | seventv | jiltv] <Emote>",
+            "description": "Suche ein Emote auf bttv/ffz/7tv/jiltv nach Namen"
         },
         "eval": {
             "usage": "<Code>",
