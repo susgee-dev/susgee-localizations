@@ -3357,12 +3357,13 @@
                 "disconnect": "Trennen",
                 "notConnected": "Nicht verbunden",
                 "ownerOnly": "Nur der Broadcaster kann verbinden",
-                "code": "Gib auf {url} den Code {code} ein und bestätige.",
-                "openLink": "Code bestätigen",
+                "openLink": "Seite nochmal öffnen",
                 "waiting": "Warte auf die Bestätigung",
                 "denied": "Die Verbindung wurde abgelehnt.",
                 "expired": "Der Code ist abgelaufen, versuch es nochmal.",
-                "wrongAccount": "Dieser {platform}-Account gehört nicht zu diesem Channel."
+                "wrongAccount": "Dieser {platform}-Account gehört nicht zu diesem Channel.",
+                "compareCode": "Die Seite von {url} ist offen. Vergleiche den Code dort und bestätige.",
+                "failed": "Die Verbindung hat nicht geklappt, versuch es nochmal."
             },
             "import": {
                 "open": "Importieren",

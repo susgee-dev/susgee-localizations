@@ -3357,12 +3357,13 @@
                 "disconnect": "Disconnect",
                 "notConnected": "Not connected",
                 "ownerOnly": "Only the broadcaster can connect",
-                "code": "Enter the code {code} on {url} and confirm.",
-                "openLink": "Confirm code",
+                "openLink": "Open page again",
                 "waiting": "Waiting for confirmation",
                 "denied": "The connection was declined.",
                 "expired": "The code expired, please try again.",
-                "wrongAccount": "This {platform} account doesn't belong to this channel."
+                "wrongAccount": "This {platform} account doesn't belong to this channel.",
+                "compareCode": "The {url} page is open. Compare the code there and confirm.",
+                "failed": "The connection didn't work, please try again."
             },
             "import": {
                 "open": "Import",
