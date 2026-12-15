@@ -1916,11 +1916,12 @@
         },
         "emoteEditor": {
             "flags": {
-                "from": "Plattform: 7tv, bttv oder ffz",
+                "from": "Plattform: 7tv, bttv, ffz oder jiltv",
                 "as": "Eigener Name für das Emote",
                 "7tv": "Auf 7TV",
                 "bttv": "Auf BTTV",
-                "ffz": "Auf FFZ"
+                "ffz": "Auf FFZ",
+                "jiltv": "Auf JilTV"
             }
         }
     },
@@ -3350,7 +3351,18 @@
                 "notEditor": "Susgeebot ist kein Editor",
                 "addEditor": "Als Editor hinzufügen",
                 "unknown": "Status unbekannt",
-                "flagsHint": "Flags wie -7tv, -bttv oder from:bttv funktionieren weiterhin, egal welche Plattform hier eingestellt ist."
+                "flagsHint": "Flags wie -7tv, -bttv oder from:bttv funktionieren weiterhin, egal welche Plattform hier eingestellt ist.",
+                "connect": "Mit {platform} verbinden",
+                "connected": "Verbunden als {account}",
+                "disconnect": "Trennen",
+                "notConnected": "Nicht verbunden",
+                "ownerOnly": "Nur der Broadcaster kann verbinden",
+                "code": "Gib auf {url} den Code {code} ein und bestätige.",
+                "openLink": "Code bestätigen",
+                "waiting": "Warte auf die Bestätigung",
+                "denied": "Die Verbindung wurde abgelehnt.",
+                "expired": "Der Code ist abgelaufen, versuch es nochmal.",
+                "wrongAccount": "Dieser {platform}-Account gehört nicht zu diesem Channel."
             },
             "import": {
                 "open": "Importieren",
@@ -4220,6 +4232,10 @@
                 "notFound": "Dieser User ist nicht eingetragen.",
                 "loginMissing": "Kein Username angegeben.",
                 "userNotFound": "User „{login}“ nicht gefunden."
+            },
+            "emotePlatform": {
+                "notConnectable": "Diese Plattform lässt sich nicht verbinden",
+                "connectFailed": "Die Verbindung konnte nicht gestartet werden, versuch es gleich nochmal"
             }
         },
         "admin": {
@@ -5112,6 +5128,19 @@
             "private": "Privat: {emotes}",
             "full": "Kein Platz mehr: {emotes}",
             "failed": "Fehlgeschlagen: {emotes}"
+        },
+        "noRights": "Du hast auf ({platform}) keine Editor-Rechte in diesem Channel. @{streamer} kann dich mit dem Command {prefix}7tveditor {user} hinzufügen susgeeOK",
+        "notConnected": "susgeeDank ({platform}) ist in diesem Channel nicht verbunden. Der Broadcaster kann das im Dashboard machen: {url}"
+    },
+    "jiltv": {
+        "error": {
+            "notFound": "susgeeDank (JilTV) Emote {emote} nicht gefunden",
+            "forbidden": "susgeeDank Der verbundene (JilTV)-Account darf in diesem Set nichts ändern",
+            "rateLimit": "susgeeDank (JilTV) Rate-Limit erreicht, versuch es gleich nochmal",
+            "invalidName": "susgeeDank (JilTV) erlaubt diesen Namen nicht",
+            "notConnected": "susgeeDank (JilTV) ist in diesem Channel nicht mehr verbunden, der Broadcaster kann das im Dashboard neu verbinden",
+            "noSet": "susgeeDank Dieser Channel hat auf (JilTV) kein aktives Emote-Set",
+            "api": "susgeeDank (JilTV) hatte einen Fehler, versuch es gleich nochmal"
         }
     }
 }
