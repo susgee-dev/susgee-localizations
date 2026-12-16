@@ -3392,7 +3392,8 @@
                 "category": "Search category",
                 "noCategory": "no category",
                 "current": "Current: {game}",
-                "saved": "Saved."
+                "saved": "Saved.",
+                "pending": "Selected: {game}. Applied when you save."
             },
             "emotes": {
                 "title": "Emotes",
@@ -3496,7 +3497,8 @@
                 "cancel": "Cancel",
                 "draw": "Draw",
                 "history": "Recent giveaways",
-                "historyEntries": "{count} entrant(s)"
+                "historyEntries": "{count} entrant(s)",
+                "advanced": "Advanced"
             },
             "metaModeration": "Moderation for {name}",
             "moderation": {
@@ -3708,7 +3710,14 @@
                         "follow": "Follow bot"
                     }
                 },
-                "readOnly": "As a mod you can see everything here, only the streamer or an ambassador can change it. You can use the tester."
+                "readOnly": "As a mod you can see everything here, only the streamer or an ambassador can change it. You can use the tester.",
+                "tabs": {
+                    "general": "General",
+                    "rules": "Rules",
+                    "log": "Test and log",
+                    "stats": "Statistics"
+                },
+                "off": "Moderation is off. You can still prepare rules, they only apply once you turn it on under General."
             },
             "metaModStats": "Mod stats of {name}",
             "modstats": {

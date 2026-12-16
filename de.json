@@ -3392,7 +3392,8 @@
                 "category": "Kategorie suchen",
                 "noCategory": "keine Kategorie",
                 "current": "Aktuell: {game}",
-                "saved": "Gespeichert."
+                "saved": "Gespeichert.",
+                "pending": "Ausgewählt: {game}. Wird mit Speichern übernommen."
             },
             "emotes": {
                 "title": "Emotes",
@@ -3496,7 +3497,8 @@
                 "cancel": "Abbrechen",
                 "draw": "Ziehen",
                 "history": "Letzte Giveaways",
-                "historyEntries": "{count} Teilnehmer"
+                "historyEntries": "{count} Teilnehmer",
+                "advanced": "Erweitert"
             },
             "metaModeration": "Moderation von {name}",
             "moderation": {
@@ -3708,7 +3710,14 @@
                         "follow": "Follow-Bot"
                     }
                 },
-                "readOnly": "Als Mod siehst du hier alles, ändern kann es nur der Streamer oder ein Ambassador. Den Tester kannst du benutzen."
+                "readOnly": "Als Mod siehst du hier alles, ändern kann es nur der Streamer oder ein Ambassador. Den Tester kannst du benutzen.",
+                "tabs": {
+                    "general": "Allgemein",
+                    "rules": "Regeln",
+                    "log": "Test und Log",
+                    "stats": "Statistik"
+                },
+                "off": "Die Moderation ist aus. Regeln kannst du trotzdem vorbereiten, sie greifen erst, wenn du sie unter Allgemein einschaltest."
             },
             "metaModStats": "Mod-Stats von {name}",
             "modstats": {
