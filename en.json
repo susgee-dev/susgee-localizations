@@ -1908,7 +1908,7 @@
             "description": "Shows a mod's actions in this channel over the last 30 days"
         },
         "add": {
-            "description": "Adds emotes, on the channel's default platform or via flag on 7TV, BTTV or FFZ",
+            "description": "Adds emotes, on the channel's default platform or via flag on 7TV, BTTV, FFZ or JilTV",
             "usage": "<emote> (<newName>) | <emote> <emote> …"
         },
         "remove": {

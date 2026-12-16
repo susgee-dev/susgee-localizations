@@ -1908,7 +1908,7 @@
             "description": "Zeigt die Mod-Aktionen eines Mods in diesem Channel der letzten 30 Tage"
         },
         "add": {
-            "description": "Fügt Emotes hinzu, auf der Standard-Plattform des Channels oder per Flag auf 7TV, BTTV oder FFZ",
+            "description": "Fügt Emotes hinzu, auf der Standard-Plattform des Channels oder per Flag auf 7TV, BTTV, FFZ oder JilTV",
             "usage": "<Emote> (<NeuerName>) | <Emote> <Emote> …"
         },
         "remove": {
