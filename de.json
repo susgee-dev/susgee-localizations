@@ -2665,6 +2665,13 @@
                     "notificationsEmpty": "Du bekommst noch keine globalen Benachrichtigungen.",
                     "notificationsEdit": "Benachrichtigungen einrichten"
                 }
+            },
+            "jiltv": {
+                "paintMetaTitle": "JilTV-Paint „{name}“",
+                "fontMetaTitle": "JilTV-Font „{name}“",
+                "fontName": "Font-Name:",
+                "fontNotFoundTitle": "Font nicht gefunden",
+                "fontNotFoundMessage": "Der angefragte Font existiert nicht"
             }
         },
         "common": {
