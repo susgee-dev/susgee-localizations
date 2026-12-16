@@ -1930,7 +1930,9 @@
                 "7tv": "On 7TV",
                 "bttv": "On BTTV",
                 "ffz": "On FFZ",
-                "jiltv": "On JilTV"
+                "jiltv": "On JilTV",
+                "source": "Platform (7tv, bttv, ffz, jiltv) or the channel the emote comes from",
+                "in": "Runs the action in other channels, several separated by commas (admins only)"
             }
         },
         "decoration": {
@@ -1966,6 +1968,10 @@
         "jilSa": {
             "usage": "<user>",
             "description": "Shows a user's supporter status on JilTV"
+        },
+        "undo": {
+            "description": "Undoes your last emote action in this channel, up to two hours later",
+            "usage": "(<user>)"
         }
     },
     "whisper": {
@@ -4943,7 +4949,8 @@
             "boolean": "true or false",
             "channel": "a channel name",
             "users": "a list of names, separated by commas",
-            "platform": "7tv, bttv, ffz or jiltv"
+            "platform": "7tv, bttv, ffz or jiltv",
+            "source": "a platform or a channel name"
         }
     },
     "stream": {
@@ -5189,10 +5196,23 @@
             "taken": "Name taken: {emotes}",
             "private": "Private: {emotes}",
             "full": "No room left: {emotes}",
-            "failed": "Failed: {emotes}"
+            "failed": "Failed: {emotes}",
+            "undoRemoved": "Removed: {emotes}",
+            "undoAdded": "Added back: {emotes}",
+            "undoRenamed": "Renamed back: {emotes}",
+            "undoSkipped": "Not possible: {emotes}"
         },
         "noRights": "You don't have ({platform}) editor rights in this channel. @{streamer} can add you with the command {prefix}7tveditor {user} susgeeOK",
-        "notConnected": "susgeeDank ({platform}) is not connected in this channel. The broadcaster can do that on the dashboard: {url}"
+        "notConnected": "susgeeDank ({platform}) is not connected in this channel. The broadcaster can do that on the dashboard: {url}",
+        "inAdminOnly": "susgeeDank in: is for admins only",
+        "noSource": "susgeeDank ({platform}) Channel {channel|antiPing} has no emote set",
+        "notInSource": "susgeeDank ({platform}) {emote} is not in the set of {channel|antiPing}",
+        "undo": {
+            "ownOnly": "susgeeDank You can only undo your own actions",
+            "nothing": "susgeeDank Nothing to undo in the last {hours} hours",
+            "failed": "susgeeDank ({platform}) This action can no longer be undone",
+            "done": "susgeeOK ({platform}) Undone"
+        }
     },
     "jiltv": {
         "error": {

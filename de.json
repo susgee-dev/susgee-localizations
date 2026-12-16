@@ -1930,7 +1930,9 @@
                 "7tv": "Auf 7TV",
                 "bttv": "Auf BTTV",
                 "ffz": "Auf FFZ",
-                "jiltv": "Auf JilTV"
+                "jiltv": "Auf JilTV",
+                "source": "Plattform (7tv, bttv, ffz, jiltv) oder Channel, aus dem das Emote kommt",
+                "in": "Führt die Aktion in anderen Channels aus, mehrere mit Komma (nur Admins)"
             }
         },
         "decoration": {
@@ -1966,6 +1968,10 @@
         "jilSa": {
             "usage": "<User>",
             "description": "Zeigt den Supporter-Status von einem User bei JilTV an"
+        },
+        "undo": {
+            "description": "Macht deine letzte Emote-Aktion in diesem Channel rückgängig, bis zwei Stunden danach",
+            "usage": "(<User>)"
         }
     },
     "whisper": {
@@ -4943,7 +4949,8 @@
             "boolean": "true oder false",
             "channel": "ein Channel-Name",
             "users": "eine Liste von Namen, durch Kommas getrennt",
-            "platform": "7tv, bttv, ffz oder jiltv"
+            "platform": "7tv, bttv, ffz oder jiltv",
+            "source": "eine Plattform oder ein Channel-Name"
         }
     },
     "stream": {
@@ -5189,10 +5196,23 @@
             "taken": "Name vergeben: {emotes}",
             "private": "Privat: {emotes}",
             "full": "Kein Platz mehr: {emotes}",
-            "failed": "Fehlgeschlagen: {emotes}"
+            "failed": "Fehlgeschlagen: {emotes}",
+            "undoRemoved": "Entfernt: {emotes}",
+            "undoAdded": "Wieder hinzugefügt: {emotes}",
+            "undoRenamed": "Zurückbenannt: {emotes}",
+            "undoSkipped": "Nicht möglich: {emotes}"
         },
         "noRights": "Du hast auf ({platform}) keine Editor-Rechte in diesem Channel. @{streamer} kann dich mit dem Command {prefix}7tveditor {user} hinzufügen susgeeOK",
-        "notConnected": "susgeeDank ({platform}) ist in diesem Channel nicht verbunden. Der Broadcaster kann das im Dashboard machen: {url}"
+        "notConnected": "susgeeDank ({platform}) ist in diesem Channel nicht verbunden. Der Broadcaster kann das im Dashboard machen: {url}",
+        "inAdminOnly": "susgeeDank in: ist nur für Admins",
+        "noSource": "susgeeDank ({platform}) Channel {channel|antiPing} hat kein Emote-Set",
+        "notInSource": "susgeeDank ({platform}) {emote} ist bei {channel|antiPing} nicht drin",
+        "undo": {
+            "ownOnly": "susgeeDank Du kannst nur deine eigenen Aktionen rückgängig machen",
+            "nothing": "susgeeDank Nichts zum Rückgängigmachen in den letzten {hours} Stunden",
+            "failed": "susgeeDank ({platform}) Die Aktion lässt sich nicht mehr rückgängig machen",
+            "done": "susgeeOK ({platform}) Rückgängig gemacht"
+        }
     },
     "jiltv": {
         "error": {
