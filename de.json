@@ -576,6 +576,11 @@
             "added": "(7TV) {kind} \"{name}\" wurde hinzugefügt",
             "removed": "(7TV) {kind} \"{name}\" wurde entfernt",
             "renamed": "(7TV) {kind} \"{oldName}\" wurde umbenannt in \"{newName}\""
+        },
+        "jiltv": {
+            "added": "(JilTV) {kind} \"{name}\" wurde hinzugefügt",
+            "removed": "(JilTV) {kind} \"{name}\" wurde entfernt",
+            "renamed": "(JilTV) {kind} \"{oldName}\" wurde umbenannt in \"{newName}\""
         }
     },
     "gpt": {
@@ -636,9 +641,11 @@
     "leaderboard": {
         "cat": {
             "badges": "(7TV) Badges",
+            "jiltvBadges": "(JilTV) Badges",
             "botties": "Botties",
             "commands": "Commands",
             "paints": "(7TV) Paints",
+            "jiltvPaints": "(JilTV) Paints",
             "prestige": "Prestige",
             "treasures": "Schatzkisten"
         },
@@ -726,6 +733,7 @@
         "susgeechangelog": "Neuer Susgee Changelog: {summary} susgeePoint {url}",
         "types": {
             "7tv": "7TV-Cosmetics / Global-Emote-Änderungen",
+            "jiltv": "JilTV-Cosmetics-Änderungen",
             "twitch": "Änderungen an Twitch Global Emotes / Badges",
             "blog": "Neue Twitch-Blog-Beiträge",
             "changelog": "Twitch-Changelog-Änderungen",
@@ -1076,11 +1084,11 @@
         },
         "7tvSa": {
             "usage": "<User>",
-            "description": "Zeigt den Substatus von einem User bei 7TV an"
+            "description": "Zeigt den Substatus von einem User bei 7TV an, mit jilsa den Supporter-Status bei JilTV"
         },
         "7tvUser": {
             "usage": "<User>",
-            "description": "Sucht einen User auf 7TV"
+            "description": "Sucht einen User auf 7TV, mit jiluser auf JilTV"
         },
         "7tvlog": {
             "description": "Zeigt die letzten 7TV-Emote-Änderungen im Channel"
@@ -1135,7 +1143,8 @@
             "description": "Sendet den Link zum Profilbild eines Users"
         },
         "badge": {
-            "description": "Zeigt die aktuelle 7TV Badge von einem User an"
+            "description": "Zeigt ein 7TV-, JilTV- oder Twitch-Badge oder das aktive Badge von einem User an, ohne Flag auf der Standard-Emote-Plattform des Channels",
+            "usage": "<User | Badge>"
         },
         "ban": {
             "usage": "<User>",
@@ -1552,7 +1561,7 @@
         },
         "paint": {
             "usage": "<User | Paint>",
-            "description": "Zeigt Infos zu einem Paint oder die aktuelle 7TV Paint von einem User an"
+            "description": "Zeigt ein 7TV- oder JilTV-Paint oder das aktive Paint von einem User an, ohne Flag auf der Standard-Emote-Plattform des Channels"
         },
         "paste": {
             "description": "Link zur Susgee-Paste"
@@ -1703,7 +1712,7 @@
             "description": "Zeigt, wie viele Timeouts ein User in einem Channel hat"
         },
         "topBadges": {
-            "description": "Zeigt die Top 5 der aktiven 7TV-Badges an"
+            "description": "Zeigt die Top 10 der aktiven 7TV- oder JilTV-Badges an"
         },
         "topBans": {
             "usage": "<Channel>",
@@ -1717,7 +1726,7 @@
             "description": "Zeigt die Top 10 Commands von Susgeebot an"
         },
         "topPaints": {
-            "description": "Zeigt die Top 5 der aktiven 7TV-Paints an"
+            "description": "Zeigt die Top 10 der aktiven 7TV- oder JilTV-Paints an"
         },
         "topSubGifts": {
             "usage": "[alltime | today | yesterday | month | date (Format: 2024-06-26)] <Channel>",
@@ -1923,6 +1932,32 @@
                 "ffz": "Auf FFZ",
                 "jiltv": "Auf JilTV"
             }
+        },
+        "decoration": {
+            "usage": "<User | Decoration>",
+            "description": "Zeigt eine JilTV-Decoration oder die aktive Decoration von einem User an"
+        },
+        "font": {
+            "usage": "<User | Font>",
+            "description": "Zeigt einen JilTV-Font oder den aktiven Font von einem User an"
+        },
+        "cosmetics": {
+            "usage": "<User>",
+            "description": "Zeigt, wie viele 7TV- oder JilTV-Cosmetics ein User besitzt",
+            "flags": {
+                "twitch": "Auf Twitch",
+                "owners": "Nach Besitzern statt nach aktiven Usern sortieren"
+            }
+        },
+        "rarest": {
+            "usage": "[paint | badge | decoration | font]",
+            "description": "Zeigt die 10 JilTV-Cosmetics mit den wenigsten Besitzern an"
+        },
+        "rewards": {
+            "description": "Zeigt die aktuellen monatlichen JilTV-Rewards an"
+        },
+        "jilStats": {
+            "description": "Zeigt, wie viele User, Emotes und Channels JilTV hat"
         }
     },
     "whisper": {
@@ -2738,6 +2773,7 @@
             "subgift": "Subgifts",
             "affiliate": "Affiliate-Status",
             "7tv": "7TV-Cosmetics & Global-Emotes",
+            "jiltv": "JilTV-Cosmetics",
             "twitchglobals": "Twitch Global-Emotes & Badges",
             "blog": "Twitch-Blog",
             "changelog": "Twitch-Changelog",
@@ -3847,7 +3883,7 @@
             },
             "types": {
                 "title": "Typen",
-                "lead": "Elf Typen. Manche beobachten einen bestimmten Channel, der Rest ist global.",
+                "lead": "Zwölf Typen. Manche beobachten einen bestimmten Channel, der Rest ist global.",
                 "headers": {
                     "type": "Typ",
                     "fires": "Löst aus, wenn",
@@ -3871,6 +3907,7 @@
                     "subgift": "Du bekommst ein Subgift, irgendwo auf Twitch.",
                     "affiliate": "Ein Channel wird Twitch-Affiliate.",
                     "7tv": "7TV ändert seine globalen Emotes, Paints oder Badges.",
+                    "jiltv": "JilTV fügt Paints, Badges, Decorations oder Fonts hinzu, benennt sie um oder entfernt sie.",
                     "twitchglobals": "Twitch ändert seine globalen Emotes oder Badges.",
                     "blog": "Twitch veröffentlicht einen neuen Blog-Artikel.",
                     "changelog": "Der Twitch-Entwickler-Changelog wird aktualisiert.",
@@ -4882,7 +4919,7 @@
             "boolean": "true oder false",
             "channel": "ein Channel-Name",
             "users": "eine Liste von Namen, durch Kommas getrennt",
-            "platform": "7tv, bttv oder ffz"
+            "platform": "7tv, bttv, ffz oder jiltv"
         }
     },
     "stream": {
@@ -5142,6 +5179,77 @@
             "notConnected": "susgeeDank (JilTV) ist in diesem Channel nicht mehr verbunden, der Broadcaster kann das im Dashboard neu verbinden",
             "noSet": "susgeeDank Dieser Channel hat auf (JilTV) kein aktives Emote-Set",
             "api": "susgeeDank (JilTV) hatte einen Fehler, versuch es gleich nochmal"
+        }
+    },
+    "cosmetics": {
+        "kind": {
+            "paint": "Paint",
+            "badge": "Badge",
+            "decoration": "Decoration",
+            "font": "Font"
+        },
+        "count": {
+            "paint": "{count|plural(one|Paint, other|Paints)}",
+            "badge": "{count|plural(one|Badge, other|Badges)}",
+            "decoration": "{count|plural(one|Decoration, other|Decorations)}",
+            "font": "{count|plural(one|Font, other|Fonts)}"
+        },
+        "rarities": {
+            "COMMON": "Common",
+            "UNCOMMON": "Uncommon",
+            "RARE": "Rare",
+            "EPIC": "Epic",
+            "LEGENDARY": "Legendary",
+            "MYTHIC": "Mythic"
+        },
+        "name": "{kind|include}: {name}",
+        "rarity": "Rarity: {rarity|include}",
+        "owned": "{owned|plural(one|Besitzer, other|Besitzer)} ({percent|number} %)",
+        "rank": "Platz {rank} nach Besitzern",
+        "active": "{active|plural(one|User trägt es, other|User tragen es)}",
+        "exclusive": "exklusiv",
+        "tradeLocked": "nicht handelbar",
+        "tenure": "für {months|plural(one|Monat, other|Monate)} Support",
+        "designers": "von {designers}",
+        "none": "kein {kind|include} aktiv",
+        "notFound": "susgeeDank Kein {kind|include} oder User gefunden",
+        "inventory": {
+            "empty": "besitzt keine Cosmetics",
+            "rarest": "am seltensten: {kind|include} \"{name}\" ({owned|plural(one|Besitzer, other|Besitzer)})"
+        },
+        "rarest": {
+            "text": "Top 10 seltenste (JilTV) Cosmetics susgeePoint {leaderboard}",
+            "entry": "{kind|include} \"{name}\": {owned|number}",
+            "none": "(JilTV) noch keine Cosmetics mit Besitzern"
+        },
+        "rewards": {
+            "text": "{platform} aktuelle Rewards susgeePoint {rewards}",
+            "entry": "{kind|include} \"{name}\" (bis {date|date})",
+            "none": "gerade keine Rewards verfügbar"
+        },
+        "stats": {
+            "users": "{count|plural(one|User, other|User)}",
+            "emotes": "{count|plural(one|Emote, other|Emotes)}",
+            "channels": "{count|plural(one|Channel, other|Channels)}"
+        },
+        "sub": {
+            "since": "Supporter seit {months|plural(one|Monat, other|Monaten)}",
+            "past": "war {months|plural(one|Monat, other|Monate)} Supporter",
+            "never": "war noch nie (JilTV) Supporter",
+            "gifted": "geschenkt"
+        },
+        "user": {
+            "owned": "besitzt {count|plural(one|Cosmetic, other|Cosmetics)}",
+            "personalSet": "Personal Set: {count|number} / {capacity|number}",
+            "followers": "{count|plural(one|Follower, other|Follower)}"
+        },
+        "twitch": {
+            "held": "bei {held|number} von {checked|number} geprüften Usern im Inventar",
+            "worn": "von {worn|plural(one|User, other|Usern)} im Chat getragen",
+            "active": "{active|number} aktiv in den letzten {days} Tagen",
+            "seen": "mit {count|plural(one|Badge, other|Badges)} gesehen",
+            "recent": "zuletzt: {badges}",
+            "unseen": "noch mit keinem Badge gesehen"
         }
     }
 }
