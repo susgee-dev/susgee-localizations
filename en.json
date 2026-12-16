@@ -1084,11 +1084,11 @@
         },
         "7tvSa": {
             "usage": "<user>",
-            "description": "Shows a user's sub status on (7TV), or the supporter status on JilTV with jilsa"
+            "description": "Shows a user's sub status on (7TV)"
         },
         "7tvUser": {
             "usage": "<user>",
-            "description": "searches for a user on 7TV, or on JilTV with jiluser"
+            "description": "searches for a user on 7TV"
         },
         "7tvlog": {
             "description": "shows recent 7TV emote changes in the channel"
@@ -1958,6 +1958,14 @@
         },
         "jilStats": {
             "description": "shows how many users, emotes and channels JilTV has"
+        },
+        "jilUser": {
+            "usage": "<user>",
+            "description": "searches for a user on JilTV"
+        },
+        "jilSa": {
+            "usage": "<user>",
+            "description": "Shows a user's supporter status on JilTV"
         }
     },
     "whisper": {
