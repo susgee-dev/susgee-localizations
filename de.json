@@ -3167,7 +3167,10 @@
                     "spam": "Spam",
                     "rude": "Derb",
                     "botties": "Botties"
-                }
+                },
+                "uses": "Aufrufe: {count}",
+                "usesHint": "Aufrufe in den letzten 30 Tagen",
+                "sortByUse": "Meistgenutzt zuerst"
             },
             "notifications": {
                 "announcements": "Channel-Ankündigungen",
@@ -3820,6 +3823,12 @@
                     "approve_unban_request": "Entbannung angenommen",
                     "deny_unban_request": "Entbannung abgelehnt"
                 }
+            },
+            "usage": {
+                "title": "Nutzung",
+                "description": "Built-in und Custom Commands in den letzten {days} Tagen. Custom Commands werden erst seit Kurzem gezählt.",
+                "calls": "Aufrufe",
+                "users": "User"
             }
         },
         "settings": {

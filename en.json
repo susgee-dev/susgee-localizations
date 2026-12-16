@@ -3167,7 +3167,10 @@
                     "spam": "Spam",
                     "rude": "Rude",
                     "botties": "Botties"
-                }
+                },
+                "uses": "Uses: {count}",
+                "usesHint": "Uses in the last 30 days",
+                "sortByUse": "Most used first"
             },
             "notifications": {
                 "announcements": "Channel announcements",
@@ -3820,6 +3823,12 @@
                     "approve_unban_request": "Unban request approved",
                     "deny_unban_request": "Unban request denied"
                 }
+            },
+            "usage": {
+                "title": "Usage",
+                "description": "Built-in and custom commands in the last {days} days. Custom commands have only been counted recently.",
+                "calls": "Uses",
+                "users": "Users"
             }
         },
         "settings": {
