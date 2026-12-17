@@ -3820,7 +3820,7 @@
                 "optOutPlaceholder": "Elige comandos…",
                 "optOutHint": "Nadie puede usar estos comandos sobre ti. Añade excepciones abajo.",
                 "people": "Personas concretas",
-                "peopleHint": "En un comando del que te diste de baja, las personas de aquí pueden seguir usándolo sobre ti. En cualquier otro comando, solo las personas de aquí están bloqueadas. ?block en el chat añade gente aquí para remind.",
+                "peopleHint": "Si te excluiste de un comando, las personas de esta lista aún pueden usarlo contigo. En todos los demás comandos, solo estas personas están bloqueadas. En el chat: ?optout <comando> <usuario>, o ?block <usuario> para recordatorios.",
                 "peopleEmpty": "No hay nadie.",
                 "peopleCommand": "Comando",
                 "peoplePlaceholder": "Nombre de usuario…",

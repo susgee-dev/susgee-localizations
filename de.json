@@ -3820,7 +3820,7 @@
                 "optOutPlaceholder": "Commands wählen…",
                 "optOutHint": "Niemand kann diese Commands auf dich anwenden. Ausnahmen trägst du unten ein.",
                 "people": "Bestimmte Personen",
-                "peopleHint": "Bei einem Command, von dem du dich ausgeschlossen hast, dürfen die Leute hier ihn trotzdem auf dich anwenden. Bei allen anderen Commands sind nur die Leute hier gesperrt. ?block im Chat trägt Leute hier bei remind ein.",
+                "peopleHint": "Hast du dich von einem Command abgemeldet, dürfen die Leute hier ihn trotzdem bei dir nutzen. Bei allen anderen Commands sind genau diese Leute gesperrt. Im Chat geht das mit ?optout <Command> <User>, für Reminder kurz ?block <User>.",
                 "peopleEmpty": "Niemand eingetragen.",
                 "peopleCommand": "Command",
                 "peoplePlaceholder": "Username…",

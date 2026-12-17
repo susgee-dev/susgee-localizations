@@ -3820,7 +3820,7 @@
                 "optOutPlaceholder": "Choose commands…",
                 "optOutHint": "Nobody can use these commands on you. Add exceptions below.",
                 "people": "Specific people",
-                "peopleHint": "For a command you opted out of, the people listed here may still use it on you. For any other command, only the people listed here are blocked. ?block in chat adds people to remind here.",
+                "peopleHint": "If you opted out of a command, the people listed here can still use it on you. For all other commands, only these people are blocked. In chat: ?optout <command> <user>, or ?block <user> for reminders.",
                 "peopleEmpty": "No one listed.",
                 "peopleCommand": "Command",
                 "peoplePlaceholder": "Username…",

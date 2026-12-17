@@ -3820,7 +3820,7 @@
                 "optOutPlaceholder": "commands wielen…",
                 "optOutHint": "keen kann dës commands op dech uwenden. ausnamen dréis du ënnen an.",
                 "people": "Bestëmmt leit",
-                "peopleHint": "bei engem command, vun deem s du dech ofgemellt hues, däerfen d'leit hei e trotzdem op dech uwenden. bei all anere commands sinn nëmmen d'leit hei gespaart. ?block am chat dréit leit hei bei remind an.",
+                "peopleHint": "Wanns de dech vun engem command ofgemellt hues, däerfen d'leit hei en trotzdeem bei dir notzen. Bei allen anere commands sinn just dës leit gespaart. Am chat: ?optout <command> <notzer>, fir reminder kuerz ?block <notzer>.",
                 "peopleEmpty": "keen agedroen.",
                 "peopleCommand": "Command",
                 "peoplePlaceholder": "Username…",
