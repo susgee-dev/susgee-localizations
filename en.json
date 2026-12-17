@@ -32,9 +32,7 @@
             "emote": "susgeeDank emote {emote} is not a twitch emote",
             "permission": "susgeeDank permission {permission} does not exist. available permissions: {permissions}",
             "user": "susgeeDank user {user} not found",
-            "userPlatform": "susgeeDank user {user|antiPing} not found on {platform}",
-            "userOrBadge": "susgeeDank no badge or user found",
-            "userOrPaint": "susgeeDank no paint or user found"
+            "userPlatform": "susgeeDank user {user|antiPing} not found on {platform}"
         },
         "unknown": {
             "category": "(no category)",
@@ -46,9 +44,6 @@
         "userOptOut": "susgeeDank this user has opted out of logging"
     },
     "toggle": {
-        "are": {
-            "changed": "susgeeOK {type|include} are now {state|include}"
-        },
         "channel": {
             "changed": "susgeeOK {type|include} for {channel|antiPing} are now {state|include}"
         },
@@ -74,7 +69,6 @@
         "badge": {
             "active": "{active|plural(one|user has, other|users have)} this badge active",
             "name": "badge: {badge}",
-            "none": "no active badge",
             "owned": "{owned|plural(one|user owns, other|users own)} this badge",
             "added": "added {date|time} ago"
         },
@@ -89,16 +83,7 @@
         },
         "emote": {
             "added": "susgeeOK added emote {emote}",
-            "removed": "susgeeOK removed emote {emote}",
-            "renamed": "susgeeOK {oldName} renamed to {newName}",
-            "replaced": "susgeeOK {oldEmote} replaced with {newEmote}",
-            "yoinked": "susgeeOK emote {emote} stolen from {channel|antiPing}",
             "fromChannel": "from the channel {channel|antiPing}"
-        },
-        "emotes": {
-            "removed": "removed emotes: {emotes}",
-            "notRemoved": "not removed emotes: {emotes}",
-            "notFound": "not found emotes: {emotes}"
         },
         "emoteSet": {
             "capacity": "capacity: {count|number} / {capacity|number}",
@@ -124,7 +109,6 @@
             "emoteNotFound": "susgeeDank emote {emote} not found",
             "emoteNotFoundInSet": "susgeeDank emote {emote} not found in this set",
             "emoteLinkNotFound": "susgeeDank no emote found with this link",
-            "noEmotesFoundToRemove": "susgeeDank no emotes found to remove",
             "emoteSetFull": "susgeeDank emote not added, the set is already full",
             "emoteSetLimitReached": "susgeeDank the maximum number of emote sets has been reached. Delete an unused set on https://7tv.app and try again",
             "invalidName": "susgeeDank emote-name contains a character which is not allowed by (7TV)",
@@ -135,7 +119,6 @@
             "noEditor": "susgeeDank Susgeebot is not a (7TV) editor for this channel. add me as an editor on https://7tv.app/settings/editors",
             "noEmoteSetCreation": "susgeeDank the bot does not have the permission to create a new emote-set. https://7tv.app/settings/editors",
             "noActiveEmoteSetChange": "susgeeDank the bot does not have the permission to change the active emote-set. https://7tv.app/settings/editors",
-            "privateEmote": "susgeeDank emote {emote} is private and can't be added",
             "ezGifError": "susgeeDank Currently only emote links from BTTV, 7TV and FFZ are supported",
             "cantStealFromSelf": "susgeeDank you can't steal your own emotes",
             "emoteSetNotOwned": "susgeeDank this emote-set does not belong to {channel|antiPing}",
@@ -145,7 +128,6 @@
         "paint": {
             "active": "{active|plural(one|user has, other|users have)} this paint active",
             "name": "paint: {paint}",
-            "none": "no active paint",
             "owned": "{owned|plural(one|user owns, other|users own)} this paint",
             "added": "added {date|time} ago"
         },
@@ -420,7 +402,7 @@
         "messages": "{messages|plural(one|logged message, other|logged messages)}"
     },
     "channelSettings": {
-        "dashboard": "susgeePoint The settings for this channel live in the dashboard: {url}"
+        "dashboard": "susgeePoint The settings for {channel} live in the dashboard: {url}"
     },
     "chat": {
         "noData": "i have no data from this user",
@@ -788,7 +770,6 @@
         "notOptOutCommand": "susgeeDank {command} is not a command you can opt out of",
         "list": "You have opted out of the following commands susgeePoint {list}",
         "noList": "susgeeDank You are not opted out of any commands.",
-        "optedOutOfAllList": "susgeeOK You are opted out from all commands.",
         "self": "susgeeDank you cannot list yourself, the commands always work on you",
         "namesAndExcept": "susgeeDank use either names or except:, not both",
         "tooMany": "susgeeDank you can list at most {max} people per command",
@@ -1998,7 +1979,6 @@
         "footer": {
             "rightsReserved": "not affiliated with Twitch",
             "privacy": "privacy",
-            "suggestions": "Suggestions",
             "changelog": "Changelog",
             "api": "API"
         },
@@ -2042,7 +2022,7 @@
                         "demos": {
                             "gpt": "Hello @username ! The exact number of Twitch bots can vary since new ones can be created and others might be discontinued. However, some popular Twitch bots include Nightbot, Moobot, and Streamlabs Cloudbot. These bots help with moderating chat, running polls, managing giveaways, and more.",
                             "ezgif": "<ok></ok> <link>https://s.susgee.dev/5C5DH8uz</link>",
-                            "subage": "<glitch></glitch> susgeebot • subscribed to revedtv for 58 months • 57 month streak • Tier 1 sub • renews in 2 months, 21 hours and 33 minutes",
+                            "subage": "<glitch></glitch> susgeebot • subscribed to revedtv for {months|plural(one|month, other|months)} • 57 month streak • Tier 1 sub • renews in 2 months, 21 hours and 33 minutes",
                             "short": "<ok></ok> https://s.susgee.dev/abc123",
                             "weather": "📍 Berlin 🇩🇪 🌥️ weather: Partly cloudy 🌡️ temperature: 18°C 🌡️ feels like: 17°C 💧 humidity: 65% 🌬️ windspeed: 12 km/h 🌅 sunrise: 06:15 🌆 sunset: 20:30",
                             "regex": "<ok></ok> Chatterino regex: /test/i",
@@ -2271,7 +2251,6 @@
             },
             "seventv": {
                 "metaTitle": "7TV editor permissions",
-                "title": "7TV editors",
                 "editorOf": "Editor of <count>{count}</count> channels:"
             },
             "bible": {
@@ -2296,8 +2275,6 @@
             "paint": {
                 "metaTitle": "7TV paint \"{name}\"",
                 "metaNotFound": "Paint not found",
-                "noPaintTitle": "No paint provided",
-                "noPaintMessage": "Please provide a paint ID, paint name or Twitch username in the URL",
                 "notFoundTitle": "Paint not found",
                 "notFoundMessage": "The paint you requested does not exist",
                 "previewPlaceholder": "Enter text to preview...",
@@ -2333,7 +2310,6 @@
                 "note": "Note (optional)",
                 "noteHint": "Why is the current text wrong?",
                 "submit": "Submit",
-                "submitted": "Submitted",
                 "empty": "No keys match this filter.",
                 "mine": "Your submissions",
                 "mineEmpty": "You have not submitted anything yet.",
@@ -2403,25 +2379,10 @@
                 "channelPlaceholder": "Username or Twitch ID",
                 "search": "Show usage",
                 "refresh": "Refresh",
-                "networkHint": "Live network stats across all logged channels, plus global emotes.",
-                "networkTitle": "Network leaderboard",
-                "networkSubtitle": "Top emotes across every logged channel.",
                 "inactive": "Not in set",
                 "filterSearch": "Filter by emote name or ID…",
                 "empty": "No emotes match these filters.",
-                "showing": "Showing {shown} of {total}",
                 "channelCount": "{count} channels",
-                "stats": {
-                    "emotes": "Emotes",
-                    "uses": "Total uses",
-                    "channelsReached": "Channel hits"
-                },
-                "columns": {
-                    "emote": "Emote",
-                    "uses": "Uses",
-                    "lastUsed": "Last used",
-                    "channels": "Channels"
-                },
                 "activeFilter": {
                     "all": "All",
                     "active": "Active",
@@ -2439,10 +2400,8 @@
                     "api": "Could not load emote usage."
                 },
                 "platformColumns": {
-                    "globals": "Globals",
-                    "bttvFfz": "BTTV / FFZ / JilTV"
+                    "globals": "Globals"
                 },
-                "lastUsed": "Last used",
                 "live": "Live"
             },
             "changelog": {
@@ -2479,15 +2438,10 @@
                 "filterPlaceholder": "Filter by name…",
                 "loadingCatalog": "Loading 7TV catalog…",
                 "catalogError": "Could not load the 7TV catalog",
-                "showing": "Showing {shown} of {total}",
                 "userNotFound": "User not found",
-                "noPaint": "This user has no active 7TV paint",
                 "noCosmetics": "This user has no active 7TV paint or badge",
                 "apiError": "Could not look up this user",
-                "previewText": "Preview text",
-                "openShare": "Open shareable paint page",
                 "pageStatus": "Page {page}/{pages} · showing {shown} of {total}",
-                "chatPreview": "Chat preview",
                 "scopeOwned": "Owned",
                 "scopeGlobal": "All",
                 "ownedHint": "Load a Twitch user to browse their paints and badges.",
@@ -2930,7 +2884,6 @@
                 "publicProfileHint": "Shows commands, notifications and emotes of your channel on susgee.dev/c/{login}. Turned off, only your name stays visible."
             },
             "autoMessages": {
-                "title": "Automatic messages",
                 "birthdayGreetings": "Birthday messages",
                 "bottiesReminder": "Botties reminder"
             },
@@ -3249,7 +3202,6 @@
                     "escalation": "Escalation"
                 },
                 "values": {
-                    "on": "on",
                     "off": "off",
                     "empty": "empty",
                     "defaultText": "default text",
@@ -3628,7 +3580,6 @@
                 "blockedTerms": {
                     "title": "Twitch blocked terms",
                     "description": "The list Twitch filters itself. You can copy it into your phrases or replace it with your phrases.",
-                    "load": "Load",
                     "empty": "Twitch has no blocked terms for this channel.",
                     "remove": "Remove {term}",
                     "term": "Term",
@@ -4438,8 +4389,7 @@
                     "sources": "Sources",
                     "clients": "Clients",
                     "rateLimited": "Rate-limited",
-                    "errors": "Server errors",
-                    "p95": "Latency p95"
+                    "errors": "Server errors"
                 },
                 "clients": {
                     "title": "Top clients",
@@ -4506,12 +4456,7 @@
                 "placeholderChat": "channel"
             },
             "queue": {
-                "running": "being computed",
-                "waiting": "in line",
-                "hour": "finished in the last hour",
-                "done": "wrappeds created",
-                "average": "per Wrapped on average",
-                "background": "Plus {count} that Susgee precomputes on the side"
+                "done": "wrappeds created"
             },
             "countdown": {
                 "days": "days",
@@ -4564,16 +4509,10 @@
                     "body": "Chat Wrappeds only exist for chats Susgee is in and is allowed to log."
                 }
             },
-            "story": {
-                "paused": "Paused",
-                "pause": "Pause",
-                "play": "Play"
-            },
             "intro": {
                 "kicker": "Susgee Wrapped {year}",
                 "bot": "One sec {name}, pulling your logs together…",
-                "title": "Your {year} in chat.",
-                "hint": "Tap to continue, hold to pause"
+                "title": "Your {year} in chat."
             },
             "messages": {
                 "kicker": "Let's just start.",
@@ -4611,9 +4550,7 @@
                 "monthChannel": "was the chat's loudest month.",
                 "quiet": "Quietest was {month}.",
                 "silentFrom": "From {month} on, nothing.",
-                "empty": "{month} stayed completely silent.",
-                "weekday": "Favourite day: {weekday}.",
-                "weekend": "{share}% of it on weekends."
+                "empty": "{month} stayed completely silent."
             },
             "channels": {
                 "kicker": "This is where you hung out.",
@@ -4630,10 +4567,8 @@
                 "title": "Your first message of {year}",
                 "reply": {
                     "a": "Good start.",
-                    "b": "So that's how the year began.",
                     "c": "Well, happy new year then."
                 },
-                "last": "And your last one",
                 "latest": "And your latest one"
             },
             "emotes": {
@@ -4673,20 +4608,12 @@
             },
             "commands": {
                 "kicker": "You and Susgee.",
-                "body": "commands you sent Susgee, {distinct} different ones.",
-                "reminders": "Plus {count} reminders set"
-            },
-            "support": {
-                "kicker": "Thanks for the support.",
-                "months": "months",
-                "sub": "That's how long you've been subbed to {channel}.",
-                "gifts": "subs gifted. Thanks from everyone who got one."
+                "body": "commands you sent Susgee, {distinct} different ones."
             },
             "timeouts": {
                 "kicker": "Let's get to the timeouts.",
                 "body": "timeouts. We just count, we don't judge.",
                 "short": "timeouts, not even a minute in total. Barely counts.",
-                "bans": "Plus {count} bans. Let's leave it there.",
                 "total": "of silence in total",
                 "average": "per timeout",
                 "banLabel": "bans on top"
@@ -4697,13 +4624,11 @@
                 "caps": "messages in all caps",
                 "laughs": "laughs (xD, lol, haha)",
                 "links": "links sent",
-                "longest": "characters in your longest message",
-                "share": "% = share of your messages"
+                "longest": "characters in your longest message"
             },
             "ranks": {
                 "kicker": "Compared to everyone else.",
                 "title": "You're pretty far up there.",
-                "champion": "Nobody was further ahead.",
                 "channel": "at {channel}",
                 "channelOf": "out of {total} people in chat",
                 "commands": "in Susgee commands",
@@ -4756,10 +4681,6 @@
                     }
                 }
             },
-            "empty": {
-                "title": "Not much here.",
-                "body": "You barely wrote anything in {year}. Maybe {next} then."
-            },
             "summary": {
                 "kicker": "Wrapped {year}",
                 "messages": "Messages",
@@ -4768,14 +4689,10 @@
                 "hour": "Favourite time",
                 "emote": "Favourite emote",
                 "type": "Type",
-                "commands": "Commands",
-                "names": "Names",
                 "copy": "Copy link",
                 "copied": "Copied",
                 "image": "Save image",
-                "again": "Watch again",
-                "other": "Someone else",
-                "chat": "How your chat did"
+                "again": "Watch again"
             },
             "card": {
                 "messages": "messages in chat in {year}",
@@ -4871,8 +4788,7 @@
                     "kicker": "Chat Wrapped {year}",
                     "messages": "Messages",
                     "chatters": "People in chat",
-                    "loudest": "Loudest",
-                    "personal": "{name}'s own Wrapped"
+                    "loudest": "Loudest"
                 }
             },
             "bot": {
@@ -4883,7 +4799,6 @@
                 "commands": {
                     "kicker": "People called me a lot.",
                     "body": "commands from {users} people in {channels} chats.",
-                    "day": "{date}: {count|plural(one|command, other|commands)}",
                     "busiest": "My busiest day was {date}, {count} commands in one day.",
                     "months": "was my busiest month."
                 },
@@ -4897,13 +4812,10 @@
                     "body": "Thanks, {name}. I think."
                 },
                 "channels": {
-                    "kicker": "This many chats I'm in.",
                     "body": "{added} of them joined in {year}.",
                     "homes": "Where I got used the most"
                 },
                 "clock": {
-                    "kicker": "I was busiest at",
-                    "hour": "{hour}:00: {count|plural(one|command, other|commands)}",
                     "night": "The middle of the night. I don't sleep anyway.",
                     "day": "And every single day again."
                 },
@@ -4929,8 +4841,7 @@
                     "commands": "Commands",
                     "users": "People",
                     "channels": "Chats",
-                    "top": "Favourite command",
-                    "own": "Your own Wrapped"
+                    "top": "Favourite command"
                 }
             }
         }

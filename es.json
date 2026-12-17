@@ -32,9 +32,7 @@
             "emote": "susgeeDank el emote {emote} no es un emote de twitch",
             "permission": "susgeeDank el permiso {permission} no existe. permisos disponibles: {permissions}",
             "user": "susgeeDank usuario {user} no encontrado",
-            "userPlatform": "susgeeDank usuario {user|antiPing} no encontrado en {platform}",
-            "userOrBadge": "susgeeDank no se encontró badge ni usuario",
-            "userOrPaint": "susgeeDank no se encontró paint ni usuario"
+            "userPlatform": "susgeeDank usuario {user|antiPing} no encontrado en {platform}"
         },
         "unknown": {
             "category": "(sin categoría)",
@@ -46,9 +44,6 @@
         "userOptOut": "susgeeDank este usuario se ha dado de baja del registro"
     },
     "toggle": {
-        "are": {
-            "changed": "susgeeOK {type|include} ahora están {state|include}"
-        },
         "channel": {
             "changed": "susgeeOK {type|include} para {channel|antiPing} ahora están {state|include}"
         },
@@ -58,7 +53,7 @@
             "state": "{type|include} ahora mismo está {state|include}"
         },
         "names": {
-            "7tv": "actualizaciones de emotes (7TV)",
+            "emotes": "actualizaciones de emotes",
             "banMsg": "actualizaciones de bans",
             "command": "comando {command}",
             "updateMsg": "actualizaciones de título/categoría"
@@ -74,7 +69,6 @@
         "badge": {
             "active": "{active|plural(one|usuario tiene, other|usuarios tienen)} este badge activo",
             "name": "insignia: {badge}",
-            "none": "sin badge activo",
             "owned": "{owned|plural(one|usuario posee, other|usuarios poseen)} este badge",
             "added": "añadido hace {date|time}"
         },
@@ -89,16 +83,7 @@
         },
         "emote": {
             "added": "susgeeOK emote {emote} añadido",
-            "removed": "susgeeOK emote {emote} eliminado",
-            "renamed": "susgeeOK {oldName} renombrado a {newName}",
-            "replaced": "susgeeOK {oldEmote} reemplazado por {newEmote}",
-            "yoinked": "susgeeOK emote {emote} robado de {channel|antiPing}",
             "fromChannel": "del canal {channel|antiPing}"
-        },
-        "emotes": {
-            "removed": "emotes eliminados: {emotes}",
-            "notRemoved": "emotes no eliminados: {emotes}",
-            "notFound": "emotes no encontrados: {emotes}"
         },
         "emoteSet": {
             "capacity": "capacidad: {count|number} / {capacity|number}",
@@ -124,7 +109,6 @@
             "emoteNotFound": "susgeeDank emote {emote} no encontrado",
             "emoteNotFoundInSet": "susgeeDank emote {emote} no encontrado en este set",
             "emoteLinkNotFound": "susgeeDank no se encontró ningún emote con este enlace",
-            "noEmotesFoundToRemove": "susgeeDank no se encontraron emotes para eliminar",
             "emoteSetFull": "susgeeDank emote no añadido, el set ya está lleno",
             "emoteSetLimitReached": "susgeeDank se ha alcanzado el número máximo de emote-sets. Elimina un set sin usar en https://7tv.app e inténtalo de nuevo",
             "invalidName": "susgeeDank el nombre del emote contiene un carácter no permitido por (7TV)",
@@ -135,7 +119,6 @@
             "noEditor": "susgeeDank Susgeebot no es editor (7TV) de este canal. añádeme como editor en https://7tv.app/settings/editors",
             "noEmoteSetCreation": "susgeeDank el bot no tiene permiso para crear un emote-set nuevo. https://7tv.app/settings/editors",
             "noActiveEmoteSetChange": "susgeeDank el bot no tiene permiso para cambiar el emote-set activo. https://7tv.app/settings/editors",
-            "privateEmote": "susgeeDank el emote {emote} es privado y no se puede añadir",
             "ezGifError": "susgeeDank ahora mismo solo se admiten enlaces de emotes de BTTV, 7TV y FFZ",
             "cantStealFromSelf": "susgeeDank no puedes robar tus propios emotes",
             "emoteSetNotOwned": "susgeeDank este emote-set no pertenece a {channel|antiPing}",
@@ -145,7 +128,6 @@
         "paint": {
             "active": "{active|plural(one|usuario tiene, other|usuarios tienen)} esta paint activa",
             "name": "paint: {paint}",
-            "none": "sin paint activa",
             "owned": "{owned|plural(one|usuario posee, other|usuarios poseen)} esta paint",
             "added": "añadida hace {date|time}"
         },
@@ -196,7 +178,8 @@
             "actor": "editor {actor|antiPing}",
             "emote": {
                 "added": "emote {emote} añadido",
-                "removed": "emote {emote} eliminado"
+                "removed": "emote {emote} eliminado",
+                "many": "{count} emotes cambiados"
             },
             "emoteSet": {
                 "changed": "emote-set activo cambiado de {old} a {new}",
@@ -207,6 +190,20 @@
         },
         "whoAddedThisEmote": "susgeeNoted el emote {emote} lo añadió {actor|antiPing} hace {delta|time}",
         "yoink": "susgeeOK emote {emote} yoinkeado del canal {channel|antiPing} WideHardo Clap"
+    },
+    "bttv": {
+        "error": {
+            "notFound": "susgeeDank (BTTV) emote {emote} no encontrado",
+            "notApproved": "susgeeDank (BTTV) {emote} aún no está aprobado y no se puede añadir",
+            "notAllowed": "susgeeDank (BTTV) {emote} no se puede añadir a este canal",
+            "full": "susgeeDank (BTTV) no queda espacio para {emote}",
+            "forbidden": "susgeeDank Susgeebot no tiene permiso para cambiar nada en (BTTV) en este canal. https://betterttv.com/dashboard/editors",
+            "token": "susgeeDank el login de (BTTV) de Susgeebot ha caducado, por favor repórtalo",
+            "api": "susgeeDank (BTTV) ha tenido un error, inténtalo de nuevo en un momento",
+            "rateLimit": "susgeeDank (BTTV) rate limit alcanzado, inténtalo de nuevo en un momento",
+            "invalidName": "susgeeDank (BTTV) no permite este nombre, solo letras y números",
+            "renameUpload": "susgeeDank (BTTV) no puedo renombrar los uploads propios del canal"
+        }
     },
     "8ball": {
         "msg1": "muy probable",
@@ -405,7 +402,7 @@
         "messages": "{messages|plural(one|mensaje registrado, other|mensajes registrados)}"
     },
     "channelSettings": {
-        "dashboard": "susgeePoint Los ajustes de este canal están en el dashboard: {url}"
+        "dashboard": "susgeePoint Los ajustes de {channel} están en el dashboard: {url}"
     },
     "chat": {
         "noData": "no tengo datos de este usuario",
@@ -469,6 +466,14 @@
             "taken": "susgeeDank {name} ya lo usa un comando o un alias",
             "brokenSource": "susgeeDank ese comando apunta a un comando eliminado",
             "isLink": "susgeeDank {name} ejecuta el comando de otro canal, edítalo allí"
+        },
+        "flagInvalid": "susgeeDank valor no válido para {flag}: {value}",
+        "variables": {
+            "notLive": "{channel} no está en directo",
+            "live": "{channel} está en directo ahora mismo",
+            "unknown": "desconocido",
+            "notFollowing": "{user} no sigue a {channel}",
+            "noPermission": "(solo mods)"
         }
     },
     "deleteSuggest": {
@@ -554,6 +559,11 @@
             "added": "(7TV) se ha añadido {kind} \"{name}\"",
             "removed": "(7TV) se ha eliminado {kind} \"{name}\"",
             "renamed": "(7TV) {kind} \"{oldName}\" se ha renombrado a \"{newName}\""
+        },
+        "jiltv": {
+            "added": "(JilTV) se ha añadido {kind} \"{name}\"",
+            "removed": "(JilTV) se ha eliminado {kind} \"{name}\"",
+            "renamed": "(JilTV) {kind} \"{oldName}\" se ha renombrado a \"{newName}\""
         }
     },
     "gpt": {
@@ -565,7 +575,8 @@
         "cooldown": "cooldown: {cooldown}s",
         "everyone": "todo el mundo",
         "usage": "uso: {usage|include}",
-        "category": "categoría {category} • {count} comandos • {link}"
+        "category": "categoría {category} • {count} comandos • {link}",
+        "flags": "flags: {flags}"
     },
     "hug": {
         "bot": "MrDestructoid // 🤗",
@@ -613,9 +624,11 @@
     "leaderboard": {
         "cat": {
             "badges": "badges de (7TV)",
+            "jiltvBadges": "badges de (JilTV)",
             "botties": "botties",
             "commands": "comandos",
             "paints": "paints de (7TV)",
+            "jiltvPaints": "paints de (JilTV)",
             "prestige": "prestige",
             "treasures": "cofres del tesoro"
         },
@@ -700,13 +713,14 @@
     "notifications": {
         "blog": "Nuevo post del blog de Twitch: {title} susgeePoint {url}",
         "changelog": "¡Se acaba de actualizar el changelog de desarrolladores de Twitch! susgeePoint {url}",
-        "susgeechangelog": "Nuevo changelog de susgee: {summary} susgeePoint {url}",
+        "susgeechangelog": "Nuevo changelog de Susgee: {summary} susgeePoint {url}",
         "types": {
             "7tv": "cambios de cosmetics / emotes globales de 7TV",
+            "jiltv": "cambios de cosmetics de JilTV",
             "twitch": "cambios de emotes / badges globales de Twitch",
             "blog": "actualizaciones del blog de Twitch",
             "changelog": "actualizaciones del changelog de Twitch",
-            "susgeechangelog": "changelog de susgee"
+            "susgeechangelog": "changelog de Susgee"
         }
     },
     "notify": {
@@ -741,6 +755,11 @@
         "paste": {
             "header": "Notificaciones activas en {channel}",
             "ping": "ping: {users}"
+        },
+        "in": {
+            "notJoined": "Susgeebot no está en {channel}",
+            "noAccess": "No eres mod en {channel}",
+            "where": "en {channel}"
         }
     },
     "optOut": {
@@ -751,7 +770,13 @@
         "notOptOutCommand": "susgeeDank {command} no es un comando del que te puedas dar de baja",
         "list": "Te has dado de baja de los siguientes comandos susgeePoint {list}",
         "noList": "susgeeDank No estás dado de baja de ningún comando.",
-        "optedOutOfAllList": "susgeeOK Estás dado de baja de todos los comandos."
+        "self": "susgeeDank no puedes añadirte a ti mismo, los comandos siempre funcionan contigo",
+        "namesAndExcept": "susgeeDank usa nombres o except:, no ambos",
+        "tooMany": "susgeeDank puedes añadir como máximo {max} personas por comando",
+        "successExcept": "susgeeOK te has dado de baja de {command} para todos excepto {users}",
+        "blockedUsers": "susgeeOK {users} ya no puede usar {command} contigo",
+        "listExcept": "{command} (excepto {users})",
+        "listOnly": "{command} (solo {users})"
     },
     "optIn": {
         "success": "susgeeOK te has vuelto a apuntar al comando {command}",
@@ -759,7 +784,9 @@
         "optedIntoAll": "susgeeOK ahora estás apuntado a todos los comandos",
         "cannotOptInSingle": "susgeeDank estás dado de baja de todos los comandos, no puedes apuntarte a un solo comando",
         "nothingToOptIn": "susgeeDank ya estás apuntado a todo",
-        "notOptOutCommand": "susgeeDank {command} no es un comando del que te puedas dar de baja"
+        "notOptOutCommand": "susgeeDank {command} no es un comando del que te puedas dar de baja",
+        "allowedUsers": "susgeeOK {users} puede volver a usar {command} contigo",
+        "notInList": "susgeeDank {users} no estaba bloqueado para {command}"
     },
     "permissions": {
         "insufficient": {
@@ -811,8 +838,7 @@
         "other": "le recordaré a {user|antiPing}",
         "pastDate": "susgeeDank no puedes poner recordatorios en el pasado",
         "self": "te lo recordaré",
-        "tooFarAway": "susgeeDank no puedes crear un recordatorio a más de 2 años en el futuro",
-        "userBlocked": "susgeePoint Estás bloqueado para recordarle a {user|antiPing}"
+        "tooFarAway": "susgeeDank no puedes crear un recordatorio a más de 2 años en el futuro"
     },
     "reminder": {
         "tooLong": "@{receiver} tus recordatorios son demasiado largos para el chat susgeePoint {paste}",
@@ -890,7 +916,15 @@
         "resub": "$(user) ha renovado el sub $(tier) - subscrito durante $(months) mes(es) sheCrazy",
         "gift": "¡$(user) está regalando $(count) sub(s)!! sheCrazy ¡$(total) sub(s) regalados en total!",
         "raid": "$(user) está raideando con $(viewers) espectador(es) sheCrazy",
-        "bits": "$(user) ha dado $(bits) bits, gracias sheCrazy"
+        "bits": "$(user) ha dado $(bits) bits, gracias sheCrazy",
+        "follow": "Gracias por el follow, $(users) sheCrazy",
+        "followMore": "y {count} más",
+        "shoutout": "$(user) nos ha dado un shoutout, gracias sheCrazy",
+        "charity": "$(user) ha donado $(amount) a $(charity) sheCrazy",
+        "hypetrain": "¡Hype train iniciado! sheCrazy",
+        "hypetrainend": "El hype train ha terminado, nivel alcanzado: $(level) sheCrazy",
+        "redemption": "$(user) ha canjeado $(reward)",
+        "adbreak": "Pausa publicitaria de $(duration), ahora volvemos"
     },
     "subinfo": {
         "noEntries": "No se han repartido subs en el canal {channel|antiPing} {delta|include}",
@@ -939,8 +973,8 @@
         "notFound": "susgeeDank no se encontró ningún recordatorio con el id {id}",
         "notYours": "susgeeDank el recordatorio con el id {id} no es tuyo",
         "success": "susgeeOK el recordatorio con el id {id} ha sido eliminado",
-        "noneFor": "susgeeDank no tienes recordatorios abrir para {user}",
         "noneLeft": "susgeeDank no tienes recordatorios abrir",
+        "noneFor": "susgeeDank no tienes recordatorios abrir para {user}",
         "successFor": "susgeeOK recordatorio con id {id} para {user} ha sido eliminado"
     },
     "user": {
@@ -999,114 +1033,115 @@
             "usage": "[add | remove | rename | replace | yoink | import]",
             "description": "Gestiona emotes de 7TV en tu canal de Twitch. (El bot necesita permiso de editor 7TV del canal)",
             "usages": {
-                "add": "<emote> (<new name>)",
+                "add": "<emote> (<nuevo nombre>)",
                 "remove": "<emote> <emote>",
-                "rename": "<emote> <new name>",
-                "replace": "<old emote> <new emote> (<new name>)",
-                "yoink": "<channel> <emote> (<new name>)",
-                "import": "<Channel / emote-set id>"
+                "rename": "<emote> <nuevo nombre>",
+                "replace": "<emote antiguo> <emote nuevo> (<nuevo nombre>)",
+                "yoink": "<canal> <emote> (<nuevo nombre>)",
+                "import": "<canal / id de emote-set>"
             }
         },
         "7tvc": {
             "usage": "[add | remove | rename | replace | yoink | import]",
             "description": "Gestiona emotes de 7TV en otros canales",
             "usages": {
-                "add": "<emote> (<new name>)",
+                "add": "<emote> (<nuevo nombre>)",
                 "remove": "<emote> <emote>",
-                "rename": "<emote> <new name>",
-                "replace": "<old emote> <new emote> (<new name>)",
-                "yoink": "<channel> <emote> (<new name>)",
-                "import": "<channel / emote-set id>"
+                "rename": "<emote> <nuevo nombre>",
+                "replace": "<emote antiguo> <emote nuevo> (<nuevo nombre>)",
+                "yoink": "<canal> <emote> (<nuevo nombre>)",
+                "import": "<canal / id de emote-set>"
             }
         },
         "7tvEditor": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "añade un editor para emotes"
         },
         "7tvEditorList": {
             "description": "muestra los usuarios con permisos de editor de emotes del bot"
         },
         "7tvMsg": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "activa/desactiva las notificaciones de (7TV) en el chat"
         },
         "7tvSa": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "Muestra el estado de sub de un usuario en (7TV)"
         },
         "7tvUser": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "busca un usuario en 7TV"
         },
         "7tvlog": {
             "description": "muestra los cambios recientes de emotes en el canal"
         },
         "8ball": {
-            "usage": "<message>",
+            "usage": "<mensaje>",
             "description": "responde a tus preguntas"
         },
         "aare": {
             "description": "temperatura del río en Thun"
         },
         "activeChannel": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "envía una lista de canales donde un usuario ha escrito un mensaje"
         },
         "addBetween": {
-            "usage": "<fill-word> <split-word>",
-            "description": "parte cada palabra en un mensaje separado"
+            "usage": "<palabra de relleno> <palabra separadora>",
+            "description": "pone una palabra de relleno entre cada palabra o letra"
         },
         "addBot": {
             "description": "información sobre cómo añadir el bot"
         },
         "affiliatePing": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "te avisa cuando un canal se hace affiliate"
         },
         "afk": {
-            "usage": "<afk text>",
+            "usage": "<texto afk>",
             "description": "pone tu estado en AFK"
         },
         "ambassador": {
-            "usage": "[add | remove] <user> or list",
+            "usage": "[add | remove] <usuario> o list",
             "description": "añade o quita el estado de ambassador en tu canal para tus usuarios de confianza"
         },
         "allEmotes": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "envía todos los emotes 7TV/BTTV/FFZ/TWITCH de un canal al chat"
         },
         "animal": {
             "description": "envía una foto aleatoria de un animal"
         },
         "announce": {
-            "usage": "<text>",
+            "usage": "<texto>",
             "description": "envía un anuncio de twitch en el chat"
         },
         "antiPing": {
-            "usage": "<word/text>",
+            "usage": "<palabra/texto>",
             "description": "FeelsBingMan 💢"
         },
         "avatar": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "envía el enlace a la foto de perfil de un usuario"
         },
         "badge": {
-            "description": "muestra el badge actual de (7TV) de un usuario"
+            "description": "muestra un badge de 7TV, JilTV o Twitch o el badge activo de un usuario, en la plataforma de emotes por defecto del canal salvo que un flag diga otra cosa",
+            "usage": "<Usuario | Badge>"
         },
         "ban": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "banea a un usuario en un canal"
         },
         "banList": {
-            "usage": "<raw user list url> [<Reason>]",
+            "usage": "<url de lista raw de usuarios> [<Motivo>]",
             "description": "banea una lista de usuarios"
         },
         "banMsg": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "activa/desactiva los mensajes de ban"
         },
         "bans": {
-            "usage": "[alltime | today | yesterday | month | lastmonth | year | lastyear] <channel>",
+            "usage": "[alltime | today | yesterday | month | lastmonth | year | lastyear] <canal>",
             "description": "muestra el número de bans registrados en un canal"
         },
         "bible": {
@@ -1114,7 +1149,7 @@
             "description": "envía una entrada aleatoria de la base de datos bible"
         },
         "bibleAdd": {
-            "usage": "<text>",
+            "usage": "<texto>",
             "description": "añade un texto a la base de datos bible"
         },
         "bibleDelete": {
@@ -1125,7 +1160,7 @@
             "description": "devuelve el enlace a la página bible"
         },
         "birthday": {
-            "usage": "[add | remove] <name> <day> <month>",
+            "usage": "[add | remove] <nombre> <día> <mes>",
             "description": "añade un cumpleaños a la base de datos o lo elimina"
         },
         "birthdayMsg": {
@@ -1138,7 +1173,7 @@
             "description": "💨 🎈"
         },
         "susgeebotmsg": {
-            "usage": "<message>",
+            "usage": "<mensaje>",
             "description": "Emite un mensaje como acción a todos los canales activos (requiere confirmación)"
         },
         "botSubs": {
@@ -1148,22 +1183,22 @@
             "description": "minijuego de botties"
         },
         "bottiesBan": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "banea a un usuario de usar botties"
         },
         "channel": {
-            "usage": "[join | rejoin | part] <channel>",
+            "usage": "[join | rejoin | part] <canal>",
             "description": "entra o sale de un canal"
         },
         "channelStats": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "muestra las stats de chat de un canal"
         },
         "channelSettings": {
             "description": "apunta al dashboard del canal, donde están los ajustes"
         },
         "chat": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "muestra si un usuario está usando una app de terceros para chatear o el chat web de twitch"
         },
         "chatis": {
@@ -1173,18 +1208,18 @@
             "description": "devuelve enlaces de descarga de forks de chatterino"
         },
         "chatters": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "muestra los chatters actuales de un canal"
         },
         "chatting": {
-            "usage": "[alltime | today | yesterday | month | lastmonth | year] <user> <channel>",
+            "usage": "[alltime | today | yesterday | month | lastmonth | year] <usuario> <canal>",
             "description": "muestra stats de chat de un usuario en un canal para un rango de tiempo"
         },
         "clear": {
             "description": "limpia el chat"
         },
         "clip": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "crea un clip del canal indicado"
         },
         "cock": {
@@ -1194,29 +1229,39 @@
             "description": "¿cara o cruz?"
         },
         "command": {
-            "usage": "[check | disable | enable] <command>",
+            "usage": "[check | disable | enable] <comando>",
             "description": "activa/desactiva un comando en el canal actual"
         },
         "customCommand": {
-            "usage": "[add | remove | edit | rename | alias | list | copy | link | enable | disable | cooldown | public | permission | live | info] <name> <command>",
+            "usage": "[add | remove | edit | rename | alias | list | copy | link | enable | disable | cooldown | public | permission | live | info] <nombre> <comando>",
             "usages": {
-                "add": "<name> <command>",
-                "delete": "<name>",
-                "copy": "<channel> <command1> [command2 ...]",
-                "rename": "<name> <new name>",
-                "alias": "<name> <alias1, alias2, ...>",
-                "link": "<channel> <command> [own name]",
-                "enable": "<name>",
-                "disable": "<name>",
-                "cooldown": "<name> <seconds>",
-                "public": "<name> [on | off]",
-                "reply": "<name> [on | off]",
-                "action": "<name> [on | off]",
-                "permission": "<name> [everyone | vip | mod | broadcaster]",
-                "live": "<name> [always | online | offline]",
-                "info": "<name>"
+                "add": "<nombre> <comando>",
+                "delete": "<nombre>",
+                "copy": "<canal> <comando1> [comando2 ...]",
+                "rename": "<nombre> <nuevo nombre>",
+                "alias": "<nombre> <alias1, alias2, ...>",
+                "link": "<canal> <comando> [nombre propio]",
+                "enable": "<nombre>",
+                "disable": "<nombre>",
+                "cooldown": "<nombre> <segundos>",
+                "public": "<nombre> [on | off]",
+                "reply": "<nombre> [on | off]",
+                "action": "<nombre> [on | off]",
+                "permission": "<nombre> [everyone | vip | mod | broadcaster]",
+                "live": "<nombre> [always | online | offline]",
+                "info": "<nombre>"
             },
-            "description": "gestiona comandos personalizados (añadir, quitar, ajustes, aliases, copiar, enlazar)"
+            "description": "gestiona comandos personalizados (añadir, quitar, ajustes, aliases, copiar, enlazar)",
+            "flags": {
+                "cooldown": "Cooldown para todos en segundos",
+                "usercooldown": "Cooldown por usuario en segundos",
+                "type": "Cómo responde: say, reply o me",
+                "perm": "Quién puede usar el comando: everyone, vip, mod o broadcaster",
+                "live": "Cuándo responde el comando: always, online u offline",
+                "public": "Mostrar en la página pública de comandos",
+                "enabled": "Activa o desactiva el comando",
+                "disabled": "Crea el comando desactivado"
+            }
         },
         "deleteSuggest": {
             "usage": "<id>",
@@ -1226,30 +1271,30 @@
             "description": "envía el enlace a nuestro servidor de discord"
         },
         "dislikes": {
-            "usage": "<YouTube Video ID/Link>",
+            "usage": "<ID/enlace de vídeo de YouTube>",
             "description": "muestra stats de un vídeo de youtube"
         },
         "duhuuuuuuure": {
             "description": "shoutout especial a un usuario aleatorio del chat"
         },
         "echo": {
-            "usage": "<text>",
+            "usage": "<texto>",
             "description": "repite un mensaje"
         },
         "eCount": {
-            "usage": "<emote> <channel>",
+            "usage": "<emote> <canal>",
             "description": "muestra cuántas veces se ha usado un emote en un canal"
         },
         "eCountToday": {
-            "usage": "<emote> <channel>",
+            "usage": "<emote> <canal>",
             "description": "muestra cuántas veces se ha usado un emote en un canal hoy"
         },
         "eCountUser": {
-            "usage": "<emote> <user> <channel>",
+            "usage": "<emote> <usuario> <canal>",
             "description": "muestra cuántas veces un usuario ha usado un emote en un canal"
         },
         "eLast": {
-            "usage": "<emote> <channel>",
+            "usage": "<emote> <canal>",
             "description": "muestra cuándo se usó por última vez un emote en un canal"
         },
         "emote": {
@@ -1257,23 +1302,23 @@
             "description": "muestra información sobre un emote de twitch"
         },
         "emotes": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "envía un enlace a todos los emotes de un canal"
         },
         "emoteSet": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "muestra información sobre el emote-set actual de (7TV)"
         },
         "emoteSets": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "muestra información sobre todos los emote-sets de (7TV) de un canal"
         },
         "eSearch": {
-            "usage": "[bttv | ffz | seventv] <emote>",
-            "description": "busca un emote en bttv/ffz/7tv por nombre"
+            "usage": "[bttv | ffz | seventv | jiltv] <emote>",
+            "description": "busca un emote en bttv/ffz/7tv/jiltv por nombre"
         },
         "eval": {
-            "usage": "<code>",
+            "usage": "<código>",
             "description": "ejecuta código javascript"
         },
         "ezGif": {
@@ -1284,41 +1329,41 @@
             "description": "FeelsGoodMan"
         },
         "fill": {
-            "usage": "<text>",
+            "usage": "<texto>",
             "description": "repite un texto dado hasta 500 caracteres"
         },
         "firstLoggedLine": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "muestra el primer mensaje de un usuario en un canal de https://logs.florian2807.me"
         },
         "followAge": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "muestra el estado de follow de un usuario"
         },
         "founders": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "muestra los founders de un canal"
         },
         "forecast": {
             "description": "Muestra una previsión del tiempo a 5 días para una ciudad",
-            "usage": "<city> or user <user>"
+            "usage": "<ciudad> o user <usuario>"
         },
         "freeAll": {
             "description": "quita todos los timeouts de todos los usuarios del canal actual"
         },
         "fuck": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "follar a un usuario concreto o elegir un chatter al azar"
         },
         "funFact": {
             "description": "envía un dato curioso aleatorio"
         },
         "gamba": {
-            "usage": "<amount of botties | half | all | eg 20%>",
+            "usage": "<cantidad de botties | half | all | p. ej. 20%>",
             "description": "apuesta tus botties"
         },
         "give": {
-            "usage": "<user> <amount of botties | half | all | eg 20%>",
+            "usage": "<usuario> <cantidad de botties | half | all | p. ej. 20%>",
             "description": "da tus botties a otro usuario"
         },
         "global": {
@@ -1328,34 +1373,34 @@
             "description": "envía una notificación cuando se actualiza un badge/emote global en Twitch, 7TV o BTTV"
         },
         "gpt": {
-            "usage": "<text>",
+            "usage": "<texto>",
             "description": "le pregunta algo a ChatGPT"
         },
         "help": {
-            "usage": "<command | category>",
+            "usage": "<comando | categoría>",
             "description": "muestra ayuda de un comando o lista una categoría"
         },
         "history": {
             "description": "envía un enlace a los mensajes recientes de un canal"
         },
         "hug": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "abraza a alguien 🤗"
         },
         "id": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "devuelve los ids de usuario de Twitch y (7TV)"
         },
         "isBanned": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "comprueba si un usuario está baneado en un canal"
         },
         "isInChat": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "comprueba si un usuario está en un canal"
         },
         "insights": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "muestra insights de logs de un usuario en un canal (palabras, emotes, primera/última vez visto)"
         },
         "kok": {
@@ -1366,83 +1411,83 @@
             "description": "cambia el idioma del bot en el canal actual"
         },
         "lastLine": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "devuelve la última línea registrada de un usuario en un canal"
         },
         "lastTimeout": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "devuelve el último timeout registrado de un usuario en un canal"
         },
         "leaderboard": {
             "description": "muestra el ranking del minijuego de botties"
         },
         "lines": {
-            "usage": "[today | yesterday | month | year | alltime] <channel>",
+            "usage": "[today | yesterday | month | year | alltime] <canal>",
             "description": "envía la cantidad de mensajes enviados en un canal"
         },
         "linesUser": {
-            "usage": "<user> [today | yesterday | month | year | alltime] <channel>",
+            "usage": "<usuario> [today | yesterday | month | year | alltime] <canal>",
             "description": "envía la cantidad de mensajes enviados por un usuario en un canal"
         },
         "liveMsg": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "activa/desactiva los mensajes en directo de un streamer"
         },
         "liveMsgs": {
             "description": "muestra todos los mensajes en directo activados en este canal"
         },
         "livePing": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "te menciona cuando un streamer se pone en directo"
         },
         "logSearch": {
-            "usage": "<query> [@user] [#channel]",
+            "usage": "<búsqueda> [@usuario] [#canal]",
             "description": "busca en los logs de un usuario en un canal"
         },
         "logging": {
-            "usage": "(<user>)",
+            "usage": "(<usuario>)",
             "description": "activa/desactiva el registro de un usuario"
         },
         "logs": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "envía un enlace a los logs de un usuario en un canal"
         },
         "loserboard": {
             "description": "muestra el ranking de perdedores del minijuego de botties"
         },
         "maersuggest": {
-            "usage": "<text>",
+            "usage": "<texto>",
             "description": "BabyRage marceeeeel"
         },
         "mass": {
-            "usage": "<Text>",
+            "usage": "<Texto>",
             "description": "Menciona a todos los usuarios del canal"
         },
         "math": {
-            "usage": "<math (5*2^2)>",
+            "usage": "<cálculo (5*2^2)>",
             "description": "calcula algo"
         },
         "modAge": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "muestra el estado de mod de un usuario en un canal"
         },
         "mode": {
             "description": "apunta al dashboard del canal, donde está el modo del bot"
         },
         "modLookup": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "muestra una lista de canales en los que un usuario es mod"
         },
         "mods": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "muestra una lista de mods de un canal"
         },
         "mostSent": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "devuelve el mensaje más enviado de un usuario en un canal"
         },
         "mostSentChannel": {
-            "usage": "[alltime | today | yesterday | month] <channel>",
+            "usage": "[alltime | today | yesterday | month] <canal>",
             "description": "devuelve el mensaje más enviado de un canal"
         },
         "myBible": {
@@ -1452,7 +1497,7 @@
             "description": "muestra tus recordatorios activos"
         },
         "nameChanges": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "muestra nombres anteriores de un usuario"
         },
         "noPing": {
@@ -1463,33 +1508,42 @@
         },
         "notify": {
             "description": "Suscríbete a notificaciones de varios eventos",
-            "usage": "<type> (<channel>)"
+            "usage": "<tipo> (<canal>)",
+            "flags": {
+                "in": "Cambia las notificaciones de otro canal donde eres mod"
+            }
         },
         "notifications": {
             "description": "Muestra qué notificaciones están activas en este canal"
         },
         "pingMe": {
             "description": "Te suscribe personalmente a una notificación, o te quita",
-            "usage": "<type> (<channel>)"
+            "usage": "<tipo> (<canal>)"
         },
         "unnotify": {
             "description": "Desactiva una notificación de este canal",
-            "usage": "<type> (<channel>)"
+            "usage": "<tipo> (<canal>)",
+            "flags": {
+                "in": "Cambia las notificaciones de otro canal donde eres mod"
+            }
         },
         "nextBirthday": {
             "description": "muestra los próximos cumpleaños"
         },
         "optOut": {
             "description": "te da de baja de ser el objetivo de uno o todos los comandos",
-            "usage": "[all | list | <command>]"
+            "usage": "[all | list | <comando>] [usuarios…] [except:usuarios]",
+            "flags": {
+                "except": "Te da de baja para todos excepto estas personas, p. ej. except:lucas,zoe"
+            }
         },
         "optIn": {
             "description": "te vuelve a apuntar a ser el objetivo de uno o todos los comandos",
-            "usage": "[all | <command>]"
+            "usage": "[all | <comando>] [usuarios…]"
         },
         "paint": {
-            "usage": "<User | Paint>",
-            "description": "muestra información sobre una paint o la paint actual de un usuario"
+            "usage": "<Usuario | Paint>",
+            "description": "muestra una paint de 7TV o JilTV o la paint activa de un usuario, en la plataforma de emotes por defecto del canal salvo que un flag diga otra cosa"
         },
         "paste": {
             "description": "enlace a susgee-paste"
@@ -1498,37 +1552,37 @@
             "description": "devuelve un porcentaje aleatorio"
         },
         "permission": {
-            "usage": "[status | default | vip | mod | ambassador | admin | dev] <user>",
+            "usage": "[status | default | vip | mod | ambassador | admin | dev] <usuario>",
             "description": "muestra el permiso de bot de un usuario o lo actualiza"
         },
         "pick": {
-            "usage": "<option 1> <option 2> . . .",
+            "usage": "<opción 1> <opción 2> . . .",
             "description": "devuelve una palabra elegida al azar de un texto dado"
         },
         "ping": {
             "description": "¡pong! 🏓"
         },
         "prefix": {
-            "usage": "<prefix>",
+            "usage": "<prefijo>",
             "description": "cambia el prefix del bot (el predeterminado es ?)"
         },
         "presence": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "actualiza tu paint y badge de (7TV)"
         },
         "prestige": {
             "description": "sube tu prestige para ganar más botties"
         },
         "pyramid": {
-            "usage": "<amount (1-25)> <text> or stop, to cancel the pyramid",
+            "usage": "<cantidad (1-25)> <texto> o stop, para cancelar la pirámide",
             "description": "crea una pirámide en el chat"
         },
         "randLine": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "envía un mensaje aleatorio de un usuario"
         },
         "randLineChannel": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "envía un mensaje aleatorio del canal"
         },
         "randomColor": {
@@ -1541,22 +1595,22 @@
             "description": "les da timeout a todos los usuarios del canal con una duración aleatoria"
         },
         "receivedSubs": {
-            "usage": "[alltime | today | yesterday | month] <user>",
+            "usage": "[alltime | today | yesterday | month] <usuario>",
             "description": "muestra cuántos subs registrados ha recibido un usuario"
         },
         "regex": {
-            "usage": "<text>",
+            "usage": "<texto>",
             "description": "crea una regex para chatterino"
         },
         "remind": {
-            "usage": "<user> <text> (in 6 days 49 minutes) or (on 14.02.2023 15:38)",
+            "usage": "<usuario> <texto> (in 6 days 49 minutes) o (on 14.02.2023 15:38)",
             "description": "crea un recordatorio para un usuario o para ti. los recordatorios también se pueden poner para una hora dada",
             "usages": {
-                "me": "<text> (in 49 minutes 15 seconds) or (on 14.02.2023 15:38)"
+                "me": "<texto> (in 49 minutes 15 seconds) o (on 14.02.2023 15:38)"
             }
         },
         "say": {
-            "usage": "<channel> <text>",
+            "usage": "<canal> <texto>",
             "description": "dice algo en un chat dado"
         },
         "scrape": {
@@ -1564,11 +1618,11 @@
             "description": "extrae algunos datos"
         },
         "seRank": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "muestra tu rank en el ranking de StreamElements"
         },
         "seen": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "muestra primera/última vez visto y el recuento de mensajes de un usuario en un canal"
         },
         "short": {
@@ -1576,11 +1630,11 @@
             "description": "acorta un enlace"
         },
         "spam": {
-            "usage": "<amount (1-50)> <message> or stop, to cancel the spam",
+            "usage": "<cantidad (1-50)> <mensaje> o stop, para cancelar el spam",
             "description": "spamea un mensaje en el chat"
         },
         "split": {
-            "usage": "<text>",
+            "usage": "<texto>",
             "description": "parte cada palabra en un mensaje separado"
         },
         "sql": {
@@ -1588,43 +1642,43 @@
             "description": "ejecuta una consulta sql"
         },
         "stalk": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "devuelve el último mensaje visto de un usuario"
         },
         "stats": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "muestra las stats de botties de un usuario"
         },
         "streamInfo": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "devuelve información sobre un stream"
         },
         "subAge": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "muestra el estado de suscripción de un usuario de un canal"
         },
         "subGiftPing": {
-            "usage": "(whisper) when subgifts should be announced via whisper",
+            "usage": "(whisper) si los subgifts se deben anunciar por whisper",
             "description": "activa/desactiva las notificaciones cuando se detecta un subgift para un usuario"
         },
         "subGifts": {
-            "usage": "[alltime | today | yesterday | month] <user> <channel>",
+            "usage": "[alltime | today | yesterday | month] <usuario> <canal>",
             "description": "muestra cuántos subs ha regalado un usuario en un canal"
         },
         "subInfo": {
-            "usage": "[alltime | today | yesterday | month | date (Format: 2024-06-26)] <channel>",
+            "usage": "[alltime | today | yesterday | month | date (formato: 2024-06-26)] <canal>",
             "description": "comprueba cuántos subs se han regalado en un canal"
         },
         "suggest": {
-            "usage": "<text>",
+            "usage": "<texto>",
             "description": "sugiere una función o reporta un bug"
         },
         "suggestion": {
-            "usage": "[approve | finish | deletesilent] <id> or list",
+            "usage": "[approve | finish | deletesilent] <id> o list",
             "description": "gestiona sugerencias"
         },
         "copySet": {
-            "usage": "<channel / emote-set id>",
+            "usage": "<canal / id de emote-set>",
             "description": "copia un emote-set a un set nuevo y lo activa"
         },
         "mergeSet": {
@@ -1632,59 +1686,59 @@
             "description": "añade los emotes de un set al set activo (o indicado), reemplazando los emotes con el mismo nombre"
         },
         "syncSet": {
-            "usage": "<channel / emote-set id>",
+            "usage": "<canal / id de emote-set>",
             "description": "sincroniza el emote-set actual con un canal o emote-set"
         },
         "timeouts": {
-            "usage": "[today | alltime] <user> <channel>",
+            "usage": "[today | alltime] <usuario> <canal>",
             "description": "muestra cuántos timeouts tiene un usuario en un canal"
         },
         "topBadges": {
-            "description": "muestra los 5 badges activos de (7TV) más usados"
+            "description": "muestra el top 10 de badges activos de 7TV o JilTV"
         },
         "topBans": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "muestra los usuarios más baneados de un canal"
         },
         "topChatter": {
-            "usage": "[alltime | today | yesterday | month | date (Format: 2024-06-26)] <channel>",
+            "usage": "[alltime | today | yesterday | month | date (formato: 2024-06-26)] <canal>",
             "description": "muestra los chatters más activos de un canal"
         },
         "topCommands": {
             "description": "muestra los 10 comandos más usados"
         },
         "topPaints": {
-            "description": "muestra las 5 paints activas de (7TV) más usadas"
+            "description": "muestra el top 10 de paints activas de 7TV o JilTV"
         },
         "topSubGifts": {
-            "usage": "[alltime | today | yesterday | month | date (Format: 2024-06-26)] <channel>",
+            "usage": "[alltime | today | yesterday | month | date (formato: 2024-06-26)] <canal>",
             "description": "muestra los usuarios con más subgifts en un canal"
         },
         "topTimeouts": {
-            "usage": "[alltime | today | yesterday | month | date (Format: 2024-06-26)] <channel>",
+            "usage": "[alltime | today | yesterday | month | date (formato: 2024-06-26)] <canal>",
             "description": "muestra los 10 usuarios con más timeouts de un canal"
         },
         "unban": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "desbanea a un usuario"
         },
         "unbanList": {
-            "usage": "<raw user list url, one user per line>",
+            "usage": "<url de lista raw de usuarios, un usuario por línea>",
             "description": "desbanea una lista de usuarios"
         },
         "unRemind": {
-            "usage": "<id>",
-            "description": "elimina un recordatorio"
+            "usage": "<id | last | usuario>",
+            "description": "elimina un recordatorio por id, el último tuyo o el último tuyo para un usuario"
         },
         "updateMsg": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "activa/desactiva las actualizaciones de título y categoría de un canal"
         },
         "updateMsgs": {
             "description": "muestra todas las actualizaciones de título y categoría activadas en este canal"
         },
         "user": {
-            "usage": "<User | UserId>",
+            "usage": "<Usuario | ID de usuario>",
             "description": "muestra información sobre un usuario de twitch"
         },
         "vanish": {
@@ -1694,19 +1748,19 @@
             "description": "prueba combinaciones de paint/badge"
         },
         "vipAge": {
-            "usage": "<user> <channel>",
+            "usage": "<usuario> <canal>",
             "description": "muestra el estado de vip de un usuario en un canal"
         },
         "vipLookup": {
-            "usage": "<user>",
+            "usage": "<usuario>",
             "description": "muestra una lista de canales en los que un usuario es vip"
         },
         "vips": {
-            "usage": "<channel>",
+            "usage": "<canal>",
             "description": "muestra una lista de vips de un canal"
         },
         "weather": {
-            "usage": "<location> or user <username>",
+            "usage": "<ubicación> o user <usuario>",
             "description": "muestra información del tiempo de una ubicación dada"
         },
         "whoAddedThisEmote": {
@@ -1714,7 +1768,7 @@
             "description": "muestra quién añadió un emote dado"
         },
         "xd": {
-            "usage": "[restart | pull | load/reload/unload <command> | module <Module>] chainable with ,|",
+            "usage": "[restart | pull | load/reload/unload <comando> | module <Module>] encadenable con ,|",
             "description": "reinicia el bot, hace pull de git, recarga comandos/módulos"
         },
         "y": {
@@ -1722,31 +1776,31 @@
             "description": "Solo Laze"
         },
         "yoink": {
-            "usage": "<emote> (<new name>)",
+            "usage": "<emote> (<nuevo nombre>)",
             "description": "yoinkea un emote y lo añade a tu canal (con un alias opcional)"
         },
         "z": {
             "usage": "[add | remove | rename | replace | yoink | import]",
             "description": "Solo Laze",
             "usages": {
-                "add": "<emote> (<new name>)",
+                "add": "<emote> (<nuevo nombre>)",
                 "remove": "<emote> <emote>",
-                "rename": "<emote> <new name>",
-                "replace": "<old emote> <new emote> (<new name>)",
-                "yoink": "<channel> <emote> (<new name>)",
-                "import": "<Channel / Emote-Set-Id>"
+                "rename": "<emote> <nuevo nombre>",
+                "replace": "<emote antiguo> <emote nuevo> (<nuevo nombre>)",
+                "yoink": "<canal> <emote> (<nuevo nombre>)",
+                "import": "<Canal / ID de emote-set>"
             }
         },
         "tldr": {
             "description": "Genera un resumen del historial actual del chat."
         },
         "block": {
-            "description": "Bloquea a un usuario para que no te use como objetivo de comandos concretos.",
-            "usage": "<User>"
+            "description": "Bloquea a un usuario para que no pueda ponerte recordatorios. Igual que ?optout remind <user>.",
+            "usage": "<Usuario>"
         },
         "unblock": {
-            "description": "Desbloquea a un usuario para que pueda usarte como objetivo de comandos concretos.",
-            "usage": "<User>",
+            "description": "Deja que un usuario vuelva a ponerte recordatorios. Igual que ?optin remind <user>.",
+            "usage": "<Usuario>",
             "notBlocked": "susgeeDank {user|antiPing} no está bloqueado.",
             "success": "susgeeOK Has desbloqueado a {user|antiPing}"
         },
@@ -1760,6 +1814,146 @@
         "error": {
             "usage": "[finish | delete] <ID> o lista",
             "description": "gestionar los errores almacenados"
+        },
+        "setTitle": {
+            "usage": "[nuevo título]",
+            "description": "Muestra o cambia el título del stream"
+        },
+        "setGame": {
+            "usage": "[categoría]",
+            "description": "Muestra o cambia la categoría del stream"
+        },
+        "timer": {
+            "usage": "[list | add | edit | append | enable | disable | remove | info | test] <nombre> <mensaje>",
+            "usages": {
+                "add": "<nombre> [interval:<minutos>] [lines:<cantidad>] [live:always|online|offline] <mensaje>",
+                "edit": "<nombre> [interval:<minutos>] [lines:<cantidad>] [live:always|online|offline] [nuevo mensaje]",
+                "append": "<nombre> <otro mensaje>",
+                "name": "<nombre>"
+            },
+            "description": "Mensajes que el bot envía al chat con regularidad",
+            "flags": {
+                "interval": "Cada cuántos minutos publica el timer (mínimo 5)",
+                "lines": "Cuántos mensajes de chat hacen falta desde la última publicación",
+                "live": "Cuándo publica el timer: always, online u offline"
+            }
+        },
+        "giveaway": {
+            "description": "Sorteos en el chat: participa con una palabra clave, sorteo con tiempo para reclamar y más tickets para subs, VIPs y mods",
+            "usage": "[start | stop | draw | reroll | end | cancel | info] <palabra clave>",
+            "usages": {
+                "start": "<palabra clave> [duration:5m] [winners:<cantidad>] [claim:<segundos>] [followage:7d] [accountage:30d] [subluck:<tickets>] [vipluck:<tickets>] [modluck:<tickets>] [subonly:true]",
+                "draw": "[cantidad]"
+            },
+            "flags": {
+                "duration": "Cuánto tiempo está abierta la participación, p. ej. 5m o 1h",
+                "winners": "Cuántos ganadores se sortean",
+                "claim": "En cuántos segundos tienen que aparecer los ganadores en el chat",
+                "followage": "Cuánto tiempo deben llevar siguiendo los participantes, p. ej. 7d (0 = solo seguir)",
+                "accountage": "Antigüedad mínima de la cuenta, p. ej. 30d",
+                "subluck": "Tickets para subs (1 a 10)",
+                "vipluck": "Tickets para VIPs (1 a 10)",
+                "modluck": "Tickets para mods (1 a 10)",
+                "subonly": "Solo pueden participar subs"
+            }
+        },
+        "permit": {
+            "usage": "<usuario> [segundos]",
+            "description": "Deja pasar a un usuario por los filtros un momento, p. ej. para un enlace"
+        },
+        "immune": {
+            "usage": "[list | add | remove] <usuario>",
+            "description": "Excluye a un usuario de la moderación por completo"
+        },
+        "resetescalation": {
+            "usage": "<usuario>",
+            "description": "Reinicia la escalada de timeouts de un usuario"
+        },
+        "nuke": {
+            "usage": "<frase | /regex/> [-r <duración>] [tiempo atrás] [timeout | timeout:<duración> | delete | ban]",
+            "description": "Castiga a todos los que escribieron la frase recientemente. Con -r también los mensajes nuevos"
+        },
+        "undonuke": {
+            "usage": "<id>",
+            "description": "Levanta los timeouts y bans de un nuke"
+        },
+        "clearnuke": {
+            "usage": "[id]",
+            "description": "Detiene los nukes en curso"
+        },
+        "cft": {
+            "usage": "<mensaje>",
+            "description": "Muestra qué haría la moderación con un mensaje sin hacer nada"
+        },
+        "modstats": {
+            "usage": "[usuario]",
+            "description": "Muestra las acciones de un mod en este canal en los últimos 30 días"
+        },
+        "add": {
+            "description": "Añade emotes, en la plataforma por defecto del canal o con un flag en 7TV, BTTV, FFZ o JilTV",
+            "usage": "<emote> (<nuevoNombre>) | <emote> <emote> …"
+        },
+        "remove": {
+            "description": "Elimina emotes del canal",
+            "usage": "<emote> (<emote> …)"
+        },
+        "rename": {
+            "description": "Renombra un emote del canal",
+            "usage": "<emote> <nuevoNombre>"
+        },
+        "replace": {
+            "description": "Reemplaza un emote por otro, manteniendo el nombre",
+            "usage": "<emote antiguo> <emote nuevo> (<nuevoNombre>)"
+        },
+        "emoteEditor": {
+            "flags": {
+                "from": "Plataforma: 7tv, bttv, ffz o jiltv",
+                "as": "Nombre propio para el emote",
+                "7tv": "En 7TV",
+                "bttv": "En BTTV",
+                "ffz": "En FFZ",
+                "jiltv": "En JilTV",
+                "source": "Plataforma (7tv, bttv, ffz, jiltv) o canal de donde viene el emote",
+                "in": "Ejecuta la acción en otros canales, varios separados por comas (solo admins)"
+            }
+        },
+        "decoration": {
+            "usage": "<Usuario | Decoración>",
+            "description": "muestra una decoración de JilTV o la decoración activa de un usuario"
+        },
+        "font": {
+            "usage": "<Usuario | Fuente>",
+            "description": "muestra una fuente de JilTV o la fuente activa de un usuario"
+        },
+        "cosmetics": {
+            "usage": "<usuario>",
+            "description": "muestra cuántos cosmetics de 7TV o JilTV tiene un usuario",
+            "flags": {
+                "twitch": "En Twitch",
+                "owners": "Ordenar por propietarios en vez de por usuarios activos"
+            }
+        },
+        "rarest": {
+            "usage": "[paint | badge | decoration | font]",
+            "description": "muestra los 10 cosmetics de JilTV con menos propietarios"
+        },
+        "rewards": {
+            "description": "muestra las recompensas mensuales actuales de JilTV"
+        },
+        "jilStats": {
+            "description": "muestra cuántos usuarios, emotes y canales tiene JilTV"
+        },
+        "jilUser": {
+            "usage": "<usuario>",
+            "description": "busca un usuario en JilTV"
+        },
+        "jilSa": {
+            "usage": "<usuario>",
+            "description": "Muestra el estado de supporter de un usuario en JilTV"
+        },
+        "undo": {
+            "description": "Deshace tu última acción de emotes en este canal, hasta dos horas después",
+            "usage": "(<usuario>)"
         }
     },
     "whisper": {
@@ -1785,7 +1979,6 @@
         "footer": {
             "rightsReserved": "no afiliado a Twitch",
             "privacy": "privacidad",
-            "suggestions": "Suggestions",
             "changelog": "Changelog",
             "api": "API"
         },
@@ -1906,9 +2099,10 @@
                 "metaTitle": "comando {name}",
                 "notFoundTitle": "Comando no encontrado",
                 "notFoundMessage": "No se encontró un comando con ese nombre.",
-                "aliases": "Aliases",
+                "aliases": "Alias",
                 "permission": "Permiso",
-                "cooldown": "Cooldown"
+                "cooldown": "Cooldown",
+                "flags": "Flags"
             },
             "bans": {
                 "description": "Busca bans por canal y/o usuario",
@@ -1921,7 +2115,6 @@
                 "vod": "VOD",
                 "link": "Enlace",
                 "logs": "Logs",
-                "itemsLabel": "bans",
                 "findVod": "Buscar VOD",
                 "searchingVod": "Buscando…",
                 "noVod": "Sin VOD",
@@ -1934,7 +2127,10 @@
                 "description": "Una colección de herramientas útiles para usuarios y streamers de Twitch.",
                 "groups": {
                     "tools": "Herramientas",
-                    "services": "Servicios"
+                    "services": "Servicios",
+                    "stats": "Estadísticas",
+                    "lookup": "Consultas",
+                    "testers": "Probadores"
                 },
                 "status": {
                     "checking": "Comprobando",
@@ -1989,6 +2185,10 @@
                     "color": {
                         "title": "Selector de color",
                         "description": "Elige un color en hex o RGB y previsualízalo como nombre de chat de Twitch."
+                    },
+                    "badges": {
+                        "title": "Uso de badges",
+                        "description": "Stats globales de badges de Twitch, avistamientos por canal y el inventario de un usuario."
                     },
                     "wrapped": {
                         "title": "Wrapped",
@@ -2051,11 +2251,10 @@
             },
             "seventv": {
                 "metaTitle": "Permisos de editor 7TV",
-                "title": "Editores 7TV",
                 "editorOf": "Editor de <count>{count}</count> canales:"
             },
             "bible": {
-                "metaTitle": "Bible",
+                "metaTitle": "Biblia",
                 "title": "Bible de Susgeebot",
                 "description": "Busca y explora las entradas de la Bible de Susgeebot.",
                 "searchLabel": "Buscar Bible",
@@ -2076,8 +2275,6 @@
             "paint": {
                 "metaTitle": "paint 7TV \"{name}\"",
                 "metaNotFound": "Paint no encontrada",
-                "noPaintTitle": "No se ha indicado ninguna paint",
-                "noPaintMessage": "Por favor indica un ID de paint, un nombre de paint o un nombre de usuario de Twitch en la URL",
                 "notFoundTitle": "Paint no encontrada",
                 "notFoundMessage": "La paint que has pedido no existe",
                 "previewPlaceholder": "Escribe texto para previsualizar...",
@@ -2097,7 +2294,7 @@
                 "codeHint": "Código ISO, p. ej. fr o pt-br",
                 "name": "Nombre en inglés",
                 "nativeName": "Nombre nativo",
-                "locale": "Locale",
+                "locale": "Idioma",
                 "localeHint": "p. ej. fr-FR",
                 "propose": "Proponer idioma",
                 "keys": "{count} claves",
@@ -2113,7 +2310,6 @@
                 "note": "Nota (opcional)",
                 "noteHint": "¿Por qué está mal el texto actual?",
                 "submit": "Enviar",
-                "submitted": "Enviado",
                 "empty": "Ninguna clave coincide con este filtro.",
                 "mine": "Tus envíos",
                 "mineEmpty": "Aún no has enviado nada.",
@@ -2134,92 +2330,79 @@
                 "nativeNamePlaceholder": "Français"
             },
             "suggestions": {
-                "metaTitle": "Suggestions",
-                "title": "Suggestions & Feedback",
-                "description": "Submit ideas, feature requests, and improvements, and track the status of your suggestions.",
+                "metaTitle": "Sugerencias",
+                "title": "Sugerencias y feedback",
+                "description": "Envía ideas, peticiones de funciones y mejoras, y sigue el estado de tus sugerencias.",
                 "form": {
-                    "title": "Submit a new suggestion",
-                    "description": "Have an idea for new features, commands, or improvements?",
-                    "loginRequired": "Authentication required",
-                    "loginRequiredHint": "Log in with Twitch to submit suggestions and track your ideas.",
-                    "loginButton": "Log in with Twitch",
-                    "placeholder": "Describe your suggestion or feature request in detail (e.g. new command, parameter, integration)…",
-                    "minLength": "At least 5 characters",
-                    "submittingAs": "Submitting as",
-                    "submit": "Submit suggestion",
-                    "success": "Your suggestion has been submitted successfully and sent to the team! Thank you."
+                    "title": "Enviar una nueva sugerencia",
+                    "description": "¿Tienes una idea para nuevas funciones, comandos o mejoras?",
+                    "loginRequired": "Inicio de sesión necesario",
+                    "loginRequiredHint": "Inicia sesión con Twitch para enviar sugerencias y seguir tus ideas.",
+                    "loginButton": "Iniciar sesión con Twitch",
+                    "placeholder": "Describe tu sugerencia o petición con detalle (p. ej. nuevo comando, parámetro, integración)…",
+                    "minLength": "Mínimo 5 caracteres",
+                    "submittingAs": "Enviando como",
+                    "submit": "Enviar sugerencia",
+                    "success": "¡Tu sugerencia se ha enviado correctamente al equipo! Gracias."
                 },
                 "tabs": {
-                    "mine": "My suggestions"
+                    "mine": "Mis sugerencias"
                 },
                 "filters": {
                     "all": "All",
-                    "pending": "Pending",
-                    "approved": "Approved"
+                    "pending": "Pendientes",
+                    "approved": "Aprobadas"
                 },
                 "status": {
-                    "pending": "Pending",
-                    "approved": "Approved"
+                    "pending": "Pendiente",
+                    "approved": "Aprobada"
                 },
                 "empty": {
-                    "title": "No suggestions found",
-                    "mine": "You have not submitted any suggestions yet or the filter excludes them."
+                    "title": "No se encontraron sugerencias",
+                    "mine": "Aún no has enviado ninguna sugerencia o el filtro las excluye."
                 },
                 "errors": {
-                    "save": "Could not save the suggestion."
+                    "save": "No se pudo guardar la sugerencia."
                 },
-                "manage": "Manage all"
+                "manage": "Gestionar todas"
             },
             "emoteUsage": {
-                "metaTitle": "Emote usage",
-                "metaDescription": "See which emotes are used most in a channel or across the whole Susgee network.",
-                "title": "Emote usage",
-                "description": "The most used emotes across the whole network or in one channel, live and by platform.",
+                "metaTitle": "Uso de emotes",
+                "metaDescription": "Mira qué emotes se usan más en un canal o en toda la red de Susgee.",
+                "title": "Uso de emotes",
+                "description": "Los emotes más usados en toda la red o en un canal, en directo y por plataforma.",
                 "modes": {
-                    "network": "Network",
-                    "channel": "Channel"
+                    "network": "Red",
+                    "channel": "Canal"
                 },
-                "channel": "Channel",
-                "channelPlaceholder": "Username or Twitch ID",
-                "search": "Show usage",
-                "refresh": "Refresh",
-                "networkHint": "Live network stats across all logged channels, plus global emotes.",
-                "networkTitle": "Network leaderboard",
-                "networkSubtitle": "Top emotes across every logged channel.",
+                "channel": "Canal",
+                "channelPlaceholder": "Nombre de usuario o ID de Twitch",
+                "search": "Mostrar uso",
+                "refresh": "Actualizar",
                 "inactive": "Not in set",
-                "filterSearch": "Filter by emote name or ID…",
-                "empty": "No emotes match these filters.",
-                "showing": "Showing {shown} of {total}",
-                "channelCount": "{count} channels",
-                "stats": {
-                    "emotes": "Emotes",
-                    "uses": "Total uses",
-                    "channelsReached": "Channel hits"
-                },
-                "columns": {
-                    "emote": "Emote",
-                    "uses": "Uses",
-                    "lastUsed": "Last used",
-                    "channels": "Channels"
-                },
+                "filterSearch": "Filtrar por nombre o ID de emote…",
+                "empty": "Ningún emote coincide con estos filtros.",
+                "channelCount": "{count} canales",
                 "activeFilter": {
                     "all": "All",
-                    "active": "Active",
-                    "removed": "Removed"
+                    "active": "Activos",
+                    "removed": "Eliminados"
+                },
+                "order": {
+                    "desc": "Más usados",
+                    "asc": "Menos usados"
                 },
                 "errors": {
-                    "noChannel": "Enter a channel username or ID.",
-                    "notFound": "Channel or user not found.",
-                    "notJoined": "That channel is not joined by the bot (logging).",
-                    "rateLimit": "Rate limit hit — try again in a moment.",
-                    "api": "Could not load emote usage."
+                    "noChannel": "Introduce el nombre de usuario o ID de un canal.",
+                    "notFound": "Canal o usuario no encontrado.",
+                    "notJoined": "El bot no está en ese canal (logging).",
+                    "rateLimit": "Rate limit alcanzado — inténtalo de nuevo en un momento.",
+                    "api": "No se pudo cargar el uso de emotes."
                 },
                 "platformColumns": {
-                    "globals": "Globals",
-                    "bttvFfz": "BTTV / FFZ / JilTV"
+                    "globals": "Globales"
                 },
-                "lastUsed": "Last used",
-                "live": "Live"
+                "live": "En directo"
             },
             "changelog": {
                 "metaTitle": "Changelog",
@@ -2237,33 +2420,28 @@
                 "metaTitle": "Vanity tester",
                 "title": "Tester de vanity 7TV",
                 "description": "Explora todos los paints y badges de 7TV, o carga los cosméticos de un usuario.",
-                "username": "Username",
-                "usernamePlaceholder": "Load cosmetics from a Twitch user…",
+                "username": "Nombre de usuario",
+                "usernamePlaceholder": "Cargar cosmetics de un usuario de Twitch…",
                 "search": "Cargar usuario",
-                "displayName": "Display name",
-                "message": "Chat message",
-                "color": "Name color",
-                "config": "Config",
+                "displayName": "Nombre visible",
+                "message": "Mensaje de chat",
+                "color": "Color del nombre",
+                "config": "Ajustes",
                 "clear": "Quitar paint y badge",
-                "loadedUser": "Loaded from {name}",
+                "loadedUser": "Cargado de {name}",
                 "paintLabel": "Paint",
                 "badgeLabel": "Badge",
-                "none": "None",
+                "none": "Ninguno",
                 "defaultMessage": "pog",
                 "tabPaints": "Paints ({count})",
                 "tabBadges": "Badges ({count})",
-                "filterPlaceholder": "Filter by name…",
+                "filterPlaceholder": "Filtrar por nombre…",
                 "loadingCatalog": "Cargando catálogo 7TV…",
                 "catalogError": "No se pudo cargar el catálogo 7TV",
-                "showing": "Mostrando {shown} de {total}",
-                "userNotFound": "User not found",
-                "noPaint": "This user has no active 7TV paint",
+                "userNotFound": "Usuario no encontrado",
                 "noCosmetics": "Este usuario no tiene paint ni badge 7TV activo",
-                "apiError": "Could not look up this user",
-                "previewText": "Preview text",
-                "openShare": "Open shareable paint page",
+                "apiError": "No se pudo consultar este usuario",
                 "pageStatus": "Página {page}/{pages} · mostrando {shown} de {total}",
-                "chatPreview": "Vista previa del chat",
                 "scopeOwned": "Propios",
                 "scopeGlobal": "Todos",
                 "ownedHint": "Carga un usuario de Twitch para ver sus paints y badges.",
@@ -2302,110 +2480,167 @@
                 "previewMessage": "Mensaje",
                 "defaultMessage": "hola chat"
             },
-            "wrapped": {
-                "metaTitle": "Wrapped",
-                "metaDescription": "Tu año con Susgee, en unas pocas cartas.",
-                "title": "Wrapped",
-                "description": "Una cuenta de Twitch, y el año que Susgee de verdad guardó.",
-                "username": "Usuario",
-                "go": "Ver el año",
-                "notFound": "Susgee no conoce esa cuenta.",
-                "optedOut": "Esta cuenta tiene el registro desactivado. Por eso no hay año.",
-                "failed": "El año no se pudo cargar.",
-                "invalid": "Ese nombre de usuario no parece correcto.",
-                "back": "Atrás",
-                "next": "Siguiente",
-                "again": "Otra persona",
-                "introKicker": "Susgee Wrapped",
-                "introBody": "Tu {year}. Todo lo que Susgee guardó de él.",
-                "messagesKicker": "Mensajes",
-                "messagesBody": "Así de seguido escribiste en {year}. {channels|number} chats, en {days|number} días.",
-                "daysKicker": "Días",
-                "daysBody": "En un día en el que estuviste, se juntaron de media {avg|number} mensajes.",
-                "channelKicker": "Tu chat",
-                "channelBody": "Aquí te quedaste. {count|number} mensajes, el {share} por ciento de todo.",
-                "channelAlso": "Después, {others}.",
-                "hourKicker": "Hora favorita",
-                "hourTitle": "{hour}:00",
-                "hourBody": "A esta hora fuiste más ruidoso. {count|number} mensajes.",
-                "monthKicker": "Tu mes",
-                "monthBody": "Más que en cualquier otro mes. {count|number} mensajes.",
-                "nightKicker": "Turno de noche",
-                "nightBody": "Entre medianoche y las seis seguías por aquí.",
-                "weekendKicker": "Fin de semana",
-                "weekendBody": "El sábado y el domingo se llevaron su parte.",
-                "emotesKicker": "Emotes",
-                "emotesBody": "Este salió más. En {count|number} mensajes había algún emote.",
-                "stvKicker": "7TV",
-                "stvBody": "Este emote de 7TV salió más.",
-                "weekdayKicker": "Tu día de la semana",
-                "weekdayBody": "Un {weekday} es cuando más apareciste.",
-                "busiestKicker": "Tu día",
-                "busiestBody": "El {day} te hiciste con el chat. {count|number} mensajes.",
-                "streakKicker": "Racha",
-                "streakBody": "Días seguidos, sin una pausa.",
-                "badgeKicker": "Insignia",
-                "badgeBody": "La llevaste en {count|number} mensajes.",
-                "palKicker": "Regalado a",
-                "palBody": "Botties para {login}, {count|number} veces.",
-                "biggestKicker": "Mayor premio",
-                "biggestBody": "Tantos botties de una vez.",
-                "dailiesKicker": "Dailies",
-                "dailiesBody": "{dailies|number} bonus diarios y {treasures|number} cofres.",
-                "sharedKicker": "Pasado",
-                "sharedBody": "Regalaste botties {given|number} veces y recibiste {received|number} veces.",
-                "prestigeKicker": "Prestige",
-                "prestigeBody": "Veces que hiciste prestige en {year}.",
-                "afkKicker": "AFK",
-                "afkBody": "Veces que volviste del AFK en {year}.",
-                "monthsKicker": "Meses de sub",
-                "monthsBody": "La racha de sub más larga que Susgee vio en {year}.",
-                "namesKicker": "Nombres",
-                "namesOne": "Este año te llamabas {name}.",
-                "namesMany": "De {first} a {last}.",
-                "bottiesKicker": "Botties",
-                "bottiesRate": "{wins|number} ganadas, {losses|number} perdidas.",
-                "bottiesExtra": "{dailies|number} bonus diarios, {treasures|number} cofres, {given|number} regalados, {received|number} recibidos.",
-                "bottiesChannel": "Sobre todo en {channel}.",
-                "bottiesQuiet": "{dailies|number} bonus diarios y {prestige|number} prestige.",
-                "hugsKicker": "Abrazos",
-                "hugsBody": "Veces que abrazaste a alguien. Contado en todo el tiempo, no solo en {year}.",
-                "remindersKicker": "Recordatorios",
-                "remindersBody": "Recordatorios que enviaste en {year}.",
-                "commandsKicker": "Comandos",
-                "commandsBody": "{count|number} veces. También {others}.",
-                "commandsOnly": "{count|number} veces en {year}.",
-                "subsKicker": "Subs",
-                "subsBody": "Subs que Susgee vio para esta cuenta en {year}.",
-                "giftsKicker": "Regalos",
-                "giftsBody": "Subs que regalaste en {year}.",
-                "timeoutsKicker": "Timeouts",
-                "timeoutsBody": "En timeout en {year}, {minutes|number} minutos en total.",
-                "timeoutsShort": "En timeout en {year}, menos de un minuto en total.",
-                "outroKicker": "Eso fue {year}",
-                "outroBody": "Hasta la próxima en el chat.",
-                "emptyBody": "Susgee casi no anotó nada de esta cuenta en {year}.",
-                "lastSeen": "Visto por última vez en {channel}."
-            },
             "badges": {
-                "user": "Usuario",
-                "title": "Insignias de Twitch",
-                "loadMore": "Cargar más",
-                "checkedAt": "Marcado {date}",
-                "chart": "Usado en estos días",
-                "channelPlaceholder": "Nombre de usuario o ID de Twitch",
-                "back": "Volver",
-                "channel": "Canal",
-                "errors": {
-                    "noQuery": "Introduce un nombre de usuario o ID de Twitch."
-                },
-                "loading": "Cargando el índice de insignias...",
                 "metaTitle": "Insignias de Twitch",
+                "metaDescription": "Qué badges de Twitch se llevan más, qué aparece en un chat y qué tiene una persona.",
+                "title": "Insignias de Twitch",
+                "description": "Los badges más comunes, un solo chat o los badges de una persona.",
+                "modes": {
+                    "global": "Más comunes",
+                    "channel": "Un chat",
+                    "user": "Una persona"
+                },
+                "hints": {
+                    "global": "Ranking mundial. El número grande sigue la opción de abajo.",
+                    "channel": "Badges llevados en este chat durante el periodo elegido. El número es de personas distintas.",
+                    "user": "Lo que esta persona llevó en el chat y lo que tenía en su inventario en la última comprobación."
+                },
+                "sortHelp": {
+                    "worn": "Cuentas distintas que llevaron el badge en el chat al menos una vez.",
+                    "held": "Cuentas comprobadas que tienen el badge en su inventario. Las no comprobadas no cuentan.",
+                    "active": "Cuentas que lo llevaron en el chat en los últimos {days} días."
+                },
+                "summary": "{worn} lo llevaron en el chat. {held} lo tienen en su inventario.",
+                "channel": "Canal",
+                "channelPlaceholder": "Nombre de usuario o ID de Twitch",
+                "user": "Usuario",
+                "userPlaceholder": "Nombre de usuario o ID de Twitch",
+                "search": "Mostrar badges",
+                "refresh": "Actualizar",
+                "filterSearch": "Buscar badges…",
+                "peopleSearch": "Filtrar por login…",
+                "empty": "Ningún badge coincide con estos filtros.",
+                "peopleEmpty": "No hay nadie en esta lista.",
+                "showing": "Mostrando {shown} de {total}",
+                "back": "Volver",
+                "loading": "Cargando el índice de insignias...",
+                "loadMore": "Cargar más",
+                "untracked": "Este es un badge de canal, como subscriber o bits. No tiene ranking mundial. Los números solo cubren el chat del que vienes.",
+                "heldUnchecked": "El inventario aún no se ha comprobado. Los badges que esta persona llevó en el chat están en “Llevados”.",
+                "checkedAt": "Marcado {date}",
+                "computedAt": "A fecha de {date}",
+                "window": "Últimos {days} días",
+                "sections": {
+                    "worn": "Llevados",
+                    "held": "En el inventario"
+                },
+                "order": {
+                    "desc": "Más primero",
+                    "asc": "Menos primero"
+                },
+                "sort": {
+                    "held": "Lo tienen",
+                    "worn": "Llevados",
+                    "active": "Activos ({days} días)"
+                },
                 "metrics": {
+                    "held": "en inventario",
+                    "worn": "llevado en el chat",
                     "active": "activo",
+                    "messages": "Mensajes",
+                    "wearers": "Personas",
                     "firstSeen": "Primera vez visto",
-                    "held": "en inventario"
+                    "lastSeen": "Visto por última vez"
+                },
+                "stats": {
+                    "tracked": "Badges",
+                    "trackedHint": "Cada versión cuenta por separado",
+                    "checked": "Inventarios comprobados",
+                    "checkedHint": "Solo estas cuentas tienen un recuento de inventario",
+                    "trackingSince": "Observando desde",
+                    "liveSince": "Datos diarios desde"
+                },
+                "people": {
+                    "owners": "Llevados",
+                    "holders": "En el inventario",
+                    "ownersHelp": "Estas cuentas llevaron este badge en el chat.",
+                    "holdersHelp": "Estas cuentas lo tenían en su inventario.",
+                    "recent": "Activos recientemente",
+                    "first": "Visto por primera vez",
+                    "allVersions": "Todas las versiones"
+                },
+                "chart": "Usado en estos días",
+                "chartEmpty": "Nadie llevó este badge en este periodo.",
+                "errors": {
+                    "noQuery": "Introduce un nombre de usuario o ID de Twitch.",
+                    "notFound": "Canal, usuario o badge no encontrado.",
+                    "rateLimit": "Rate limit alcanzado — inténtalo de nuevo en un momento.",
+                    "invalidLogin": "Los filtros de login usan letras, números y guiones bajos.",
+                    "api": "No se pudieron cargar las stats de badges."
                 }
+            },
+            "channelProfile": {
+                "title": "{name}",
+                "description": "Lo que hace Susgeebot en el canal de {name}: ajustes, comandos, notificaciones y emotes.",
+                "private": "Este canal ha desactivado su perfil público.",
+                "live": "En directo",
+                "offline": "Offline",
+                "partner": "Partner",
+                "affiliate": "Affiliate",
+                "openTwitch": "Twitch",
+                "wrappedKicker": "Susgee Wrapped {year}",
+                "wrappedTitle": "El año de {name} en el chat",
+                "wrappedCta": "Abrir",
+                "stats": {
+                    "commands": "Comandos, últimos 7 días",
+                    "commandsSub": "de {users} chatters",
+                    "custom": "Comandos personalizados",
+                    "builtins": "Comandos integrados",
+                    "builtinsSub": "de {total} activos",
+                    "since": "Susgeebot aquí desde",
+                    "sinceSub": "{days} días",
+                    "hidden": "oculto",
+                    "customSub": "públicos"
+                },
+                "settingsTitle": "Ajustes",
+                "settings": {
+                    "prefix": "Prefijo",
+                    "language": "Idioma",
+                    "botMode": "Bot",
+                    "commandsWhenLive": "Comandos en directo",
+                    "commandsWhenOffline": "Comandos offline",
+                    "notificationsWhenLive": "Notificaciones en directo",
+                    "birthdayGreetings": "Mensajes de cumpleaños",
+                    "bottiesReminder": "Recordatorio de botties",
+                    "logging": "Logging del chat"
+                },
+                "botModes": {
+                    "active": "activo",
+                    "stvOnly": "solo 7TV",
+                    "off": "desactivado"
+                },
+                "on": "activado",
+                "off": "desactivado",
+                "topCommands": "Más usados, últimos 7 días",
+                "topCommandsEmpty": "No se ha usado ningún comando en los últimos 7 días.",
+                "hiddenStats": "Oculto, este canal está oculto en las consultas.",
+                "customCommands": "Comandos personalizados",
+                "customAll": "Todos los comandos personalizados",
+                "emotes": "Top emotes",
+                "emotesEmpty": "Aún no hay uso de emotes registrado.",
+                "emotesMore": "Todos los emotes",
+                "notifications": "Notificaciones",
+                "notificationsEmpty": "Sin notificaciones globales.",
+                "own": {
+                    "dashboard": "Dashboard",
+                    "private": "Tu perfil público está desactivado, solo tú ves esto. Puedes activarlo en el dashboard en Privacidad.",
+                    "wrappedTitle": "Tu año en el chat",
+                    "since": "Susgeebot contigo desde",
+                    "settingsTitle": "Tus ajustes",
+                    "settingsEdit": "Cambiar en el dashboard",
+                    "customEdit": "Editar en el dashboard",
+                    "hiddenStats": "Oculto, porque tu canal está oculto en las consultas.",
+                    "emotesEmpty": "Aún no hay uso de emotes registrado en tu chat.",
+                    "notificationsEmpty": "Aún no recibes notificaciones globales.",
+                    "notificationsEdit": "Configurar notificaciones"
+                }
+            },
+            "jiltv": {
+                "paintMetaTitle": "Paint de JilTV \"{name}\"",
+                "fontMetaTitle": "Fuente de JilTV \"{name}\"",
+                "fontName": "Nombre de la fuente:",
+                "fontNotFoundTitle": "Fuente no encontrada",
+                "fontNotFoundMessage": "La fuente que buscas no existe"
             }
         },
         "common": {
@@ -2426,7 +2661,7 @@
             "chars": "{used} / {limit}",
             "id": "ID:",
             "new": "nuevo",
-            "showMore": "Show more ({shown} of {total})"
+            "showMore": "Mostrar más ({shown} de {total})"
         },
         "nav": {
             "commands": "Comandos",
@@ -2444,7 +2679,7 @@
             "language": "Idioma",
             "admin": "Admin",
             "suggestions": "Sugerencias",
-            "back": "Back"
+            "back": "Volver"
         },
         "errors": {
             "badRequest": {
@@ -2510,10 +2745,11 @@
             "live": "Directo y offline",
             "title": "Cambios de título y categoría",
             "bans": "Bans y timeouts",
-            "emotes": "Cambios de emotes 7TV",
+            "emotes": "Cambios de emotes",
             "subgift": "Subgifts",
             "affiliate": "Estado affiliate",
             "7tv": "Cosmetics y emotes globales de 7TV",
+            "jiltv": "Cosmetics de JilTV",
             "twitchglobals": "Emotes y badges globales de Twitch",
             "blog": "Blog de Twitch",
             "changelog": "Changelog de Twitch",
@@ -2545,11 +2781,33 @@
             "saveAlert": "No se pudo guardar el aviso.",
             "removeAlert": "No se pudo desactivar el aviso.",
             "loadAudit": "No se pudo cargar el historial.",
-            "lookupChannelEmoteUsage": "Failed to load channel emote usage.",
-            "lookupNetworkEmoteUsage": "Failed to load network emote usage.",
+            "lookupChannelEmoteUsage": "No se pudo cargar el uso de emotes del canal.",
+            "lookupNetworkEmoteUsage": "No se pudo cargar el uso de emotes de la red.",
             "loadApiUsage": "No se pudo cargar el uso de la API.",
             "lookupPaint": "No se pudo cargar el paint",
-            "lookupSevenTvEmotes": "No se pudieron buscar emotes de 7TV."
+            "lookupSevenTvEmotes": "No se pudieron buscar emotes de 7TV.",
+            "searchCategories": "No se pudieron buscar las categorías.",
+            "previewImport": "No se pudieron cargar los comandos.",
+            "runImport": "La importación ha fallado.",
+            "loadRewards": "No se pudieron cargar las recompensas.",
+            "loadGiveaways": "No se pudieron cargar los sorteos.",
+            "startGiveaway": "No se pudo iniciar el sorteo.",
+            "giveawayAction": "No se pudo actualizar el sorteo.",
+            "giveawayTicket": "No se pudo establecer la conexión en directo.",
+            "saveModeration": "No se pudo guardar la moderación.",
+            "addModerationPhrase": "No se pudo añadir la frase.",
+            "removeModerationPhrase": "No se pudo quitar la frase.",
+            "saveKeyword": "No se pudo guardar la palabra clave.",
+            "deleteKeyword": "No se pudo eliminar la palabra clave.",
+            "addModerationImmune": "No se pudo excluir al usuario.",
+            "removeModerationImmune": "No se pudo quitar al usuario.",
+            "testModeration": "La prueba ha fallado.",
+            "loadModerationLog": "No se pudo cargar el log.",
+            "loadBlockedTerms": "No se pudieron cargar los términos bloqueados.",
+            "blockedTerms": "No se pudieron cambiar los términos bloqueados.",
+            "loadModStats": "No se pudieron cargar las stats de mods.",
+            "exportModStats": "La exportación no ha funcionado.",
+            "undoModAction": "No se pudo deshacer."
         },
         "dashboard": {
             "title": "Dashboard",
@@ -2565,13 +2823,16 @@
                 "alerts": "Eventos",
                 "notifications": "Notificaciones",
                 "joinFirst": "Disponible cuando Susgeebot se haya unido a este canal",
-                "audit": "Historial"
+                "audit": "Historial",
+                "moderation": "Moderación",
+                "modstats": "Stats de mods"
             },
             "selector": {
                 "label": "Canal",
                 "you": "(Tú)",
                 "adminAccess": "acceso de admin",
-                "suspended": "suspendido"
+                "suspended": "suspendido",
+                "mod": "(Mod)"
             },
             "join": {
                 "title": "Conectar Susgeebot",
@@ -2594,7 +2855,7 @@
                 "title": "General",
                 "prefix": "Prefix de comandos",
                 "prefixPlaceholder": "p. ej. !",
-                "prefixError": "Máximo 15 caracteres, no puede empezar por . o /",
+                "prefixError": "Máximo 15 caracteres, sin espacios, no puede empezar por . o /",
                 "language": "Idioma del canal",
                 "disabled": "Bot desactivado",
                 "disabledHint": "Nada responde, nada se publica. Los demás ajustes se quedan como están.",
@@ -2618,34 +2879,51 @@
                 "title": "Privacidad",
                 "logging": "Registrar mensajes en mi canal",
                 "hideFromLookups": "Ocultar mi canal de las búsquedas",
-                "hideFromLookupsHint": "El canal ya no aparece en las listas de ?ac ni en la búsqueda de bans. Los comandos usados dentro del propio canal siguen funcionando."
+                "hideFromLookupsHint": "El canal ya no aparece en las listas de ?ac ni en la búsqueda de bans. Los comandos usados dentro del propio canal siguen funcionando.",
+                "publicProfile": "Página de perfil pública",
+                "publicProfileHint": "Muestra los comandos, notificaciones y emotes de tu canal en susgee.dev/c/{login}. Si está desactivado, solo se ve tu nombre."
             },
             "autoMessages": {
-                "title": "Mensajes automáticos",
                 "birthdayGreetings": "Mensajes de cumpleaños",
                 "bottiesReminder": "Recordatorio de Botties"
             },
             "alerts": {
                 "title": "Eventos",
-                "description": "Susgeebot anuncia subs, gifts, badges de Bits y raids en tu chat. Deja un mensaje vacío para usar el texto predeterminado.",
-                "affiliateOnly": "Los eventos están disponibles para canales affiliate y partner.",
+                "description": "Susgeebot anuncia subs, bits, raids, follows, shoutouts, hype trains, recompensas y pausas publicitarias en tu chat. Un mensaje vacío usa el texto predeterminado.",
+                "affiliateOnly": "Los eventos de subs, bits, raids y demás solo están disponibles para canales affiliate y partner. Aun así puedes hacer sorteos.",
                 "minValue": {
                     "raid": "A partir de tantos espectadores",
-                    "bits": "A partir de tantos bits"
+                    "bits": "A partir de tantos bits",
+                    "shoutout": "A partir de tantos espectadores",
+                    "charity": "A partir de esta cantidad"
                 },
                 "types": {
                     "sub": "Subs nuevos",
                     "resub": "Resubs",
                     "gift": "Subs regalados",
                     "raid": "Raids",
-                    "bits": "Bits"
+                    "bits": "Bits",
+                    "follow": "Follows",
+                    "shoutout": "Shoutouts",
+                    "charity": "Donaciones",
+                    "hypetrain": "Inicio de hype train",
+                    "hypetrainend": "Fin de hype train",
+                    "redemption": "Recompensas",
+                    "adbreak": "Pausas publicitarias"
                 },
                 "hints": {
                     "sub": "Alguien se subscribe por primera vez",
                     "resub": "Alguien renueva su sub",
                     "gift": "Alguien regala uno o más subs",
                     "raid": "Otro canal raidea el tuyo",
-                    "bits": "Alguien da bits"
+                    "bits": "Alguien da bits",
+                    "follow": "Nuevos followers, agrupados en un mensaje cada 30 segundos",
+                    "shoutout": "Otro canal te da un shoutout",
+                    "charity": "Alguien dona a través de Twitch Charity",
+                    "hypetrain": "Empieza un hype train",
+                    "hypetrainend": "Termina un hype train",
+                    "redemption": "Alguien canjea una recompensa de puntos del canal",
+                    "adbreak": "Empieza una pausa publicitaria"
                 },
                 "message": "Mensaje para {type}",
                 "variables": "Variables",
@@ -2656,7 +2934,24 @@
                 "saveAndEnable": "Guardar y activar",
                 "from": {
                     "raid": "desde {value} espectadores",
-                    "bits": "desde {value} bits"
+                    "bits": "desde {value} bits",
+                    "shoutout": "desde {value} espectadores",
+                    "charity": "desde {value}"
+                },
+                "requires": {
+                    "mod": "Susgeebot tiene que ser mod en tu canal",
+                    "scope": "Necesita tu permiso al iniciar sesión"
+                },
+                "denied": {
+                    "mod": "Twitch lo ha rechazado: haz mod a Susgeebot y vuelve a activar el evento.",
+                    "scope": "Twitch lo ha rechazado: vuelve a iniciar sesión y activa el evento de nuevo."
+                },
+                "rewards": {
+                    "title": "Recompensas",
+                    "loading": "Cargando recompensas …",
+                    "empty": "No tienes recompensas personalizadas.",
+                    "all": "Nada seleccionado: el bot anuncia todas las recompensas.",
+                    "selected": "El bot solo anuncia las {count} recompensas seleccionadas."
                 }
             },
             "ambassadors": {
@@ -2739,7 +3034,8 @@
                     "aliases": "Disparadores extra para el mismo comando, como máximo {limit}",
                     "count": "Valor actual de $(count). Ponlo a cualquier número para resetearlo",
                     "enabled": "Un comando desactivado se queda guardado pero no responde",
-                    "public": "Los comandos públicos aparecen en tu página pública de comandos"
+                    "public": "Los comandos públicos aparecen en tu página pública de comandos",
+                    "userCooldown": "Cuánto tiene que esperar el mismo usuario. 0 significa sin cooldown por usuario"
                 },
                 "count": "Contador",
                 "linked": "Ejecuta {name} de {channel}",
@@ -2765,7 +3061,16 @@
                     "date": "Fecha actual en una zona horaria IANA (por defecto UTC)",
                     "count": "Suma uno en cada uso",
                     "customApi": "Obtiene datos de una URL externa (solo hosts de la allowlist). La URL puede incluir cualquier variable, argumentos como $(1) incluidos - cada valor va URL encoded",
-                    "allowlist": "Allowlist de Custom API (las peticiones fuera se bloquean). Contáctanos si necesitas una adición"
+                    "allowlist": "Allowlist de Custom API (las peticiones fuera se bloquean). Contáctanos si necesitas una adición",
+                    "counters": "Contadores con nombre que varios comandos pueden compartir. increment suma uno o el número indicado",
+                    "if": "Condición con ==, !=, <, >, <=, >= o contains. El texto con comas va entre \"…\"",
+                    "math": "Calcula la expresión",
+                    "uptime": "Cuánto tiempo lleva el stream en directo u offline",
+                    "followage": "Desde cuándo sigue el sender o el usuario indicado",
+                    "accountage": "Qué antigüedad tiene la cuenta del sender o del usuario indicado",
+                    "randomChatter": "Un usuario aleatorio que está en el chat ahora mismo",
+                    "urlencode": "Codifica texto para una URL. querystring codifica todos los argumentos",
+                    "setStream": "Cambia el título o la categoría. Solo funciona si un mod usa el comando"
                 },
                 "docsExamples": {
                     "channel": "¡Bienvenido al stream de $(channel)!",
@@ -2785,8 +3090,19 @@
                     "count": "$(channel) ha dicho algo dudoso $(count) veces",
                     "customApi1": "$(channel) tiene $(customapi https://decapi.me/twitch/followcount/$(channel)) seguidores!",
                     "customApi2": "$(user) sigue desde hace $(customapi https://decapi.me/twitch/followage/$(channel)/$(user))",
-                    "customApi3": "$(1) está en directo: $(customapi https://decapi.me/twitch/status/$(1))"
-                }
+                    "customApi3": "$(1) está en directo: $(customapi https://decapi.me/twitch/status/$(1))",
+                    "counters": "Muertes: $(count.increment muertes)",
+                    "if1": "$(if $(1) == hola, ¡Hola $(sender)!, Adiós $(sender))",
+                    "if2": "$(if $(count.get muertes) > 10, \"Uff, ya van $(count.get muertes)\", Todo bien)",
+                    "math": "$(1) euros son $(math $(1) * 1.08) dólares",
+                    "uptime": "$(channel) lleva $(uptime) en directo",
+                    "followage": "$(sender) sigue desde hace $(followage)",
+                    "accountage": "Tu cuenta tiene $(accountage)",
+                    "randomChatter": "$(sender) abraza a $(chatters.random)",
+                    "urlencode": "$(customapi https://decapi.me/youtube/latest_video?id=$(urlencode $(1)))",
+                    "setStream": "Nuevo título: $(settitle $(1:))"
+                },
+                "userCooldown": "Cooldown por usuario (segundos)"
             },
             "builtin": {
                 "title": "Comandos integrados",
@@ -2805,7 +3121,10 @@
                     "spam": "Spam",
                     "rude": "Grosero",
                     "botties": "Botties"
-                }
+                },
+                "uses": "Usos: {count}",
+                "usesHint": "Usos en los últimos 30 días",
+                "sortByUse": "Más usados primero"
             },
             "notifications": {
                 "announcements": "Anuncios del canal",
@@ -2851,7 +3170,8 @@
                     "commands": "Comandos",
                     "alerts": "Eventos",
                     "notifications": "Notificaciones",
-                    "settings": "Ajustes"
+                    "settings": "Ajustes",
+                    "moderation": "Moderación"
                 },
                 "persons": "Todo el mundo",
                 "bot": "Susgeebot",
@@ -2870,13 +3190,18 @@
                     "reply": "Como respuesta",
                     "action": "Como /me",
                     "liveState": "Responde",
-                    "hideFromLookups": "Hide channel from lookups",
-                    "logging": "Log messages",
-                    "commandsWhenLive": "Commands while live",
-                    "commandsWhenOffline": "Commands while offline"
+                    "hideFromLookups": "Ocultar canal en las búsquedas",
+                    "logging": "Registrar mensajes",
+                    "commandsWhenLive": "Comandos en directo",
+                    "commandsWhenOffline": "Comandos offline",
+                    "messages": "Mensajes",
+                    "minutes": "Intervalo",
+                    "minLines": "Mínimo de mensajes",
+                    "rewards": "Recompensas",
+                    "automod": "Revisar también AutoMod",
+                    "escalation": "Escalado"
                 },
                 "values": {
-                    "on": "activado",
                     "off": "apagado",
                     "empty": "vacío",
                     "defaultText": "texto predeterminado",
@@ -2897,7 +3222,8 @@
                         "aliases": "Aliases de {name}: {aliases}",
                         "aliasesCleared": "Todos los aliases de {name} eliminados",
                         "link": "Comando {name} enlazado a {command} de {channel}",
-                        "copy": "Comando {name} copiado de {channel}"
+                        "copy": "Comando {name} copiado de {channel}",
+                        "import": "Comando {name} importado de {source}"
                     },
                     "builtin": {
                         "enable": "{name} activado",
@@ -2936,8 +3262,525 @@
                         "part": "Susgeebot salió del canal",
                         "rejoin": "Susgeebot se volvió a unir al canal",
                         "downgrade": "Susgeebot bajado a solo registro: {reason}"
+                    },
+                    "timer": {
+                        "create": "Timer {name} creado (cada {minutes} min)",
+                        "update": "Timer {name} cambiado: {changes}",
+                        "saved": "Timer {name} guardado",
+                        "delete": "Timer {name} eliminado"
+                    },
+                    "stream": {
+                        "title": "Título cambiado de {before} a {after}",
+                        "game": "Categoría cambiada de {before} a {after}"
+                    },
+                    "giveaway": {
+                        "start": "Sorteo {keyword} iniciado",
+                        "close": "Participación en {keyword} cerrada ({entries} participantes)",
+                        "draw": "Sorteado en {keyword}: {winners}",
+                        "reroll": "Resorteado en {keyword} en lugar de {replaced}: {winners}",
+                        "end": "Sorteo {keyword} terminado ({entries} participantes)",
+                        "cancel": "Sorteo {keyword} cancelado ({entries} participantes)"
+                    },
+                    "moderation": {
+                        "settings": "Moderación cambiada: {changes}",
+                        "settingsSaved": "Moderación guardada",
+                        "settingsFilters": "filtros {filters}",
+                        "settingsLinks": "dominios permitidos",
+                        "settingsProtection": "protección anti-bots",
+                        "phrase": {
+                            "add": "Frase {phrase} bloqueada",
+                            "remove": "Frase {phrase} desbloqueada"
+                        },
+                        "keyword": {
+                            "create": "Palabra clave {name} creada",
+                            "update": "Palabra clave {name} cambiada",
+                            "delete": "Palabra clave {name} eliminada"
+                        },
+                        "immune": {
+                            "add": "{user} excluido de la moderación",
+                            "remove": "{user} vuelve a ser moderado"
+                        },
+                        "blockedTerms": {
+                            "add": "{count} términos bloqueados de Twitch añadidos",
+                            "copy": "{count} términos bloqueados de Twitch copiados a las frases",
+                            "replace": "Términos bloqueados de Twitch reemplazados por {count} frases propias",
+                            "remove": "{count} términos bloqueados de Twitch eliminados"
+                        }
+                    },
+                    "modstats": {
+                        "undo": {
+                            "ban": "{user} desbaneado desde las stats de mods",
+                            "timeout": "Timeout de {user} levantado desde las stats de mods"
+                        }
                     }
                 }
+            },
+            "timers": {
+                "title": "Timers",
+                "description": "Mensajes que el bot envía al chat con regularidad mientras el chat está activo.",
+                "add": "Añadir timer",
+                "empty": "Todavía no hay timers.",
+                "timer": "Timer",
+                "schedule": "Intervalo",
+                "every": "cada {minutes} min, a partir de {lines} mensajes",
+                "moreMessages": "+{count} mensajes más",
+                "enable": "Activar {name}",
+                "edit": "Editar {name}",
+                "delete": "Eliminar {name}",
+                "editTitle": "Editar {name}",
+                "name": "Nombre",
+                "namePlaceholder": "p. ej. discord",
+                "message": "Mensaje {number}",
+                "messagePlaceholder": "Lo que debería decir el bot",
+                "removeMessage": "Quitar mensaje {number}",
+                "addMessage": "Otro mensaje",
+                "minutes": "Intervalo (minutos)",
+                "minLines": "Mínimo de mensajes",
+                "liveState": "Publicar cuando el stream está",
+                "hints": {
+                    "name": "Solo para ti, para poder usar el timer en el chat con ?timer",
+                    "messages": "Varios mensajes se van turnando, como máximo {limit}",
+                    "personal": "Nadie dispara un timer: $(sender), $(user) y los argumentos quedan vacíos",
+                    "minutes": "Entre {min} y {max} minutos",
+                    "minLines": "Cuántos mensajes de chat tienen que llegar desde la última publicación"
+                },
+                "footnote": "El bot publica como máximo un timer por canal por minuto. En el chat también puedes usar ?timer."
+            },
+            "stream": {
+                "title": "Stream",
+                "description": "Cambia el título y la categoría sin abrir el dashboard de Twitch.",
+                "locked": "El streamer tiene que volver a iniciar sesión en susgee una vez para poder cambiar el título y la categoría.",
+                "streamTitle": "Título",
+                "category": "Buscar categoría",
+                "noCategory": "sin categoría",
+                "current": "Actual: {game}",
+                "saved": "Guardado.",
+                "pending": "Seleccionado: {game}. Se aplica al guardar."
+            },
+            "emotes": {
+                "title": "Emotes",
+                "platform": "Plataforma predeterminada para ?add",
+                "comingSoon": "(próximamente)",
+                "editor": "Susgeebot es editor",
+                "notEditor": "Susgeebot no es editor",
+                "addEditor": "Añadir a Susgeebot como editor",
+                "unknown": "Estado desconocido",
+                "flagsHint": "Flags como -7tv, -bttv o from:bttv siguen funcionando, da igual qué plataforma esté configurada aquí.",
+                "connect": "Conectar con {platform}",
+                "connected": "Conectado como {account}",
+                "disconnect": "Desconectar",
+                "notConnected": "No conectado",
+                "ownerOnly": "Solo el broadcaster puede conectar",
+                "openLink": "Abrir la página de nuevo",
+                "waiting": "Esperando la confirmación",
+                "denied": "La conexión fue rechazada.",
+                "expired": "El código ha caducado, inténtalo de nuevo.",
+                "wrongAccount": "Esta cuenta de {platform} no pertenece a este canal.",
+                "compareCode": "La página de {url} está abierta. Compara el código allí y confirma.",
+                "failed": "La conexión no ha funcionado, inténtalo de nuevo."
+            },
+            "import": {
+                "open": "Importar",
+                "title": "Importar comandos",
+                "description": "Trae los comandos públicos de {channel} desde otro bot. Los comandos existentes se quedan como están.",
+                "source": "Bot",
+                "prefix": "Prefix",
+                "load": "Cargar",
+                "empty": "No se encontraron comandos ahí.",
+                "hint": "Las variables se traducen cuando es posible. Revisa los comandos con aviso después de importar.",
+                "run": "Importar {count}",
+                "close": "Cerrar",
+                "done": "{imported} importados, {skipped} omitidos.",
+                "sources": {
+                    "nightbot": "Nightbot",
+                    "streamelements": "StreamElements",
+                    "fossabot": "Fossabot",
+                    "moobot": "Moobot"
+                },
+                "warnings": {
+                    "name": "Nombre inválido",
+                    "exists": "Ya existe",
+                    "empty": "Respuesta vacía",
+                    "tooLong": "Más de 500 caracteres",
+                    "reserved": "Empieza por / o .",
+                    "variables": "Variables desconocidas: {variables}",
+                    "permission": "El permiso no se puede trasladar, vale para todo el mundo"
+                }
+            },
+            "giveaways": {
+                "title": "Sorteos",
+                "description": "Quien escriba la palabra clave en el chat participa. Los nuevos participantes aparecen aquí en directo.",
+                "live": "En directo",
+                "offline": "No conectado",
+                "keyword": "Palabra clave",
+                "duration": "Duración (minutos)",
+                "winnerCount": "Ganadores",
+                "claim": "Tiempo para reclamar (segundos)",
+                "followage": "Antigüedad de follow (días)",
+                "accountage": "Antigüedad de la cuenta (días)",
+                "luck": "Boletos por rol",
+                "roles": {
+                    "sub": "Subs",
+                    "vip": "VIPs",
+                    "mod": "Mods"
+                },
+                "subOnly": "Solo subs",
+                "hints": {
+                    "keyword": "Una palabra, p. ej. !join",
+                    "duration": "Vacío significa: abierto hasta que lo cierres",
+                    "winners": "Como máximo {max}",
+                    "claim": "Vacío significa: no hace falta reclamar. Si no, de {min} a {max} segundos",
+                    "followage": "Vacío significa cualquiera, 0 significa: tiene que seguir",
+                    "accountage": "Vacío significa cualquiera",
+                    "luck": "Quien tenga varios roles recibe el valor más alto. Como máximo {max} boletos"
+                },
+                "start": "Iniciar sorteo",
+                "status": {
+                    "open": "Abierto",
+                    "closed": "Cerrado",
+                    "ended": "Terminado",
+                    "cancelled": "Cancelado"
+                },
+                "endsIn": "Se cierra en {time}",
+                "entries": "Participantes",
+                "tickets": "Boletos",
+                "winners": "Ganadores",
+                "winnerStatus": {
+                    "pending": "Tiene que reclamar",
+                    "claimed": "Reclamado",
+                    "won": "Ganado",
+                    "expired": "No reclamado",
+                    "rerolled": "Resorteado"
+                },
+                "recent": "Últimos participantes",
+                "reroll": "Volver a sortear",
+                "close": "Cerrar participación",
+                "end": "Terminar",
+                "cancel": "Cancelar",
+                "draw": "Sortear",
+                "history": "Sorteos recientes",
+                "historyEntries": "{count} participante(s)",
+                "advanced": "Avanzado"
+            },
+            "metaModeration": "Moderación de {name}",
+            "moderation": {
+                "title": "Moderación",
+                "description": "Susgeebot borra, advierte, da timeout o banea según tus reglas. Los mods, el broadcaster, los ambassadors y los usuarios exentos nunca se ven afectados.",
+                "enabled": "Moderación activada",
+                "enabledHint": "Desactivada significa que filtros, frases, palabras clave y protección anti-bots se pausan. Los nukes y los comandos siguen funcionando.",
+                "escalation": "Escalado",
+                "escalationOff": "Desactivado",
+                "escalationFactor": "×{factor} por repetición",
+                "automod": "Revisar también AutoMod",
+                "denied": "Twitch lo ha rechazado. A Susgeebot le falta un permiso para ello.",
+                "immune": "Usuarios exentos",
+                "immuneLogin": "Nombre de usuario",
+                "removeImmune": "Quitar a {login}",
+                "action": "Acción",
+                "duration": "Duración (segundos)",
+                "level": "Nivel",
+                "audience": "Se aplica a",
+                "reason": "Motivo",
+                "reasonPlaceholder": "Vacío significa el motivo predeterminado",
+                "hints": {
+                    "escalation": "Quien vuelva a romper la misma regla en 24 horas recibe un timeout más largo.",
+                    "automod": "Los mensajes retenidos por AutoMod también pasan por tus reglas. Si una coincide, Susgeebot rechaza el mensaje.",
+                    "immune": "Susgeebot nunca modera a estos usuarios. En el chat funciona con immune add."
+                },
+                "actions": {
+                    "none": "Solo responder",
+                    "delete": "Borrar",
+                    "timeout": "Timeout",
+                    "ban": "Banear",
+                    "warn": "Advertir"
+                },
+                "levels": {
+                    "loose": "Suave",
+                    "normal": "Normal",
+                    "strict": "Estricto"
+                },
+                "audiences": {
+                    "viewers": "Espectadores",
+                    "subs": "Espectadores y subs",
+                    "vips": "Espectadores, subs y VIPs",
+                    "everyone": "Todo el mundo"
+                },
+                "tiers": {
+                    "viewer": "Espectador",
+                    "sub": "Sub",
+                    "vip": "VIP",
+                    "mod": "Mod"
+                },
+                "filters": {
+                    "title": "Filtros",
+                    "description": "Filtros de spam con tres niveles. Cada filtro tiene su propia acción y su propio público.",
+                    "edit": "Editar {name}",
+                    "summary": "{level}, {action}, {audience}",
+                    "allow": "Dominios permitidos",
+                    "allowHint": "Los enlaces a estos dominios y sus subdominios siempre están permitidos.",
+                    "footnote": "Con permit un usuario puede saltarse los filtros un momento.",
+                    "names": {
+                        "caps": "Mayúsculas",
+                        "symbols": "Símbolos",
+                        "links": "Enlaces",
+                        "repetition": "Repeticiones",
+                        "mentions": "Menciones masivas",
+                        "ascii": "Arte ASCII",
+                        "zalgo": "Zalgo",
+                        "longwords": "Palabras largas",
+                        "length": "Mensajes largos",
+                        "copypasta": "Copypasta",
+                        "selfpromo": "Autopromoción"
+                    },
+                    "hints": {
+                        "caps": "Mensajes escritos casi solo en mayúsculas.",
+                        "symbols": "Mensajes hechos sobre todo de caracteres especiales.",
+                        "links": "Enlaces salvo a dominios permitidos. Estricto también pilla “sitio punto com”.",
+                        "repetition": "La misma palabra o carácter muchas veces seguidas.",
+                        "mentions": "Muchas @menciones en un mensaje.",
+                        "ascii": "Dibujos hechos con caracteres braille y de bloque.",
+                        "zalgo": "Texto con acentos apilados.",
+                        "longwords": "Palabras sueltas muy largas sin espacios.",
+                        "length": "Mensajes muy largos.",
+                        "copypasta": "Enviar el mismo mensaje varias veces en una hora.",
+                        "selfpromo": "Frases como “follow my channel” o “f4f”."
+                    }
+                },
+                "phrases": {
+                    "title": "Frases bloqueadas",
+                    "description": "Palabras y frases que no pueden aparecer en el chat. Antes se quitan los caracteres parecidos, las fuentes raras y los caracteres invisibles.",
+                    "phrase": "Frase",
+                    "type": "Tipo",
+                    "types": {
+                        "word": "Palabra",
+                        "exact": "Mensaje completo",
+                        "regex": "Regex"
+                    },
+                    "hints": {
+                        "word": "También pilla escrituras estiradas y separadas como “n i i c e”.",
+                        "exact": "Solo si el mensaje completo es exactamente esto.",
+                        "regex": "Sin barras. Da igual mayúsculas o minúsculas."
+                    },
+                    "expiry": "Caduca",
+                    "expiries": {
+                        "never": "Nunca",
+                        "hour": "Tras 1 hora",
+                        "day": "Tras 1 día",
+                        "week": "Tras 7 días",
+                        "month": "Tras 30 días"
+                    },
+                    "add": "Añadir frase",
+                    "duplicate": "Esta frase ya existe.",
+                    "empty": "Todavía no hay frases bloqueadas.",
+                    "until": "hasta {date}",
+                    "remove": "Quitar {phrase}",
+                    "footnote": "Las frases se aplican a todo el mundo salvo a mods y usuarios exentos.",
+                    "search": "Buscar frases"
+                },
+                "blockedTerms": {
+                    "title": "Términos bloqueados de Twitch",
+                    "description": "La lista que filtra el propio Twitch. Puedes copiarla a tus frases o reemplazarla por tus frases.",
+                    "empty": "Twitch no tiene términos bloqueados para este canal.",
+                    "remove": "Quitar {term}",
+                    "term": "Término",
+                    "copy": "Copiar a mis frases",
+                    "replace": "Reemplazar por mis frases",
+                    "clear": "Eliminar todos",
+                    "done": {
+                        "copy": "{added} términos añadidos como frases.",
+                        "replace": "{removed} quitados, {added} añadidos.",
+                        "clear": "{removed} términos eliminados."
+                    }
+                },
+                "keywords": {
+                    "title": "Palabras clave",
+                    "description": "Cuando todas las frases de una palabra clave están en un mensaje, Susgeebot responde, actúa o ambas cosas.",
+                    "add": "Añadir palabra clave",
+                    "empty": "Todavía no hay palabras clave.",
+                    "enable": "Activar {name}",
+                    "edit": "Editar {name}",
+                    "delete": "Eliminar {name}",
+                    "editTitle": "Editar {name}",
+                    "name": "Nombre",
+                    "phrase": "Frase {number}",
+                    "removePhrase": "Quitar frase",
+                    "addPhrase": "Otra frase",
+                    "response": "Respuesta",
+                    "cooldown": "Cooldown (segundos)",
+                    "replies": "responde",
+                    "hints": {
+                        "phrases": "Tienen que aparecer todas las frases.",
+                        "response": "Vacío significa sin respuesta. {user} es el nombre del usuario.",
+                        "cooldown": "Durante este tiempo Susgeebot no vuelve a responder."
+                    }
+                },
+                "protection": {
+                    "title": "Protección anti-bots",
+                    "description": "Detecta bots de spam por su primer mensaje y por follows recientes.",
+                    "enabled": "Protección anti-bots activada",
+                    "obvious": "Banear bots de spam evidentes",
+                    "followBan": "Banear bots de follow",
+                    "suspicious": "Castigar a usuarios sospechosos",
+                    "score": "Puntos para sospechosos",
+                    "threshold": "Actuar a partir de",
+                    "hints": {
+                        "obvious": "Textos de spam típicos como “cheap viewers on …”. Las cuentas con menos de 30 días se banean, en las más antiguas solo se borra el mensaje.",
+                        "followBan": "Quien siga con una cuenta de menos de 15 minutos es baneado.",
+                        "suspicious": "Da puntos por rasgos típicos de bots. Solo se evalúa el primer mensaje de cuentas con menos de 30 días.",
+                        "threshold": "Se revisa el primer mensaje de espectadores sin sub ni VIP."
+                    },
+                    "points": {
+                        "young": "Cuenta con menos de 30 días",
+                        "noFollow": "No sigue",
+                        "first": "Primer mensaje en el canal",
+                        "avatar": "Avatar predeterminado",
+                        "bio": "Sin bio",
+                        "color": "Sin color de chat",
+                        "name": "El nombre parece generado",
+                        "count": "{count} puntos"
+                    }
+                },
+                "tester": {
+                    "title": "Tester",
+                    "description": "Comprueba un mensaje contra todas las reglas sin que pase nada. En el chat funciona con cft.",
+                    "message": "Mensaje",
+                    "run": "Probar",
+                    "nothing": "nada",
+                    "disabled": "La moderación está desactivada, ahora mismo no pasaría nada en el chat.",
+                    "replies": "responde con {names}",
+                    "obvious": "Parece un bot de spam. Con la protección anti-bots, las cuentas con menos de 30 días se banean, en las más antiguas se borra el mensaje."
+                },
+                "log": {
+                    "title": "Log",
+                    "description": "Lo que Susgeebot ha hecho últimamente.",
+                    "empty": "Todavía no hay entradas.",
+                    "failed": "fallido",
+                    "more": "Cargar más antiguos",
+                    "retention": "Las entradas se guardan 30 días.",
+                    "sources": {
+                        "filter": "Filtro",
+                        "phrase": "Frase bloqueada",
+                        "keyword": "Palabra clave",
+                        "nuke": "Nuke",
+                        "protection": "Protección anti-bots",
+                        "automod": "AutoMod"
+                    },
+                    "protection": {
+                        "obvious": "Bot de spam",
+                        "score": "Sospechoso",
+                        "follow": "Bot de follow"
+                    }
+                },
+                "readOnly": "Como mod puedes verlo todo aquí, pero solo el streamer o un ambassador puede cambiarlo. Puedes usar el tester.",
+                "tabs": {
+                    "general": "General",
+                    "rules": "Reglas",
+                    "log": "Prueba y log",
+                    "stats": "Estadísticas"
+                },
+                "off": "La moderación está desactivada. Aun así puedes preparar reglas, solo se aplican cuando la actives en General."
+            },
+            "metaModStats": "Stats de mods de {name}",
+            "modstats": {
+                "denied": "Susgeebot no ve acciones de mods en este canal. Tiene que ser mod, luego esta página se llena sola.",
+                "range": "Últimos {days|plural(one|día, other|días)}",
+                "empty": "Todavía no hay acciones de mods en este periodo.",
+                "retention": "Las acciones de mods se guardan {days} días, el texto de los mensajes borrados {messages} días. Los usuarios que se dieron de baja de los logs no aparecen aquí.",
+                "overview": {
+                    "title": "Resumen",
+                    "description": "Lo que se moderó en el chat, por mods y por Susgeebot.",
+                    "total": "Acciones",
+                    "bans": "Bans",
+                    "timeouts": "Timeouts",
+                    "deletes": "Borrados",
+                    "warns": "Advertencias",
+                    "bucket": "{date}: {total|plural(one|acción, other|acciones)}, {bans|plural(one|ban, other|bans)}, {timeouts|plural(one|timeout, other|timeouts)}, {deletes} borrados"
+                },
+                "leaderboard": {
+                    "title": "Ranking",
+                    "description": "Quién moderó cuánto. Un clic filtra el log por ese mod.",
+                    "split": "{bans|plural(one|ban, other|bans)} · {timeouts|plural(one|timeout, other|timeouts)} · {deletes} borrados · {warns|plural(one|advertencia, other|advertencias)}"
+                },
+                "log": {
+                    "title": "Log",
+                    "description": "Cada acción de mod en el periodo seleccionado. Los mensajes borrados conservan su texto {days} días.",
+                    "search": "Buscar por usuario, mod o motivo",
+                    "group": "Tipo",
+                    "apply": "Buscar",
+                    "export": "Exportar CSV",
+                    "more": "Cargar más antiguos",
+                    "by": "por {moderator}",
+                    "onlyMod": "solo este mod",
+                    "moderatorFilter": "Mod: {moderator} ×",
+                    "unban": "Desbanear",
+                    "untimeout": "Quitar timeout",
+                    "undone": "Levantado"
+                },
+                "groups": {
+                    "all": "Todo",
+                    "bans": "Bans",
+                    "timeouts": "Timeouts",
+                    "deletes": "Mensajes borrados",
+                    "warns": "Advertencias",
+                    "roles": "Mods y VIPs",
+                    "chat": "Modos de chat",
+                    "terms": "Términos",
+                    "other": "Otros"
+                },
+                "streams": {
+                    "title": "Por stream",
+                    "description": "Los últimos streams con sus acciones de mods. Despliega uno para ver qué pasó.",
+                    "empty": "Todavía no hay streams registrados. Aparecen aquí a partir del próximo stream.",
+                    "live": "en directo ahora",
+                    "hours": "{hours} h",
+                    "summary": "{total|plural(one|acción, other|acciones)} · {bans|plural(one|ban, other|bans)} · {timeouts|plural(one|timeout, other|timeouts)} · {deletes} borrados",
+                    "topMod": "{login} es quien más moderó.",
+                    "quiet": "Un stream tranquilo, sin acciones de mods.",
+                    "truncated": "Hay más, el log completo está arriba."
+                },
+                "rules": {
+                    "phrase": "Frase bloqueada",
+                    "keyword": "Palabra clave",
+                    "automod": "AutoMod",
+                    "command": "con el comando {command}"
+                },
+                "actions": {
+                    "ban": "Ban",
+                    "unban": "Unban",
+                    "timeout": "Timeout",
+                    "untimeout": "Timeout levantado",
+                    "delete": "Mensaje borrado",
+                    "clear": "Chat vaciado",
+                    "warn": "Advertencia",
+                    "mod": "Mod dado",
+                    "unmod": "Mod quitado",
+                    "vip": "VIP dado",
+                    "unvip": "VIP quitado",
+                    "raid": "Raid",
+                    "unraid": "Raid cancelado",
+                    "emoteonly": "Solo emotes activado",
+                    "emoteonlyoff": "Solo emotes desactivado",
+                    "followers": "Solo followers activado",
+                    "followersoff": "Solo followers desactivado",
+                    "slow": "Modo lento activado",
+                    "slowoff": "Modo lento desactivado",
+                    "subscribers": "Solo subs activado",
+                    "subscribersoff": "Solo subs desactivado",
+                    "uniquechat": "Unique chat activado",
+                    "uniquechatoff": "Unique chat desactivado",
+                    "add_blocked_term": "Término bloqueado",
+                    "add_permitted_term": "Término permitido",
+                    "remove_blocked_term": "Término desbloqueado",
+                    "remove_permitted_term": "Permiso quitado",
+                    "approve_unban_request": "Solicitud de unban aceptada",
+                    "deny_unban_request": "Solicitud de unban rechazada"
+                }
+            },
+            "usage": {
+                "title": "Uso",
+                "description": "Comandos integrados y personalizados en los últimos {days} días. Los comandos personalizados solo se cuentan desde hace poco.",
+                "calls": "Usos",
+                "users": "Usuarios"
             }
         },
         "settings": {
@@ -2958,12 +3801,24 @@
                 "title": "Privacidad",
                 "logging": "Guardar mis mensajes de chat",
                 "loggingHint": "Hace falta para comandos que buscan tus mensajes, como lastline. Apágalo y Susgeebot deja de guardarlos.",
+                "wrapped": "Permitir mi Wrapped",
+                "wrappedHint": "Tu resumen del año en susgee.dev. Funciona aunque Susgeebot no guarde tus mensajes. Aun así no aparecerás en el Wrapped de otros.",
                 "location": "Ubicación del tiempo",
                 "locationPlaceholder": "p. ej. Berlin",
                 "locationHint": "Se usa cuando lanzas comandos del tiempo sin ciudad. Solo tú puedes verlo aquí, y el bot nunca lo muestra en el chat.",
                 "optOut": "Darse de baja de comandos",
                 "optOutPlaceholder": "Elige comandos…",
-                "optOutHint": "Nadie puede usar estos comandos sobre ti."
+                "optOutHint": "Nadie puede usar estos comandos sobre ti. Añade excepciones abajo.",
+                "people": "Personas concretas",
+                "peopleHint": "En un comando del que te diste de baja, las personas de aquí pueden seguir usándolo sobre ti. En cualquier otro comando, solo las personas de aquí están bloqueadas. ?block en el chat añade gente aquí para remind.",
+                "peopleEmpty": "No hay nadie.",
+                "peopleCommand": "Comando",
+                "peoplePlaceholder": "Nombre de usuario…",
+                "peopleAllow": "Puede usarlo",
+                "peopleDeny": "Bloqueado",
+                "peopleAddAllow": "Permitir",
+                "peopleAddDeny": "Bloquear",
+                "peopleRemove": "Quitar a {name}"
             },
             "pings": {
                 "title": "Notificaciones",
@@ -2982,14 +3837,6 @@
                 "atInChannel": "{name} en #{channel}, {date}",
                 "delete": "Eliminar recordatorio {id}",
                 "empty": "No hay recordatorios pendientes."
-            },
-            "blocks": {
-                "title": "Usuarios bloqueados",
-                "description": "Estos usuarios no pueden usarte como objetivo de comandos como ?remind o ?hug. Igual que ?block en el chat.",
-                "empty": "No has bloqueado a nadie.",
-                "add": "Bloquear",
-                "placeholder": "Nombre de usuario…",
-                "remove": "Desbloquear a {name}"
             }
         },
         "guide": {
@@ -2998,7 +3845,7 @@
             "description": "Cómo enterarte cuando pasa algo en Twitch o 7TV.",
             "howItWorks": {
                 "title": "Cómo funciona",
-                "lead": "Podemos publicar en tu chat cuando un streamer se pone en directo, cuando alguien cambia sus emotes 7TV, o cuando Twitch publica algo nuevo.",
+                "lead": "Podemos publicar en tu chat cuando un streamer se pone en directo, cuando alguien cambia sus emotes, o cuando Twitch publica algo nuevo.",
                 "body": "<data>?notify</data> y <data>?unnotify</data> configuran una notificación para todo el canal, <data>?pingme</data> solo para ti, y <data>?notifications</data> muestra lo que hay puesto ahora."
             },
             "list": {
@@ -3027,7 +3874,7 @@
             },
             "types": {
                 "title": "Tipos",
-                "lead": "Once tipos. Algunos vigilan un canal concreto, el resto son globales.",
+                "lead": "Doce tipos. Algunos vigilan un canal concreto, el resto son globales.",
                 "headers": {
                     "type": "Tipo",
                     "fires": "Salta cuando",
@@ -3047,10 +3894,11 @@
                     "live": "Un streamer se pone en directo, y se pone offline otra vez.",
                     "title": "Un streamer cambia su título o su categoría.",
                     "bans": "Alguien recibe un ban permanente en el canal que estás viendo.",
-                    "emotes": "Un streamer añade, quita o renombra emotes en su set de 7TV.",
+                    "emotes": "Un streamer añade, quita o renombra emotes en su set de 7TV, BTTV, FFZ o JilTV.",
                     "subgift": "Recibes un subgift, en cualquier sitio de Twitch.",
                     "affiliate": "Un canal se hace Twitch affiliate.",
                     "7tv": "7TV cambia sus emotes globales, paints o badges.",
+                    "jiltv": "JilTV añade, renombra o quita paints, badges, decoraciones o fuentes.",
                     "twitchglobals": "Twitch cambia sus emotes o badges globales.",
                     "blog": "Twitch publica un artículo nuevo del blog.",
                     "changelog": "Se actualiza el changelog de desarrolladores de Twitch.",
@@ -3121,6 +3969,9 @@
                 },
                 "cooldown": {
                     "invalid": "El cooldown tiene que ser un número entero de segundos entre 0 y 86400."
+                },
+                "userCooldown": {
+                    "invalid": "El cooldown por usuario tiene que ser un número entero de segundos entre 0 y 86400."
                 }
             },
             "field": {
@@ -3147,7 +3998,12 @@
                     "tooLong": "El mensaje puede tener como máximo {limit} caracteres.",
                     "unknownVariable": "Variable desconocida {variable}. Disponibles: {variables}"
                 },
-                "affiliateOnly": "Los avisos solo están disponibles para canales affiliate y partner."
+                "affiliateOnly": "Los avisos solo están disponibles para canales affiliate y partner.",
+                "rewards": {
+                    "invalid": "Selección de recompensas inválida (como máximo {limit}).",
+                    "noToken": "Vuelve a iniciar sesión para cargar tus recompensas.",
+                    "failed": "No se pudieron cargar las recompensas."
+                }
             },
             "ping": {
                 "affiliateChatOnly": "Los pings de affiliate solo se pueden configurar con el comando de chat.",
@@ -3184,6 +4040,9 @@
                 },
                 "audience": {
                     "invalid": "Permitidos: {audiences}."
+                },
+                "emotePlatform": {
+                    "invalid": "La plataforma tiene que ser una de estas: {platforms}."
                 }
             },
             "autoPresence": {
@@ -3204,13 +4063,6 @@
                 "idInvalid": "El ID de bible tiene que ser un número positivo.",
                 "notFound": "No hay ninguna entrada de bible con el ID {id}."
             },
-            "block": {
-                "loginMissing": "No se ha dado un nombre de usuario.",
-                "userNotFound": "Usuario \"{login}\" no encontrado.",
-                "self": "No puedes bloquearte a ti mismo.",
-                "exists": "\"{login}\" ya está bloqueado.",
-                "notFound": "Este usuario no está bloqueado."
-            },
             "birthday": {
                 "loginMissing": "No se ha dado un nombre de usuario.",
                 "dateInvalid": "Esa fecha no existe.",
@@ -3220,9 +4072,9 @@
             "suggestion": {
                 "actionInvalid": "Acción desconocida.",
                 "notFound": "Esa sugerencia ya no existe.",
-                "tooShort": "A suggestion needs at least {min} characters.",
-                "tooLong": "A suggestion can be at most {max} characters long.",
-                "dailyLimit": "You already sent {limit} suggestions today, try again tomorrow."
+                "tooShort": "Una sugerencia necesita al menos {min} caracteres.",
+                "tooLong": "Una sugerencia puede tener como máximo {max} caracteres.",
+                "dailyLimit": "Hoy ya has enviado {limit} sugerencias, vuelve a intentarlo mañana."
             },
             "error": {
                 "notFound": "Ese error ya no existe."
@@ -3239,13 +4091,13 @@
             "translateUnknownKey": "Clave de traducción desconocida.",
             "translateEmpty": "Introduce una traducción.",
             "translation": {
-                "langInvalid": "Invalid language code.",
-                "statusInvalid": "Invalid status.",
-                "keyMissing": "No key given.",
-                "empty": "The text cannot be empty.",
-                "tooLong": "The text is too long.",
-                "langExists": "{code} has already been proposed.",
-                "notFound": "This entry no longer exists."
+                "langInvalid": "Código de idioma inválido.",
+                "statusInvalid": "Estado inválido.",
+                "keyMissing": "No se ha indicado ninguna clave.",
+                "empty": "El texto no puede estar vacío.",
+                "tooLong": "El texto es demasiado largo.",
+                "langExists": "{code} ya ha sido propuesto.",
+                "notFound": "Esta entrada ya no existe."
             },
             "changelogInvalidDate": "Introduce una fecha válida.",
             "changelogItemsRequired": "Añade al menos una entrada con título.",
@@ -3253,7 +4105,167 @@
             "changelogItemTooLong": "El título o la descripción es demasiado largo.",
             "changelogTooManyItems": "Demasiadas entradas en esta versión.",
             "changelogInvalidEmote": "Ese emote no se puede usar como reacción.",
-            "changelogTooManyReactions": "Puedes añadir como máximo {max} reacciones por versión."
+            "changelogTooManyReactions": "Puedes añadir como máximo {max} reacciones por versión.",
+            "timer": {
+                "exists": "Ya existe un timer llamado \"{name}\".",
+                "notFound": "No hay ningún timer llamado \"{name}\".",
+                "tooMany": "Un canal puede tener como máximo {max} timers.",
+                "name": {
+                    "invalid": "El nombre solo puede contener letras, números, - y _ (como máximo {max} caracteres)."
+                },
+                "messages": {
+                    "empty": "Introduce al menos un mensaje.",
+                    "tooMany": "Un timer puede tener como máximo {max} mensajes.",
+                    "tooLong": "Un mensaje puede tener como máximo {max} caracteres.",
+                    "reserved": "Un mensaje no puede empezar por un carácter reservado."
+                },
+                "minutes": {
+                    "invalid": "El intervalo tiene que estar entre {min} y {max} minutos."
+                },
+                "lines": {
+                    "invalid": "El mínimo de mensajes tiene que estar entre 0 y {max}."
+                },
+                "liveState": {
+                    "invalid": "Estado de directo inválido."
+                },
+                "enabled": {
+                    "invalid": "Activado tiene que ser sí o no."
+                }
+            },
+            "stream": {
+                "noToken": "El streamer tiene que volver a iniciar sesión una vez para que susgee pueda cambiar el título y la categoría.",
+                "failed": "Twitch ha rechazado el cambio.",
+                "empty": "El título no puede estar vacío.",
+                "tooLong": "El título puede tener como máximo {max} caracteres.",
+                "notFound": "No se encontró ninguna categoría para \"{query}\".",
+                "game": "Elige una categoría de la lista."
+            },
+            "import": {
+                "source": {
+                    "invalid": "Fuente desconocida."
+                },
+                "notFound": "No se encontraron comandos de {channel} en {source}.",
+                "names": {
+                    "missing": "Selecciona al menos un comando."
+                }
+            },
+            "giveaway": {
+                "keyword": {
+                    "invalid": "La palabra clave tiene que ser una sola palabra de como máximo {max} caracteres."
+                },
+                "duration": {
+                    "invalid": "La duración tiene que estar entre {min} segundos y {max} horas."
+                },
+                "claim": {
+                    "invalid": "El tiempo para reclamar tiene que estar entre {min} y {max} segundos."
+                },
+                "followage": {
+                    "invalid": "Antigüedad de follow inválida."
+                },
+                "accountage": {
+                    "invalid": "Antigüedad de cuenta inválida."
+                },
+                "winners": {
+                    "invalid": "Tiene que haber entre 1 y {max} ganadores."
+                },
+                "luck": {
+                    "invalid": "Boletos por rol: de 1 a {max}."
+                },
+                "action": {
+                    "invalid": "Acción desconocida."
+                },
+                "running": "Ya hay un sorteo en marcha ({keyword}).",
+                "none": "No hay ningún sorteo en marcha.",
+                "notOpen": "La participación ya está cerrada.",
+                "noEntries": "No hay participantes para sortear.",
+                "noWinner": "No existe ese ganador.",
+                "busy": "Se está sorteando ahora mismo, espera un momento."
+            },
+            "moderation": {
+                "escalation": {
+                    "invalid": "Factor de escalado no válido."
+                },
+                "links": {
+                    "invalid": "Uno de los dominios permitidos no es válido, o hay demasiados."
+                },
+                "filter": {
+                    "unknown": "Filtro desconocido {name}.",
+                    "level": "Nivel no válido para {name}.",
+                    "audience": "Público no válido para {name}."
+                },
+                "action": {
+                    "invalid": "Acción no válida."
+                },
+                "duration": {
+                    "invalid": "La duración no es válida, como máximo 14 días."
+                },
+                "reason": {
+                    "invalid": "El motivo es demasiado largo."
+                },
+                "protection": {
+                    "threshold": "El umbral tiene que estar entre 2 y 7 puntos."
+                },
+                "phrase": {
+                    "type": "Tipo de frase desconocido.",
+                    "invalid": "La frase está vacía o es demasiado larga.",
+                    "regex": "La regex no es válida.",
+                    "expiry": "Caducidad no válida.",
+                    "limit": "Como máximo {limit} frases por canal.",
+                    "ids": "Selección no válida."
+                },
+                "keyword": {
+                    "name": "Falta el nombre o es demasiado largo.",
+                    "phrases": "Una palabra clave necesita de 1 a 10 frases.",
+                    "response": "La respuesta es demasiado larga.",
+                    "empty": "Una palabra clave necesita una respuesta o una acción.",
+                    "cooldown": "Cooldown no válido, como máximo 24 horas.",
+                    "audience": "Público no válido.",
+                    "notFound": "Esta palabra clave ya no existe.",
+                    "limit": "Como máximo {limit} palabras clave por canal."
+                },
+                "immune": {
+                    "login": "Introduce un nombre de usuario.",
+                    "notFound": "No hay ningún usuario de Twitch llamado “{login}”."
+                },
+                "test": {
+                    "text": "El mensaje tiene que tener entre 1 y 500 caracteres."
+                },
+                "log": {
+                    "cursor": "Página no válida."
+                },
+                "blockedTerms": {
+                    "failed": "Twitch no ha devuelto los términos bloqueados. ¿Le falta algún permiso a Susgeebot?",
+                    "invalid": "Un término necesita de 2 a 500 caracteres.",
+                    "empty": "Todavía no tienes frases que Susgeebot pueda enviar a Twitch.",
+                    "action": "Acción desconocida.",
+                    "ids": "Selección no válida."
+                }
+            },
+            "modstats": {
+                "days": "Ese rango no existe.",
+                "group": "Ese tipo de acción no existe.",
+                "query": "La búsqueda es demasiado larga.",
+                "range": "El rango de tiempo no es válido.",
+                "undo": {
+                    "user": "Esta acción no tiene usuario.",
+                    "action": "Solo se pueden deshacer bans y timeouts.",
+                    "notActive": "El usuario ahora mismo no está ni baneado ni en timeout.",
+                    "denied": "Susgeebot no puede hacer eso en este canal, necesita ser mod.",
+                    "failed": "Twitch no lo ha aceptado. Inténtalo más tarde."
+                }
+            },
+            "optOut": {
+                "self": "No puedes añadirte a ti mismo.",
+                "exists": "\"{login}\" ya está en la lista.",
+                "tooMany": "Puedes poner como máximo {max} personas por comando.",
+                "notFound": "Este usuario no está en la lista.",
+                "loginMissing": "No has indicado ningún nombre de usuario.",
+                "userNotFound": "Usuario \"{login}\" no encontrado."
+            },
+            "emotePlatform": {
+                "notConnectable": "Esta plataforma no se puede conectar",
+                "connectFailed": "No se pudo iniciar la conexión, vuelve a intentarlo en un momento"
+            }
         },
         "admin": {
             "metaTitle": "Admin",
@@ -3274,15 +4286,15 @@
                 "approve": "Aprobar",
                 "finish": "Terminar",
                 "delete": "Eliminar sugerencia {id}",
-                "confirmTitle": "Delete suggestion?",
-                "confirmBody": "Suggestion #{id} will be deleted without notifying anyone.",
-                "confirmDelete": "Delete"
+                "confirmTitle": "¿Eliminar sugerencia?",
+                "confirmBody": "La sugerencia #{id} se eliminará sin avisar a nadie.",
+                "confirmDelete": "Eliminar"
             },
             "errors": {
                 "title": "Errores",
                 "empty": "No hay errores.",
                 "delete": "Eliminar error {id}",
-                "search": "Search errors…",
+                "search": "Buscar errores…",
                 "allTypes": "All"
             },
             "channels": {
@@ -3319,11 +4331,11 @@
                 "reject": "Rechazar"
             },
             "tabs": {
-                "overview": "Overview",
-                "channels": "Channels",
-                "suggestions": "Suggestions",
-                "translations": "Translations",
-                "errors": "Errors",
+                "overview": "Resumen",
+                "channels": "Canales",
+                "suggestions": "Sugerencias",
+                "translations": "Traducciones",
+                "errors": "Errores",
                 "api": "API",
                 "botties": "Botties",
                 "seventv": "7TV",
@@ -3331,7 +4343,7 @@
                 "badges": "Badges"
             },
             "seventv": {
-                "search": "Search channels…"
+                "search": "Buscar canales…"
             },
             "changelog": {
                 "title": "Changelog",
@@ -3372,17 +4384,12 @@
                 "empty": "No hay peticiones en este periodo.",
                 "range": "{days|plural(one|día, other|días)}",
                 "bucket": "{date}: {requests|plural(one|petición, other|peticiones)} de {clients|plural(one|cliente, other|clientes)}",
-                "source": {
-                    "external": "Solo externas",
-                    "all": "Con dashboard"
-                },
                 "totals": {
                     "requests": "Peticiones",
+                    "sources": "Fuentes",
                     "clients": "Clientes",
                     "rateLimited": "Limitadas",
-                    "errors": "Errores del servidor",
-                    "p95": "Latencia p95",
-                    "sources": "Fuentes"
+                    "errors": "Errores del servidor"
                 },
                 "clients": {
                     "title": "Clientes principales",
@@ -3396,15 +4403,15 @@
                     "meta": "{clients|plural(one|cliente, other|clientes)} · {failed} fallidas · p95 {p95} ms"
                 },
                 "sources": {
-                    "meta": "{clients|plural(one|cliente, other|clientes)}, principalmente {route} · visto por última vez hace {delta|time(largest|1)}",
                     "title": "Origen de las solicitudes",
                     "hint": "Los sitios web se indetifcan por su origen; todo los demás se indentifica por su User-Agent. \"Nuevo\" significa que se ha visto por primera vez en la últimas 24 horas.",
+                    "meta": "{clients|plural(one|cliente, other|clientes)}, principalmente {route} · visto por última vez hace {delta|time(largest|1)}",
                     "kind": {
-                        "bot": "Bot",
-                        "script": "Script",
                         "site": "Sitio web",
+                        "bot": "Bot",
                         "browser": "Se abre en un navegador",
-                        "unknown": "No User-Agent"
+                        "script": "Script",
+                        "unknown": "Sin User-Agent"
                     }
                 }
             },
@@ -3423,7 +4430,418 @@
                 "revoke": "Quitar {name}",
                 "kinds": {
                     "vip": "VIP",
-                    "translator": "Translator"
+                    "translator": "Traductor"
+                }
+            }
+        },
+        "wrapped": {
+            "meta": {
+                "title": "Wrapped {year}",
+                "description": "Tu año en el chat de Twitch, contado por Susgee.",
+                "userTitle": "{login} · Wrapped {year}",
+                "userDescription": "Lo que {login} hizo en el chat en {year}.",
+                "channelTitle": "Chat de {login} · Wrapped {year}",
+                "channelDescription": "Lo que pasó en el chat de {login} en {year}."
+            },
+            "landing": {
+                "kicker": "Susgee Wrapped",
+                "body": "Tu año en el chat.",
+                "input": "Nombre de Twitch",
+                "placeholder": "usuario",
+                "go": "Vamos",
+                "modes": {
+                    "user": "Persona",
+                    "chat": "Canal"
+                },
+                "placeholderChat": "canal"
+            },
+            "queue": {
+                "done": "wrappeds creados"
+            },
+            "countdown": {
+                "days": "días",
+                "hours": "h",
+                "minutes": "min",
+                "seconds": "seg",
+                "body": "Desde el {date}."
+            },
+            "wait": {
+                "queuedKicker": "Estás en la cola",
+                "runningKicker": "Te toca",
+                "joining": "Un momento, te estamos metiendo en la cola…",
+                "next": "Eres el siguiente.",
+                "ahead": "{formatted} por delante de ti.",
+                "eta": "Tarda unos {time}",
+                "running": "Susgee está leyendo todo tu año.",
+                "lines": {
+                    "0": "Contando mensajes. Son muchos.",
+                    "1": "Saltando tus mensajes de las 3 de la mañana por respeto…",
+                    "2": "Contando cuántas veces escribiste xD…",
+                    "3": "Buscando tu emote favorito…",
+                    "4": "Mirando en qué chat vives de verdad…",
+                    "5": "Repasando tus timeouts. Uf.",
+                    "6": "Comprobando a dónde fueron tus Botties…",
+                    "7": "Ordenando tus nombres antiguos…",
+                    "8": "Pidiéndole tus logs a Rustlog. Rustlog se toma su tiempo.",
+                    "9": "Casi listo, de verdad."
+                }
+            },
+            "problem": {
+                "back": "Otro Wrapped",
+                "optedOut": {
+                    "title": "Aquí no hay nada",
+                    "body": "Esta cuenta no ha activado su Wrapped. Si es la tuya, puedes activarlo en Privacidad, en los ajustes."
+                },
+                "notFound": {
+                    "title": "¿Quién es ese?",
+                    "body": "Susgee no conoce a nadie con ese nombre. ¿Quizá una errata?"
+                },
+                "failed": {
+                    "title": "No ha funcionado",
+                    "body": "Algo salió mal al calcularlo. Vuelve a intentarlo en unos minutos."
+                },
+                "queueFull": {
+                    "title": "Demasiado lío ahora mismo",
+                    "body": "La cola está llena. Vuelve en unos minutos."
+                },
+                "notJoined": {
+                    "title": "Susgee no está ahí",
+                    "body": "Los Wrappeds de chat solo existen para chats en los que está Susgee y puede guardar logs."
+                }
+            },
+            "intro": {
+                "kicker": "Susgee Wrapped {year}",
+                "bot": "Un momento {name}, estoy juntando tus logs…",
+                "title": "Tu {year} en el chat."
+            },
+            "messages": {
+                "kicker": "Empecemos sin más.",
+                "body": "mensajes escribiste en {year}.",
+                "perDay": "En un día normal en el chat fueron {count}.",
+                "perMessage": "Con {count} palabras por mensaje de media.",
+                "top": "Eso es más que el {share}% de la gente del chat."
+            },
+            "calendar": {
+                "kicker": "Así de a menudo apareciste.",
+                "body": "Escribiste algo en {days|plural(one|día, other|días)}.",
+                "streak": "Tu racha más larga fue de {days} días seguidos, del {from} al {to}.",
+                "break": "Tu pausa más larga duró {days} días. No preguntamos.",
+                "breakOngoing": "Silencio total desde el {date}, {days} días hasta ahora. No preguntamos."
+            },
+            "busiest": {
+                "kicker": "Y luego estuvo ese día.",
+                "body": "{count} mensajes en un solo día.",
+                "wild": "Eso es {times} veces un día normal. Algo estaba pasando.",
+                "calm": "Contigo la cosa nunca se desmadró de verdad.",
+                "normal": "día normal"
+            },
+            "clock": {
+                "kicker": "Donde más activo estuviste fue a las",
+                "night": "En plena noche. Dormir está sobrevalorado.",
+                "morning": "Por la mañana. Primero el chat, luego el café.",
+                "day": "A mediodía. ¿También trabajas a la vez?",
+                "evening": "Por la tarde, como la gente normal.",
+                "late": "Justo antes de medianoche. La hora perfecta para opiniones malas.",
+                "nightShare": "El {share}% de tus mensajes llegó entre medianoche y las 6 de la mañana."
+            },
+            "rhythm": {
+                "kicker": "¿Y en qué época del año?",
+                "month": "fue tu mes más ruidoso.",
+                "monthChannel": "fue el mes más ruidoso del chat.",
+                "quiet": "El más tranquilo fue {month}.",
+                "silentFrom": "Desde {month}, nada.",
+                "empty": "En {month} no hubo nada de nada."
+            },
+            "channels": {
+                "kicker": "Aquí es donde pasabas el rato.",
+                "home": "El {share}% de todo lo que escribiste acabó en {channel}.",
+                "total": "Estuviste en {count} chats en total",
+                "others": "{count} de ellos se quedan en el anonimato ({messages} mensajes)"
+            },
+            "bestie": {
+                "kicker": "La persona a la que más etiquetaste.",
+                "body": "Mencionada {count} veces. En algún momento la gente se da cuenta."
+            },
+            "first": {
+                "kicker": "Justo al principio.",
+                "title": "Tu primer mensaje de {year}",
+                "reply": {
+                    "a": "Buen comienzo.",
+                    "c": "Bueno, pues feliz año nuevo."
+                },
+                "latest": "Y el último hasta ahora"
+            },
+            "emotes": {
+                "kicker": "Tu emote del año.",
+                "count": "enviado {count} veces",
+                "body": "Ningún otro emote lo usaste más.",
+                "share": "El {share}% de tus mensajes tenía un emote de Twitch"
+            },
+            "words": {
+                "kicker": "Estas palabras salían una y otra vez.",
+                "body": "Solo “{word}”, {count} veces."
+            },
+            "badge": {
+                "kicker": "El badge que más llevaste.",
+                "body": "En {count} de tus mensajes."
+            },
+            "names": {
+                "kicker": "¿Un nombre nuevo?",
+                "one": "Te cambiaste el nombre una vez este año.",
+                "many": "Te cambiaste el nombre {count} veces. ¿Quién eres en realidad?",
+                "now": "ahora"
+            },
+            "botties": {
+                "kicker": "Tu cuenta de Botties.",
+                "up": "El 1 de enero tenías {start}. Ahora son {change} más.",
+                "down": "El 1 de enero tenías {start}. Ahora son {change} menos.",
+                "day": "{date}: {count} Botties",
+                "peak": "Máximo: {count} el {date}.",
+                "collects": "{count}× ?botties",
+                "dailies": "{count} dailies",
+                "treasures": "{count} cofres",
+                "prestige": "{count}× prestige",
+                "pal": "Le regalaste algo a {login} {count} veces, {amount} Botties en total.",
+                "fromZero": "El 1 de enero no tenías ni uno.",
+                "even": "Exactamente los mismos que el 1 de enero.",
+                "roundtrip": "De cero a {peak} y de vuelta a cero."
+            },
+            "commands": {
+                "kicker": "Tú y Susgee.",
+                "body": "comandos le enviaste a Susgee, {distinct} distintos."
+            },
+            "timeouts": {
+                "kicker": "Vamos con los timeouts.",
+                "body": "timeouts. Solo contamos, no juzgamos.",
+                "short": "timeouts, ni un minuto en total. Casi no cuenta.",
+                "total": "de silencio en total",
+                "average": "por timeout",
+                "banLabel": "bans además"
+            },
+            "facts": {
+                "kicker": "Unos cuantos números más.",
+                "questions": "preguntas hechas",
+                "caps": "mensajes todo en mayúsculas",
+                "laughs": "risas (xD, lol, haha)",
+                "links": "links enviados",
+                "longest": "caracteres en tu mensaje más largo"
+            },
+            "ranks": {
+                "kicker": "Comparado con todos los demás.",
+                "title": "Estás bastante arriba.",
+                "channel": "en {channel}",
+                "channelOf": "de {total} personas en el chat",
+                "commands": "en comandos de Susgee",
+                "commandsOf": "de {total} personas",
+                "botties": "en Botties, con +{net}",
+                "bottiesOf": "de {total} personas que apostaron"
+            },
+            "persona": {
+                "kicker": "Teniendo todo en cuenta, eres",
+                "types": {
+                    "owl": {
+                        "title": "Búho nocturno",
+                        "body": "El chat duerme, tú no."
+                    },
+                    "bird": {
+                        "title": "Madrugador",
+                        "body": "Estás en el chat antes de que la mayoría se levante."
+                    },
+                    "regular": {
+                        "title": "Un habitual",
+                        "body": "Ahí casi todos los días. El chat no sería lo mismo sin ti."
+                    },
+                    "local": {
+                        "title": "Fiel",
+                        "body": "Un chat, y con eso basta."
+                    },
+                    "nomad": {
+                        "title": "Siempre de aquí para allá",
+                        "body": "Hoy aquí, mañana en otro sitio. Los conoces a todos."
+                    },
+                    "spammer": {
+                        "title": "Fan de los emotes",
+                        "body": "Las palabras son opcionales para ti."
+                    },
+                    "poet": {
+                        "title": "Mucho que contar",
+                        "body": "Tus mensajes son más largos que los de casi todos los demás."
+                    },
+                    "gambler": {
+                        "title": "All in",
+                        "body": "Los Botties nunca te duran mucho."
+                    },
+                    "weekend": {
+                        "title": "De fin de semana",
+                        "body": "Tranquilo entre semana, imparable el sábado."
+                    },
+                    "lurker": {
+                        "title": "Observador silencioso",
+                        "body": "Leíste mucho, escribiste poco."
+                    }
+                }
+            },
+            "summary": {
+                "kicker": "Wrapped {year}",
+                "messages": "Mensajes",
+                "days": "Días en el chat",
+                "channel": "Chat favorito",
+                "hour": "Hora favorita",
+                "emote": "Emote favorito",
+                "type": "Tipo",
+                "copy": "Copiar link",
+                "copied": "Copiado",
+                "image": "Guardar imagen",
+                "again": "Ver otra vez"
+            },
+            "card": {
+                "messages": "mensajes en el chat en {year}",
+                "teaser": "¿Qué tal tu {year} en el chat?",
+                "channelMessages": "mensajes en este chat en {year}"
+            },
+            "chart": {
+                "day": "{date}: {count|plural(one|mensaje, other|mensajes)}",
+                "hour": "{hour}:00: {count|plural(one|mensaje, other|mensajes)}",
+                "average": "media mensual"
+            },
+            "gamba": {
+                "kicker": "Ahora, la gamba.",
+                "body": "{count} apuestas.",
+                "lucky": "La moneda te quería.",
+                "unlucky": "La moneda no te quería.",
+                "fair": "Prácticamente cincuenta-cincuenta, como debe ser.",
+                "wins": "ganadas",
+                "losses": "perdidas",
+                "biggestWin": "mayor ganancia",
+                "biggestLoss": "mayor pérdida",
+                "winStreak": "victorias seguidas",
+                "lossStreak": "derrotas seguidas",
+                "wagered": "Botties apostados en total",
+                "allIns": "All in {count} veces, salió bien {wins} veces"
+            },
+            "channel": {
+                "intro": {
+                    "kicker": "Susgee Wrapped {year}",
+                    "title": "El año en el chat de {name}."
+                },
+                "messages": {
+                    "kicker": "Esto es lo que se escribió.",
+                    "body": "mensajes de {count} personas distintas.",
+                    "broadcaster": "{name} escribió {count} de ellos."
+                },
+                "days": {
+                    "kicker": "El día más ruidoso fue el",
+                    "busiest": "{count} mensajes en un día.",
+                    "crowded": "El día con más gente fue el {date}, con {count} personas.",
+                    "active": "Alguien escribió algo en {count|plural(one|día, other|días)}."
+                },
+                "clock": {
+                    "kicker": "El chat está más animado a las",
+                    "weekday": "Y sobre todo los {weekday}."
+                },
+                "chatters": {
+                    "kicker": "La gente más ruidosa del chat.",
+                    "title": "{name} en cabeza, con {count} mensajes."
+                },
+                "regulars": {
+                    "kicker": "Esta gente siempre estaba ahí.",
+                    "title": "{name} apareció {days} de {total} días.",
+                    "days": "{count} días"
+                },
+                "emotes": {
+                    "kicker": "El emote del chat.",
+                    "share": "El {share}% de los mensajes tenía un emote de Twitch"
+                },
+                "cleanup": {
+                    "kicker": "También hubo timeouts.",
+                    "body": "Unas {hours} horas de silencio en total.",
+                    "mods": "Los mods más currantes",
+                    "bans": "Y además {count} bans."
+                },
+                "support": {
+                    "kicker": "Gracias a todos los que apoyaron.",
+                    "subs": "subs y resubs",
+                    "gifts": "subs regaladas",
+                    "raids": "raids",
+                    "bits": "bits",
+                    "bomb": "regaló {count} subs de golpe",
+                    "raid": "vino con {count} personas"
+                },
+                "susgee": {
+                    "kicker": "Susgee también tuvo trabajo aquí.",
+                    "body": "comandos, de {count|plural(one|persona, other|personas)}."
+                },
+                "botties": {
+                    "kicker": "El chat apostó.",
+                    "up": "{bets} apuestas de {players} personas. Al final, el chat salió ganando.",
+                    "down": "{bets} apuestas de {players} personas. Al final, eso se esfumó.",
+                    "gambler": "apostó {count} veces",
+                    "winner": "ganó {count} Botties",
+                    "loser": "perdió {count} Botties",
+                    "lucky": "ganó {count} con una sola apuesta"
+                },
+                "first": {
+                    "kicker": "El primer mensaje del año.",
+                    "title": "Vino de {name}"
+                },
+                "summary": {
+                    "kicker": "Chat Wrapped {year}",
+                    "messages": "Mensajes",
+                    "chatters": "Gente en el chat",
+                    "loudest": "Más ruidoso"
+                }
+            },
+            "bot": {
+                "intro": {
+                    "kicker": "Susgee Wrapped {year}",
+                    "title": "Así fue mi {year}."
+                },
+                "commands": {
+                    "kicker": "La gente me llamó mucho.",
+                    "body": "comandos de {users} personas en {channels} chats.",
+                    "busiest": "Mi día con más trabajo fue el {date}, {count} comandos en un día.",
+                    "months": "fue mi mes con más trabajo."
+                },
+                "top": {
+                    "kicker": "Mi comando más usado.",
+                    "body": "Usado {count} veces por {users|plural(one|persona, other|personas)}."
+                },
+                "people": {
+                    "kicker": "Nadie me llamó más que",
+                    "count": "{count} comandos",
+                    "body": "Gracias, {name}. Creo."
+                },
+                "channels": {
+                    "body": "{added} de ellos llegaron en {year}.",
+                    "homes": "Donde más me usaron"
+                },
+                "clock": {
+                    "night": "En plena noche. Total, yo no duermo.",
+                    "day": "Y cada día otra vez."
+                },
+                "botties": {
+                    "kicker": "Botties, el casino de mi sótano.",
+                    "body": "Apuestas de {players} personas, {wagered} Botties en total.",
+                    "up": "Al final teníais {count} más.",
+                    "down": "Al final teníais {count} menos.",
+                    "gambler": "apostó {count} veces, más que nadie",
+                    "richest": "ganó {count} en total",
+                    "poorest": "perdió {count} en total",
+                    "lucky": "ganó {count} con una sola apuesta"
+                },
+                "misc": {
+                    "kicker": "Qué más hice.",
+                    "messages": "mensajes escritos por mí",
+                    "reminders": "recordatorios puestos",
+                    "names": "cambios de nombre detectados",
+                    "collects": "veces repartí ?botties",
+                    "wrappeds": "Wrappeds calculados, quizá también el tuyo"
+                },
+                "summary": {
+                    "commands": "Comandos",
+                    "users": "Personas",
+                    "channels": "Chats",
+                    "top": "Comando favorito"
                 }
             }
         }
@@ -3443,5 +4861,360 @@
     "autopresence": {
         "disabled": "susgeeOK presencia automática desactivada",
         "enabled": "susgeeOK presencia automática activada"
+    },
+    "flags": {
+        "invalid": "{flag}: \"{value}\" no es un valor válido, se espera {type}",
+        "types": {
+            "string": "texto",
+            "number": "un número",
+            "boolean": "true o false",
+            "channel": "un nombre de canal",
+            "users": "una lista de nombres, separados por comas",
+            "platform": "7tv, bttv, ffz o jiltv",
+            "source": "una plataforma o un nombre de canal"
+        }
+    },
+    "stream": {
+        "title": {
+            "current": "título actual: {title}",
+            "done": "susgeeOK título cambiado: {title}"
+        },
+        "game": {
+            "current": "categoría actual: {game}",
+            "done": "susgeeOK categoría cambiada: {game}"
+        },
+        "errors": {
+            "noToken": "susgeeDank {channel} tiene que iniciar sesión una vez en susgee.dev para que pueda cambiar título y categoría",
+            "failed": "susgeeDank Twitch ha rechazado el cambio",
+            "empty": "susgeeDank dame un título o una categoría",
+            "tooLong": "susgeeDank el título puede tener como máximo {max} caracteres",
+            "notFound": "susgeeDank no se encontró ninguna categoría para {query}"
+        }
+    },
+    "timers": {
+        "empty": "susgeeDank este canal no tiene timers",
+        "list": "timers: {timers} susgeePoint {link}",
+        "added": "susgeeOK timer {name} creado: cada {minutes} minutos si se enviaron al menos {lines} mensajes en el chat",
+        "edited": "susgeeOK timer {name} editado",
+        "enabled": "susgeeOK timer {name} activado",
+        "disabled": "susgeeOK timer {name} desactivado",
+        "removed": "susgeeOK timer {name} eliminado",
+        "messages": "{count} mensajes",
+        "errors": {
+            "exists": "susgeeDank ya existe un timer llamado {name}",
+            "tooMany": "susgeeDank un canal puede tener como máximo {max} timers",
+            "notFound": "susgeeDank no hay ningún timer llamado {name}",
+            "inactive": "susgeeDank el bot no está activo en este canal ahora mismo",
+            "failed": "susgeeDank no se pudo enviar el mensaje",
+            "name": {
+                "invalid": "susgeeDank el nombre solo puede tener letras, números, - y _ (como máximo {max} caracteres)"
+            },
+            "messages": {
+                "empty": "susgeeDank indica al menos un mensaje",
+                "tooMany": "susgeeDank un timer puede tener como máximo {max} mensajes",
+                "tooLong": "susgeeDank un mensaje puede tener como máximo {max} caracteres",
+                "reserved": "susgeeDank un mensaje no puede empezar con un carácter reservado"
+            },
+            "minutes": {
+                "invalid": "susgeeDank el intervalo tiene que estar entre {min} y {max} minutos"
+            },
+            "lines": {
+                "invalid": "susgeeDank el mínimo de mensajes tiene que estar entre 0 y {max}"
+            },
+            "liveState": {
+                "invalid": "susgeeDank live tiene que ser always, online u offline"
+            },
+            "enabled": {
+                "invalid": "susgeeDank enabled tiene que ser true o false"
+            }
+        }
+    },
+    "giveaways": {
+        "started": "¡Sorteo iniciado! Escribe {keyword} en el chat para participar. Habrá {winners} ganador(es).",
+        "startedTimed": "¡Sorteo iniciado! Escribe {keyword} en el chat para participar. Tienes {duration}, habrá {winners} ganador(es).",
+        "closed": "La participación en {keyword} está cerrada, {count} participante(s). ¡Pronto se sortea!",
+        "noEntries": "No quedan participantes válidos para sortear.",
+        "winner": "¡{users} ha ganado el sorteo! ({count} participante(s))",
+        "winners": "Los ganadores son: ¡{users}! ({count} participante(s))",
+        "claimHint": "Escribe algo en el chat en {seconds} segundos o se sortea un nuevo ganador.",
+        "claimed": "{user} ha reclamado el premio susgeeOK",
+        "expired": "{user} no apareció, se sortea de nuevo.",
+        "ended": "El sorteo {keyword} ha terminado.",
+        "cancelled": "El sorteo {keyword} se ha cancelado.",
+        "conditions": {
+            "subOnly": "solo subs",
+            "follow": "solo followers",
+            "followage": "siguiendo desde hace al menos {age}",
+            "accountage": "cuenta con más de {age}",
+            "luck": "más boletos para {luck}"
+        },
+        "info": {
+            "none": "No hay ningún sorteo en marcha. También puedes iniciar uno en el dashboard: {link}",
+            "open": "Sorteo {keyword}: abierto, {count} participante(s), quedan {remaining}",
+            "closed": "Sorteo {keyword}: cerrado, {count} participante(s), ganadores: {winners}"
+        },
+        "errors": {
+            "keyword": {
+                "invalid": "La palabra clave tiene que ser una sola palabra de como máximo {max} caracteres."
+            },
+            "duration": {
+                "invalid": "La duración tiene que estar entre {min} segundos y {max} horas, p. ej. 5m o 1h."
+            },
+            "claim": {
+                "invalid": "El tiempo para reclamar tiene que estar entre {min} y {max} segundos."
+            },
+            "followage": {
+                "invalid": "Antigüedad de follow no válida, p. ej. 7d. Con 0 los participantes solo tienen que seguir."
+            },
+            "accountage": {
+                "invalid": "Antigüedad de cuenta no válida, p. ej. 30d."
+            },
+            "winners": {
+                "invalid": "Tiene que haber entre 1 y {max} ganadores."
+            },
+            "luck": {
+                "invalid": "Boletos por rol: de 1 a {max}."
+            },
+            "action": {
+                "invalid": "Acción desconocida."
+            },
+            "running": "Ya hay un sorteo en marcha ({keyword}). Ciérralo o termínalo primero.",
+            "none": "No hay ningún sorteo en marcha.",
+            "notOpen": "La participación ya está cerrada.",
+            "noEntries": "No hay participantes para sortear.",
+            "noWinner": "No existe ese ganador.",
+            "busy": "Se está sorteando ahora mismo, espera un momento."
+        }
+    },
+    "moderation": {
+        "inactive": "Esto solo funciona si Susgeebot es mod en este canal.",
+        "permit": {
+            "done": "{user} puede publicar links y demás durante {seconds} segundos."
+        },
+        "immune": {
+            "added": "{user} ya no está sujeto a la moderación.",
+            "removed": "{user} vuelve a estar moderado.",
+            "list": "Exentos: {users}",
+            "none": "Nadie está exento."
+        },
+        "escalation": {
+            "reset": "Escalado reiniciado para {user} ({count} reglas)."
+        },
+        "nuke": {
+            "done": "Nuke #{id}: {users} usuarios, {messages} mensajes.",
+            "running": "Nuke #{id}: {users} usuarios, {messages} mensajes. Sigue {repeat} segundos más, páralo con clearnuke.",
+            "undone": "Nuke #{id} deshecho: {lifted} de {users} usuarios liberados.",
+            "cleared": "Parado: {ids}",
+            "noneRunning": "No hay ningún nuke en marcha.",
+            "lookback": "Puedes mirar atrás como máximo {max} segundos.",
+            "repeat": "-r puede durar como máximo {max} segundos."
+        },
+        "errors": {
+            "phrase": {
+                "type": "Tipo de frase desconocido.",
+                "invalid": "La frase está vacía o es demasiado larga.",
+                "regex": "La regex no es válida."
+            },
+            "nuke": {
+                "notFound": "El nuke #{id} no existe o tiene más de 24 horas.",
+                "deleteOnly": "El nuke #{id} solo borró mensajes, eso no se puede deshacer."
+            }
+        },
+        "test": {
+            "disabled": "La moderación está desactivada",
+            "obvious": "parece un bot de spam"
+        },
+        "tiers": {
+            "viewer": "Viewer",
+            "sub": "Sub",
+            "vip": "VIP",
+            "mod": "Mod"
+        },
+        "actions": {
+            "none": "nada",
+            "delete": "borrar",
+            "timeout": "timeout",
+            "ban": "ban",
+            "warn": "advertencia"
+        },
+        "filters": {
+            "caps": "Mayúsculas",
+            "symbols": "Símbolos",
+            "links": "Links",
+            "repetition": "Repetición",
+            "mentions": "Menciones masivas",
+            "ascii": "Arte ASCII",
+            "zalgo": "Zalgo",
+            "longwords": "Palabras largas",
+            "length": "Mensajes largos",
+            "copypasta": "Copypasta",
+            "selfpromo": "Autopromoción"
+        },
+        "reasons": {
+            "caps": "Demasiadas mayúsculas",
+            "symbols": "Demasiados símbolos",
+            "links": "Aquí no se permiten links",
+            "repetition": "Demasiada repetición",
+            "mentions": "Demasiadas menciones",
+            "ascii": "Arte ASCII",
+            "zalgo": "Texto zalgo",
+            "longwords": "Palabras demasiado largas",
+            "length": "Mensaje demasiado largo",
+            "copypasta": "El mismo mensaje demasiadas veces",
+            "selfpromo": "Autopromoción",
+            "phrase": "Frase bloqueada",
+            "keyword": "Palabra clave",
+            "nuke": "Nuke",
+            "protection": "Protección contra bots",
+            "automod": "AutoMod",
+            "obvious": "Bot de spam",
+            "score": "Sospecha de bot de spam ({total} puntos: {points})",
+            "follow": "Bot de follows"
+        },
+        "points": {
+            "young": "cuenta nueva",
+            "noFollow": "no sigue",
+            "first": "primer mensaje",
+            "avatar": "avatar por defecto",
+            "bio": "sin bio",
+            "color": "sin color de chat",
+            "name": "nombre generado"
+        }
+    },
+    "modstats": {
+        "summary": "{user} hizo {total|plural(one|acción de mod, other|acciones de mod)} en los últimos {days} días: {bans|plural(one|ban, other|bans)}, {timeouts|plural(one|timeout, other|timeouts)}, {deletes|plural(one|mensaje borrado, other|mensajes borrados)}, {warns|plural(one|advertencia, other|advertencias)}",
+        "none": "{user} no hizo ninguna acción de mod en los últimos {days} días"
+    },
+    "emoteEditor": {
+        "added": "susgeeOK ({platform}) Emote {emote} añadido",
+        "addedMany": "susgeeOK ({platform}) Añadidos: {emotes}",
+        "nothingAdded": "susgeeDank ({platform}) No se añadió nada",
+        "removed": "susgeeOK ({platform}) Emote {emote} eliminado",
+        "removedMany": "susgeeOK ({platform}) Eliminados: {emotes}",
+        "renamed": "susgeeOK ({platform}) {oldName} renombrado a {newName}",
+        "replaced": "susgeeOK ({platform}) {oldEmote} reemplazado por {newEmote}",
+        "replacedAs": "susgeeOK ({platform}) {oldEmote} reemplazado por {newEmote} como {name}",
+        "replaceFailed": "susgeeDank ({platform}) No se pudo añadir {emote}, {old} vuelve a estar: {reason}",
+        "slots": "({count|number}/{capacity|number})",
+        "exists": "susgeeDank ({platform}) {emote} ya está",
+        "existsAs": "susgeeDank ({platform}) {emote} ya está como {name}",
+        "nameTaken": "susgeeDank ({platform}) El nombre {name} ya está pillado",
+        "full": "susgeeDank ({platform}) El emote-set está lleno ({count|number}/{capacity|number})",
+        "private": "susgeeDank ({platform}) {emote} es privado y no se puede añadir",
+        "notInSet": "susgeeDank ({platform}) {emote} no está en este canal",
+        "noneFound": "susgeeDank ({platform}) Ninguno de estos está en este canal: {emotes}",
+        "sameName": "susgeeDank ({platform}) {emote} ya tiene ese nombre",
+        "renameUnsupported": "susgeeDank ({platform}) no puede renombrar emotes",
+        "whoAdded": "susgeeNoted ({platform}) el emote {emote} lo añadió {actor|antiPing} hace {delta|time}",
+        "whoAddedUnknown": "susgeeDank ({platform}) {emote} no se añadió con Susgeebot, ({platform}) no muestra quién fue",
+        "botNotEditor": "susgeeDank Susgeebot no es editor de ({platform}) en este canal. Añádeme aquí: {url}",
+        "comingSoon": "susgeeDank ({platform}) llega pronto, ahora mismo solo funcionan {available}",
+        "asSingle": "susgeeDank as: solo funciona con un único emote",
+        "lists": {
+            "notFound": "No encontrados: {emotes}",
+            "notInSet": "No están: {emotes}",
+            "exists": "Ya están: {emotes}",
+            "taken": "Nombre pillado: {emotes}",
+            "private": "Privados: {emotes}",
+            "full": "Sin espacio: {emotes}",
+            "failed": "Fallidos: {emotes}",
+            "undoRemoved": "Eliminados: {emotes}",
+            "undoAdded": "Añadidos de nuevo: {emotes}",
+            "undoRenamed": "Nombre restaurado: {emotes}",
+            "undoSkipped": "No es posible: {emotes}"
+        },
+        "noRights": "No tienes permisos de editor de ({platform}) en este canal. @{streamer} puede añadirte con el comando {prefix}7tveditor {user} susgeeOK",
+        "notConnected": "susgeeDank ({platform}) no está conectado en este canal. El streamer puede hacerlo en el dashboard: {url}",
+        "inAdminOnly": "susgeeDank in: es solo para admins",
+        "noSource": "susgeeDank ({platform}) El canal {channel|antiPing} no tiene emote-set",
+        "notInSource": "susgeeDank ({platform}) {emote} no está en el set de {channel|antiPing}",
+        "undo": {
+            "ownOnly": "susgeeDank Solo puedes deshacer tus propias acciones",
+            "nothing": "susgeeDank Nada que deshacer en las últimas {hours} horas",
+            "failed": "susgeeDank ({platform}) Esta acción ya no se puede deshacer",
+            "done": "susgeeOK ({platform}) Deshecho"
+        }
+    },
+    "jiltv": {
+        "error": {
+            "notFound": "susgeeDank (JilTV) Emote {emote} no encontrado",
+            "forbidden": "susgeeDank La cuenta (JilTV) conectada no puede cambiar nada en este set",
+            "rateLimit": "susgeeDank (JilTV) límite de peticiones alcanzado, vuelve a intentarlo en un momento",
+            "invalidName": "susgeeDank (JilTV) no permite este nombre",
+            "notConnected": "susgeeDank (JilTV) ya no está conectado en este canal, el streamer puede volver a conectarlo en el dashboard",
+            "noSet": "susgeeDank Este canal no tiene ningún emote-set activo en (JilTV)",
+            "api": "susgeeDank (JilTV) ha dado un error, vuelve a intentarlo en un momento"
+        }
+    },
+    "cosmetics": {
+        "kind": {
+            "paint": "paint",
+            "badge": "badge",
+            "decoration": "decoración",
+            "font": "fuente"
+        },
+        "count": {
+            "paint": "{count|plural(one|paint, other|paints)}",
+            "badge": "{count|plural(one|badge, other|badges)}",
+            "decoration": "{count|plural(one|decoración, other|decoraciones)}",
+            "font": "{count|plural(one|fuente, other|fuentes)}"
+        },
+        "rarities": {
+            "COMMON": "Común",
+            "UNCOMMON": "Poco común",
+            "RARE": "Raro",
+            "EPIC": "Épico",
+            "LEGENDARY": "Legendario",
+            "MYTHIC": "Mítico"
+        },
+        "name": "{kind|include}: {name}",
+        "rarity": "rareza: {rarity|include}",
+        "owned": "{owned|plural(one|dueño, other|dueños)} ({percent|number}%)",
+        "rank": "#{rank} con más dueños",
+        "active": "{active|plural(one|usuario lo lleva, other|usuarios lo llevan)}",
+        "exclusive": "exclusivo",
+        "tradeLocked": "no intercambiable",
+        "tenure": "por {months|plural(one|mes, other|meses)} de apoyo",
+        "designers": "de {designers}",
+        "none": "ningún {kind|include} activo",
+        "notFound": "susgeeDank no se encontró ningún {kind|include} ni usuario",
+        "inventory": {
+            "empty": "no tiene cosmetics",
+            "rarest": "el más raro: {kind|include} \"{name}\" ({owned|plural(one|dueño, other|dueños)})"
+        },
+        "rarest": {
+            "text": "Top 10 cosmetics más raros de (JilTV) susgeePoint {leaderboard}",
+            "entry": "{kind|include} \"{name}\": {owned|number}",
+            "none": "(JilTV) todavía no hay cosmetics con dueños"
+        },
+        "rewards": {
+            "text": "{platform} recompensas actuales susgeePoint {rewards}",
+            "entry": "{kind|include} \"{name}\" (hasta {date|date})",
+            "none": "ahora mismo no hay recompensas disponibles"
+        },
+        "stats": {
+            "users": "{count|plural(one|usuario, other|usuarios)}",
+            "emotes": "{count|plural(one|emote, other|emotes)}",
+            "channels": "{count|plural(one|canal, other|canales)}"
+        },
+        "sub": {
+            "since": "supporter desde hace {months|plural(one|mes, other|meses)}",
+            "past": "fue supporter durante {months|plural(one|mes, other|meses)}",
+            "never": "nunca ha sido supporter de (JilTV)",
+            "gifted": "regalado"
+        },
+        "user": {
+            "owned": "tiene {count|plural(one|cosmético, other|cosméticos)}",
+            "personalSet": "set personal: {count|number} / {capacity|number}",
+            "followers": "{count|plural(one|follower, other|followers)}"
+        },
+        "twitch": {
+            "held": "en el inventario de {held|number} de {checked|number} usuarios revisados",
+            "worn": "llevado en el chat por {worn|plural(one|usuario, other|usuarios)}",
+            "active": "{active|number} activos en los últimos {days} días",
+            "seen": "visto con {count|plural(one|badge, other|badges)}",
+            "recent": "más reciente: {badges}",
+            "unseen": "todavía no visto con ningún badge"
+        }
     }
 }

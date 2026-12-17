@@ -32,9 +32,7 @@
             "emote": "susgeeDank emote {emote} ass këen twitch emote",
             "permission": "susgeeDank berechtegung {permission} existéiert net. disponibel berechtegungen: {permissions}",
             "user": "susgeeDank notzer {user} konnt net fonnt ginn",
-            "userPlatform": "susgeeDank notzer {user|antiPing} konnt net fonnt ginn op {platform}",
-            "userOrBadge": "susgeeDank kee badge oder notzer fonnt",
-            "userOrPaint": "susgeeDank keng paint oder notzer fonnt"
+            "userPlatform": "susgeeDank notzer {user|antiPing} konnt net fonnt ginn op {platform}"
         },
         "unknown": {
             "category": "(keng kategorie)",
@@ -46,9 +44,6 @@
         "userOptOut": "susgeeDank dësen notzer huet sech vum logging ofgemellt"
     },
     "toggle": {
-        "are": {
-            "changed": "susgeeOK {type|include} sinn elo {state|include}"
-        },
         "channel": {
             "changed": "susgeeOK {type|include} fir {channel|antiPing} sinn elo {state|include}"
         },
@@ -58,7 +53,7 @@
             "state": "{type|include} ass aktuell {state|include}"
         },
         "names": {
-            "7tv": "(7TV) emote-updates",
+            "emotes": "emote-updates",
             "banMsg": "ban-updates",
             "command": "Command {command}",
             "updateMsg": "titel-/kategorie-updates"
@@ -74,7 +69,6 @@
         "badge": {
             "active": "{active|plural(one|notzer huet, other|notzer hunn)} dëst badge aktiv",
             "name": "Badge: {badge}",
-            "none": "kee badge aktiv",
             "owned": "{owned|plural(one|notzer huet, other|notzer hunn)} dëst badge",
             "added": "dobäigesat virun {date|time}"
         },
@@ -89,16 +83,7 @@
         },
         "emote": {
             "added": "susgeeOK emote {emote} dobäigesat",
-            "removed": "susgeeOK emote {emote} ewechgeholl",
-            "renamed": "susgeeOK {oldName} ëmbenannt an {newName}",
-            "replaced": "susgeeOK {oldEmote} ersat duerch {newEmote}",
-            "yoinked": "susgeeOK emote {emote} vun {channel|antiPing} geklaut",
             "fromChannel": "vum kanal {channel|antiPing}"
-        },
-        "emotes": {
-            "removed": "ewechgeholl emotes: {emotes}",
-            "notRemoved": "net ewechgeholl emotes: {emotes}",
-            "notFound": "net fonnt emotes: {emotes}"
         },
         "emoteSet": {
             "capacity": "kapazitéit: {count|number} / {capacity|number}",
@@ -124,7 +109,6 @@
             "emoteNotFound": "susgeeDank emote {emote} konnt net fonnt ginn",
             "emoteNotFoundInSet": "susgeeDank emote {emote} an dësem set konnt net fonnt ginn",
             "emoteLinkNotFound": "susgeeDank keen emote mat dësem link fonnt",
-            "noEmotesFoundToRemove": "susgeeDank keng emotes fonnt zum ewechhuelen",
             "emoteSetFull": "susgeeDank emote net dobäigesat, d'set ass schonn voll",
             "emoteSetLimitReached": "susgeeDank d'maximal unzuel un emote-sets ass erreecht. Läsch en onbenotzt set op https://7tv.app a probéier et nach eng kéier",
             "invalidName": "susgeeDank emote-numm enthält e zeechen, dat (7TV) net erlaabt",
@@ -135,7 +119,6 @@
             "noEditor": "susgeeDank Susgeebot ass keen (7TV) editor fir dëse kanal. setz mech als editor dobäi op https://7tv.app/settings/editors",
             "noEmoteSetCreation": "susgeeDank de bot huet keng berechtegung, en neit emote-set ze maachen. https://7tv.app/settings/editors",
             "noActiveEmoteSetChange": "susgeeDank de bot huet keng berechtegung, dat aktiivt emote-set ze wiesselen. https://7tv.app/settings/editors",
-            "privateEmote": "susgeeDank emote {emote} ass privat a kann net dobäigesat ginn",
             "ezGifError": "susgeeDank aktuell ginn nëmmen emote-linken vun BTTV, 7TV an FFZ ënnerstëtzt",
             "cantStealFromSelf": "susgeeDank du kanns deng eegen emotes net klauen",
             "emoteSetNotOwned": "susgeeDank dëst emote-set gehéiert net {channel|antiPing}",
@@ -145,7 +128,6 @@
         "paint": {
             "active": "{active|plural(one|notzer huet, other|notzer hunn)} dës paint aktiv",
             "name": "Paint: {paint}",
-            "none": "keng paint aktiv",
             "owned": "{owned|plural(one|notzer huet, other|notzer hunn)} dës paint",
             "added": "dobäigesat virun {date|time}"
         },
@@ -196,7 +178,8 @@
             "actor": "Editor {actor|antiPing}",
             "emote": {
                 "added": "emote {emote} dobäigesat",
-                "removed": "emote {emote} ewechgeholl"
+                "removed": "emote {emote} ewechgeholl",
+                "many": "{count} emotes geännert"
             },
             "emoteSet": {
                 "changed": "aktiivt emote-set geännert vun {old} op {new}",
@@ -207,6 +190,20 @@
         },
         "whoAddedThisEmote": "susgeeNoted emote {emote} gouf vun {actor|antiPing} virun {delta|time} dobäigesat",
         "yoink": "susgeeOK emote {emote} yoinked vum kanal {channel|antiPing} WideHardo Clap"
+    },
+    "bttv": {
+        "error": {
+            "notFound": "susgeeDank (BTTV) emote {emote} net fonnt",
+            "notApproved": "susgeeDank (BTTV) {emote} ass nach net fräiginn a kann net dobäigesat ginn",
+            "notAllowed": "susgeeDank (BTTV) {emote} kann an dësem kanal net dobäigesat ginn",
+            "full": "susgeeDank (BTTV) keng plaz méi fir {emote}",
+            "forbidden": "susgeeDank Susgeebot däerf op (BTTV) an dësem kanal näischt änneren. https://betterttv.com/dashboard/editors",
+            "token": "susgeeDank de (BTTV)-login vu Susgeebot ass ofgelaf, mell dat wgl",
+            "api": "susgeeDank (BTTV) hat e feeler, probéier et gläich nach eng Kéier",
+            "rateLimit": "susgeeDank (BTTV) rate-limit erreecht, probéier et gläich nach eng Kéier",
+            "invalidName": "susgeeDank (BTTV) erlaabt dësen numm net, nëmme buschtawen an zuelen ginn",
+            "renameUpload": "susgeeDank (BTTV) déi eegen uploads vum kanal kann ech net ëmbenennen"
+        }
     },
     "8ball": {
         "msg1": "héichstwarscheinlech",
@@ -405,7 +402,7 @@
         "messages": "{messages|plural(one|geloggt noriicht, other|geloggt noriichten)}"
     },
     "channelSettings": {
-        "dashboard": "susgeePoint d'astellungen fir dëse kanal stinn am dashboard: {url}"
+        "dashboard": "susgeePoint d'astellunge vun {channel} geréiers du am dashboard: {url}"
     },
     "chat": {
         "noData": "ech hu keng date vun dësem notzer",
@@ -469,6 +466,14 @@
             "taken": "susgeeDank {name} ass schonn als command oder alias verginn",
             "brokenSource": "susgeeDank dee command weist op e geläschte command",
             "isLink": "susgeeDank {name} leeft de command vun engem anere kanal, ännert e do"
+        },
+        "flagInvalid": "susgeeDank ongëltege wäert fir {flag}: {value}",
+        "variables": {
+            "notLive": "{channel} ass net live",
+            "live": "{channel} ass grad live",
+            "unknown": "onbekannt",
+            "notFollowing": "{user} follegt {channel} net",
+            "noPermission": "(nëmme mods)"
         }
     },
     "deleteSuggest": {
@@ -554,6 +559,11 @@
             "added": "(7TV) {kind} \"{name}\" gouf dobäigesat",
             "removed": "(7TV) {kind} \"{name}\" gouf ewechgeholl",
             "renamed": "(7TV) {kind} \"{oldName}\" gouf ëmbenannt an \"{newName}\""
+        },
+        "jiltv": {
+            "added": "(JilTV) {kind} \"{name}\" gouf dobäigesat",
+            "removed": "(JilTV) {kind} \"{name}\" gouf ewechgeholl",
+            "renamed": "(JilTV) {kind} \"{oldName}\" gouf ëmbenannt an \"{newName}\""
         }
     },
     "gpt": {
@@ -564,7 +574,9 @@
         "access": "zougang: {access}",
         "cooldown": "Cooldown: {cooldown}s",
         "everyone": "jiddereen",
-        "usage": "benotzung: {usage|include}"
+        "usage": "benotzung: {usage|include}",
+        "category": "kategorie {category} • {count} commands • {link}",
+        "flags": "flags: {flags}"
     },
     "hug": {
         "bot": "MrDestructoid // 🤗",
@@ -612,9 +624,11 @@
     "leaderboard": {
         "cat": {
             "badges": "(7TV) Badges",
+            "jiltvBadges": "(JilTV) badges",
             "botties": "botties",
             "commands": "commands",
             "paints": "(7TV) Paints",
+            "jiltvPaints": "(JilTV) paints",
             "prestige": "prestige",
             "treasures": "schatzkëschten"
         },
@@ -699,13 +713,14 @@
     "notifications": {
         "blog": "neien Twitch blog-artikel: {title} susgeePoint {url}",
         "changelog": "Twitch developer changelogs goufen aktualiséiert! susgeePoint {url}",
-        "susgeechangelog": "neie susgee changelog: {summary} susgeePoint {url}",
+        "susgeechangelog": "neie Susgee changelog: {summary} susgeePoint {url}",
         "types": {
             "7tv": "7TV cosmetics / global emote-ännerungen",
+            "jiltv": "JilTV cosmetics-ännerungen",
             "twitch": "Twitch global emote / badge-ännerungen",
             "blog": "Twitch blog-updates",
             "changelog": "Twitch changelog-updates",
-            "susgeechangelog": "susgee changelog"
+            "susgeechangelog": "Susgee changelog"
         }
     },
     "notify": {
@@ -740,6 +755,11 @@
         "paste": {
             "header": "aktiv benoriichtegungen zu {channel}",
             "ping": "Ping: {users}"
+        },
+        "in": {
+            "notJoined": "Susgeebot ass net zu {channel}",
+            "noAccess": "du bass kee mod zu {channel}",
+            "where": "zu {channel}"
         }
     },
     "optOut": {
@@ -750,7 +770,13 @@
         "notOptOutCommand": "susgeeDank {command} ass kee command, vun deem s du dech ofmelle kanns",
         "list": "du hues dech vun dëse commands ofgemellt susgeePoint {list}",
         "noList": "susgeeDank du bass vun kengem command ofgemellt.",
-        "optedOutOfAllList": "susgeeOK du bass vun all commands ofgemellt."
+        "self": "susgeeDank dech selwer kanns du net androen, op dech wierken d'commands ëmmer",
+        "namesAndExcept": "susgeeDank entweder nimm oder except:, net béides",
+        "tooMany": "susgeeDank du kanns pro command héchstens {max} leit androen",
+        "successExcept": "susgeeOK du hues dech fir jiddereen ausser {users} vun {command} ausgeschloss",
+        "blockedUsers": "susgeeOK {users} kann {command} net méi op dech uwenden",
+        "listExcept": "{command} (ausser {users})",
+        "listOnly": "{command} (nëmmen {users})"
     },
     "optIn": {
         "success": "susgeeOK du hues dech erëm beim command {command} ugemellt",
@@ -758,7 +784,9 @@
         "optedIntoAll": "susgeeOK du bass elo bei all commands ugemellt",
         "cannotOptInSingle": "susgeeDank du bass vun all commands ofgemellt, du kanns dech net fir eeenzelen erëm umellen",
         "nothingToOptIn": "susgeeDank du bass schonn iwwerall ugemellt",
-        "notOptOutCommand": "susgeeDank {command} ass kee command, vun deem s du dech ofmelle kanns"
+        "notOptOutCommand": "susgeeDank {command} ass kee command, vun deem s du dech ofmelle kanns",
+        "allowedUsers": "susgeeOK {users} kann {command} erëm op dech uwenden",
+        "notInList": "susgeeDank {users} war fir {command} net gespaart"
     },
     "permissions": {
         "insufficient": {
@@ -810,8 +838,7 @@
         "other": "ech erënneren {user|antiPing}",
         "pastDate": "susgeeDank du kanns keng reminder fir d'vergaangenheet setzen",
         "self": "ech erënneren dech",
-        "tooFarAway": "susgeeDank du kanns kee reminder méi wäit wéi 2 joer an der zukunft maachen",
-        "userBlocked": "susgeePoint du bass bei {user|antiPing} fir reminder blockéiert"
+        "tooFarAway": "susgeeDank du kanns kee reminder méi wäit wéi 2 joer an der zukunft maachen"
     },
     "reminder": {
         "tooLong": "@{receiver} deng reminder sinn ze laang fir de chat susgeePoint {paste}",
@@ -889,7 +916,15 @@
         "resub": "$(user) huet de $(tier) sub erneiert - schonn $(months) mount(en) dobäi sheCrazy",
         "gift": "$(user) verschenkt $(count) sub(s)!! sheCrazy am Ganzen $(total) sub(s) verschenkt!",
         "raid": "$(user) raidet mat $(viewers) zuschauer(en) sheCrazy",
-        "bits": "$(user) huet $(bits) bits gecheert, merci sheCrazy"
+        "bits": "$(user) huet $(bits) bits gecheert, merci sheCrazy",
+        "follow": "Merci fir de follow, $(users) sheCrazy",
+        "followMore": "an {count} aner",
+        "shoutout": "$(user) huet eis e shoutout ginn, merci sheCrazy",
+        "charity": "$(user) huet $(amount) un $(charity) gespent sheCrazy",
+        "hypetrain": "Hype train gestart! sheCrazy",
+        "hypetrainend": "Den hype train ass eriwwer, level $(level) erreecht sheCrazy",
+        "redemption": "$(user) huet $(reward) ageléist",
+        "adbreak": "Reklammspaus fir $(duration), gläich geet et weider"
     },
     "subinfo": {
         "noEntries": "am kanal {channel|antiPing} goufe keng subs verdeelt {delta|include}",
@@ -937,7 +972,10 @@
     "unRemind": {
         "notFound": "susgeeDank kee reminder mat id {id} fonnt",
         "notYours": "susgeeDank reminder mat id {id} ass net vun dir",
-        "success": "susgeeOK reminder mat id {id} gouf geläscht"
+        "success": "susgeeOK reminder mat id {id} gouf geläscht",
+        "noneLeft": "susgeeDank du hues keng oppe reminder",
+        "noneFor": "susgeeDank du hues keen oppene reminder fir {user}",
+        "successFor": "susgeeOK reminder mat der id {id} fir {user} gouf geläscht"
     },
     "user": {
         "age": "alter: {age|time}",
@@ -995,68 +1033,68 @@
             "usage": "[add | remove | rename | replace | yoink | import]",
             "description": "geréiert 7TV emotes an däinem Twitch-kanal. (de bot brauch 7TV editor-rechter am kanal)",
             "usages": {
-                "add": "<emote> (<new name>)",
+                "add": "<emote> (<neien numm>)",
                 "remove": "<emote> <emote>",
-                "rename": "<emote> <new name>",
-                "replace": "<old emote> <new emote> (<new name>)",
-                "yoink": "<channel> <emote> (<new name>)",
-                "import": "<Channel / emote-set id>"
+                "rename": "<emote> <neien numm>",
+                "replace": "<aalt emote> <neit emote> (<neien numm>)",
+                "yoink": "<kanal> <emote> (<neien numm>)",
+                "import": "<kanal / emote-set id>"
             }
         },
         "7tvc": {
             "usage": "[add | remove | rename | replace | yoink | import]",
             "description": "geréiert 7TV emotes an anere kanäl",
             "usages": {
-                "add": "<emote> (<new name>)",
+                "add": "<emote> (<neien numm>)",
                 "remove": "<emote> <emote>",
-                "rename": "<emote> <new name>",
-                "replace": "<old emote> <new emote> (<new name>)",
-                "yoink": "<channel> <emote> (<new name>)",
-                "import": "<channel / emote-set id>"
+                "rename": "<emote> <neien numm>",
+                "replace": "<aalt emote> <neit emote> (<neien numm>)",
+                "yoink": "<kanal> <emote> (<neien numm>)",
+                "import": "<kanal / emote-set id>"
             }
         },
         "7tvEditor": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "setzt en editor fir emotes dobäi"
         },
         "7tvEditorList": {
             "description": "weist notzer mat bot-editor-rechter fir emotes"
         },
         "7tvMsg": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "mécht (7TV) benoriichtegungen am chat un/aus"
         },
         "7tvSa": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "weist de substatus vun engem notzer op (7TV)"
         },
         "7tvUser": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "sicht no engem notzer op 7TV"
         },
         "7tvlog": {
             "description": "weist déi lëscht emote-ännerungen am kanal"
         },
         "8ball": {
-            "usage": "<message>",
+            "usage": "<noriicht>",
             "description": "äntwert op deng froen"
         },
         "aare": {
             "description": "flosstemperatur zu Thun"
         },
         "activeChannel": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "schéckt eng lëscht vu kanäl, wou e notzer eng noriicht geschéckt huet"
         },
         "addBetween": {
-            "usage": "<fill-word> <split-word>",
-            "description": "deelt all wuert an eng eegen noriicht op"
+            "usage": "<fëllwuert> <trennwuert>",
+            "description": "setzt e fëllwuert tëscht all wuert oder all buschtaf"
         },
         "addBot": {
             "description": "infoen, wéi s du de bot dobäisetz"
         },
         "affiliatePing": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "seet der Bescheed, wann e kanal affiliate gëtt"
         },
         "afk": {
@@ -1064,11 +1102,11 @@
             "description": "setzt däin status op AFK"
         },
         "ambassador": {
-            "usage": "[add | remove] <user> or list",
+            "usage": "[add | remove] <notzer> oder list",
             "description": "setzt ambassador-status an däinem kanal fir vertrauenswierdeg notzer dobäi oder hëlt e ewech"
         },
         "allEmotes": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "schéckt all 7TV/BTTV/FFZ/TWITCH emotes vun engem kanal an de chat"
         },
         "animal": {
@@ -1079,30 +1117,31 @@
             "description": "schéckt eng twitch-ukënnegung am chat"
         },
         "antiPing": {
-            "usage": "<word/text>",
+            "usage": "<wuert/text>",
             "description": "FeelsBingMan 💢"
         },
         "avatar": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "schéckt de link zum profilbild vun engem notzer"
         },
         "badge": {
-            "description": "weist dat aktuellt (7TV) badge vun engem notzer"
+            "description": "weist e 7TV-, JilTV- oder Twitch-badge oder dat aktiivt badge vun engem notzer, ouni flag op der standard-emote-plattform vum kanal",
+            "usage": "<notzer | badge>"
         },
         "ban": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "bant en notzer an engem kanal"
         },
         "banList": {
-            "usage": "<raw user list url> [<Reason>]",
+            "usage": "<raw user list url> [<grond>]",
             "description": "bant eng lëscht vun notzer"
         },
         "banMsg": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "mécht ban-noriichten un/aus"
         },
         "bans": {
-            "usage": "[alltime | today | yesterday | month | lastmonth | year | lastyear] <channel>",
+            "usage": "[alltime | today | yesterday | month | lastmonth | year | lastyear] <kanal>",
             "description": "weist d'zuel vun de geloggte bans an engem kanal"
         },
         "bible": {
@@ -1121,7 +1160,7 @@
             "description": "gëtt de link zur bibel-säit zeréck"
         },
         "birthday": {
-            "usage": "[add | remove] <name> <day> <month>",
+            "usage": "[add | remove] <numm> <dag> <mount>",
             "description": "setzt e gebuertsdag an d'datenbank oder hëlt e ewech"
         },
         "birthdayMsg": {
@@ -1134,7 +1173,7 @@
             "description": "💨 🎈"
         },
         "susgeebotmsg": {
-            "usage": "<message>",
+            "usage": "<noriicht>",
             "description": "schéckt eng noriicht als action un all aktiv kanäl (mat confirmatioun)"
         },
         "botSubs": {
@@ -1144,22 +1183,22 @@
             "description": "botties mini-spill"
         },
         "bottiesBan": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "spärt en notzer vun de botties"
         },
         "channel": {
-            "usage": "[join | rejoin | part] <channel>",
+            "usage": "[join | rejoin | part] <kanal>",
             "description": "trëtt engem kanal bäi oder verléisst e"
         },
         "channelStats": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "weist d'chat-statistike vun engem kanal"
         },
         "channelSettings": {
             "description": "weist op d'dashboard vum kanal, wou d'astellunge stinn"
         },
         "chat": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "weist ob e notzer eng drëtt-app oder twitch webchat benotzt"
         },
         "chatis": {
@@ -1169,18 +1208,18 @@
             "description": "gëtt download-linken zu de chatterino-forks zeréck"
         },
         "chatters": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "weist déi aktuell chatter an engem kanal"
         },
         "chatting": {
-            "usage": "[alltime | today | yesterday | month | lastmonth | year] <user> <channel>",
+            "usage": "[alltime | today | yesterday | month | lastmonth | year] <notzer> <kanal>",
             "description": "weist chat-statistike vun engem notzer an engem kanal fir e zäitraum"
         },
         "clear": {
             "description": "eidelt de chat"
         },
         "clip": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "mécht e clip vum uginnene kanal"
         },
         "cock": {
@@ -1194,25 +1233,35 @@
             "description": "mécht e command am aktuellen kanal un/aus"
         },
         "customCommand": {
-            "usage": "[add | remove | edit | rename | alias | list | copy | link | enable | disable | cooldown | public | permission | live | info] <name> <command>",
+            "usage": "[add | remove | edit | rename | alias | list | copy | link | enable | disable | cooldown | public | permission | live | info] <numm> <command>",
             "usages": {
-                "add": "<name> <command>",
-                "delete": "<name>",
-                "copy": "<channel> <command1> [command2 ...]",
-                "rename": "<name> <new name>",
-                "alias": "<name> <alias1, alias2, ...>",
-                "link": "<channel> <command> [own name]",
-                "enable": "<name>",
-                "disable": "<name>",
-                "cooldown": "<name> <seconds>",
-                "public": "<name> [on | off]",
-                "reply": "<name> [on | off]",
-                "action": "<name> [on | off]",
-                "permission": "<name> [everyone | vip | mod | broadcaster]",
-                "live": "<name> [always | online | offline]",
-                "info": "<name>"
+                "add": "<numm> <command>",
+                "delete": "<numm>",
+                "copy": "<kanal> <command1> [command2 ...]",
+                "rename": "<numm> <neien numm>",
+                "alias": "<numm> <alias1, alias2, ...>",
+                "link": "<kanal> <command> [eegenen numm]",
+                "enable": "<numm>",
+                "disable": "<numm>",
+                "cooldown": "<numm> <sekonnen>",
+                "public": "<numm> [on | off]",
+                "reply": "<numm> [on | off]",
+                "action": "<numm> [on | off]",
+                "permission": "<numm> [everyone | vip | mod | broadcaster]",
+                "live": "<numm> [always | online | offline]",
+                "info": "<numm>"
             },
-            "description": "geréiert custom commands (dobäisetzen, ewechhuelen, astellungen, aliase, kopéieren, verlinken)"
+            "description": "geréiert custom commands (dobäisetzen, ewechhuelen, astellungen, aliase, kopéieren, verlinken)",
+            "flags": {
+                "cooldown": "cooldown fir jiddereen a sekonnen",
+                "usercooldown": "cooldown pro notzer a sekonnen",
+                "type": "wéi geäntwert gëtt: say, reply oder me",
+                "perm": "wien de command benotze däerf: everyone, vip, mod oder broadcaster",
+                "live": "wéini de command äntwert: always, online oder offline",
+                "public": "op der ëffentlecher command-säit weisen",
+                "enabled": "command un- oder ausschalten",
+                "disabled": "command ausgeschalt uleeën"
+            }
         },
         "deleteSuggest": {
             "usage": "<id>",
@@ -1233,19 +1282,19 @@
             "description": "widderhëlt eng noriicht"
         },
         "eCount": {
-            "usage": "<emote> <channel>",
+            "usage": "<emote> <kanal>",
             "description": "weist wéi oft en emote an engem kanal benotzt gouf"
         },
         "eCountToday": {
-            "usage": "<emote> <channel>",
+            "usage": "<emote> <kanal>",
             "description": "weist wéi oft en emote haut an engem kanal benotzt gouf"
         },
         "eCountUser": {
-            "usage": "<emote> <user> <channel>",
+            "usage": "<emote> <notzer> <kanal>",
             "description": "weist wéi oft en notzer en emote an engem kanal benotzt huet"
         },
         "eLast": {
-            "usage": "<emote> <channel>",
+            "usage": "<emote> <kanal>",
             "description": "weist wéini en emote fir d'lescht an engem kanal benotzt gouf"
         },
         "emote": {
@@ -1253,20 +1302,20 @@
             "description": "weist informatiounen iwwer en twitch emote"
         },
         "emotes": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "schéckt e link op all emotes vun engem kanal"
         },
         "emoteSet": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "weist informatiounen iwwer dat aktuellt (7TV) emote-set"
         },
         "emoteSets": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "weist informatiounen iwwer all (7TV) emote-sets vun engem kanal"
         },
         "eSearch": {
-            "usage": "[bttv | ffz | seventv] <emote>",
-            "description": "sicht en emote op bttv/ffz/7tv nom numm"
+            "usage": "[bttv | ffz | seventv | jiltv] <emote>",
+            "description": "sicht en emote op bttv/ffz/7tv/jiltv nom numm"
         },
         "eval": {
             "usage": "<code>",
@@ -1284,37 +1333,37 @@
             "description": "widderhëlt en uginnenen text bis 500 zeechen"
         },
         "firstLoggedLine": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "weist déi éischt noriicht vun engem notzer an engem kanal vun https://logs.florian2807.me"
         },
         "followAge": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "weist de follow-status vun engem notzer"
         },
         "founders": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "weist d'founder vun engem kanal"
         },
         "forecast": {
             "description": "weist eng 5-deeg-wiedervirausso fir eng stad",
-            "usage": "<city> or user <user>"
+            "usage": "<stad> oder user <notzer>"
         },
         "freeAll": {
             "description": "hieft all timeouts vun all notzer am aktuellen kanal op"
         },
         "fuck": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "dinkt e bestëmmten notzer oder wielt zoufälleg e chatter"
         },
         "funFact": {
             "description": "schéckt e zoufällege funfact"
         },
         "gamba": {
-            "usage": "<amount of botties | half | all | eg 20%>",
+            "usage": "<zuel botties | half | all | z. B. 20%>",
             "description": "spill deng botties"
         },
         "give": {
-            "usage": "<user> <amount of botties | half | all | eg 20%>",
+            "usage": "<notzer> <zuel botties | half | all | z. B. 20%>",
             "description": "gëtt deng botties un en aneren notzer"
         },
         "global": {
@@ -1328,30 +1377,30 @@
             "description": "freet ChatGPT eppes"
         },
         "help": {
-            "usage": "<command | category>",
+            "usage": "<command | kategorie>",
             "description": "weist hëllef zu engem command oder lëscht eng kategorie"
         },
         "history": {
             "description": "schéckt e link op recent-messages vun engem kanal"
         },
         "hug": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "ëmfaass een 🤗"
         },
         "id": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "gëtt d'user-ids vun Twitch an (7TV) zeréck"
         },
         "isBanned": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "kuckt ob e notzer an engem kanal verbannt ass"
         },
         "isInChat": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "kuckt ob e notzer an engem kanal ass"
         },
         "insights": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "weist Log-Insights vun engem Notzer an engem Kanal (Wierder, Emotes, éischt/lescht gesinn)"
         },
         "kok": {
@@ -1362,45 +1411,45 @@
             "description": "ännert d'sprooch vum bot am aktuellen kanal"
         },
         "lastLine": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "gëtt déi lëscht geloggt zeil vun engem notzer an engem kanal zeréck"
         },
         "lastTimeout": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "gëtt de lëschte geloggten timeout vun engem notzer an engem kanal zeréck"
         },
         "leaderboard": {
             "description": "weist d'leaderboard vum botties mini-spill"
         },
         "lines": {
-            "usage": "[today | yesterday | month | year | alltime] <channel>",
+            "usage": "[today | yesterday | month | year | alltime] <kanal>",
             "description": "schéckt d'zuel vun de noriichten an engem kanal"
         },
         "linesUser": {
-            "usage": "<user> [today | yesterday | month | year | alltime] <channel>",
+            "usage": "<notzer> [today | yesterday | month | year | alltime] <kanal>",
             "description": "schéckt d'zuel vun de noriichte vun engem notzer an engem kanal"
         },
         "liveMsg": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "mécht live-noriichte fir e streamer un/aus"
         },
         "liveMsgs": {
             "description": "weist all ugemaachte live-noriichten an dësem kanal"
         },
         "livePing": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "pingt dech, wann e streamer live geet"
         },
         "logSearch": {
-            "usage": "<query> [@user] [#channel]",
+            "usage": "<sich> [@notzer] [#kanal]",
             "description": "sicht an de logs vun engem notzer an engem kanal"
         },
         "logging": {
-            "usage": "(<user>)",
+            "usage": "(<notzer>)",
             "description": "mécht logging fir en notzer un/aus"
         },
         "logs": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "schéckt e link op user-logs an engem kanal"
         },
         "loserboard": {
@@ -1415,30 +1464,30 @@
             "description": "pingt all notzer am kanal"
         },
         "math": {
-            "usage": "<math (5*2^2)>",
+            "usage": "<mathé (5*2^2)>",
             "description": "rechent eppes aus"
         },
         "modAge": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "weist de mod-status vun engem notzer an engem kanal"
         },
         "mode": {
             "description": "weist op d'dashboard vum kanal, wou de bot-modus steet"
         },
         "modLookup": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "weist eng lëscht vu kanäl, wou e notzer mod ass"
         },
         "mods": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "weist eng lëscht vun de mods an engem kanal"
         },
         "mostSent": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "gëtt déi am meeschte geschéckt noriicht vun engem notzer an engem kanal zeréck"
         },
         "mostSentChannel": {
-            "usage": "[alltime | today | yesterday | month] <channel>",
+            "usage": "[alltime | today | yesterday | month] <kanal>",
             "description": "gëtt déi am meeschte geschéckt noriicht an engem kanal zeréck"
         },
         "myBible": {
@@ -1448,7 +1497,7 @@
             "description": "weist deng aktiv reminder"
         },
         "nameChanges": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "weist al nimm vun engem notzer"
         },
         "noPing": {
@@ -1459,33 +1508,42 @@
         },
         "notify": {
             "description": "abonnéier benoriichtegungen fir verschidden evenementer",
-            "usage": "<type> (<channel>)"
+            "usage": "<typ> (<kanal>)",
+            "flags": {
+                "in": "ännert d'benoriichtegunge vun engem anere kanal, wou s du mod bass"
+            }
         },
         "notifications": {
             "description": "weist, wat fir benoriichtegungen an dësem kanal aktiv sinn"
         },
         "pingMe": {
             "description": "mellt dech perséinlech fir eng benoriichtegung un, oder hëlt dech ewech",
-            "usage": "<type> (<channel>)"
+            "usage": "<typ> (<kanal>)"
         },
         "unnotify": {
             "description": "mécht eng benoriichtegung fir dëse kanal aus",
-            "usage": "<type> (<channel>)"
+            "usage": "<typ> (<kanal>)",
+            "flags": {
+                "in": "ännert d'benoriichtegunge vun engem anere kanal, wou s du mod bass"
+            }
         },
         "nextBirthday": {
             "description": "weist déi nächst gebuertsdeeg"
         },
         "optOut": {
             "description": "mellt dech of, vun engem oder all commands getraff ze ginn",
-            "usage": "[all | list | <command>]"
+            "usage": "[all | list | <command>] [notzer…] [except:notzer]",
+            "flags": {
+                "except": "schléisst dech fir jiddereen aus ausser dës leit, z. B. except:lucas,zoe"
+            }
         },
         "optIn": {
             "description": "mellt dech erëm un, vun engem oder all commands getraff ze ginn",
-            "usage": "[all | <command>]"
+            "usage": "[all | <command>] [notzer…]"
         },
         "paint": {
-            "usage": "<User | Paint>",
-            "description": "weist informatiounen iwwer eng paint oder déi aktuell paint vun engem notzer"
+            "usage": "<notzer | paint>",
+            "description": "weist eng 7TV- oder JilTV-paint oder déi aktiv paint vun engem notzer, ouni flag op der standard-emote-plattform vum kanal"
         },
         "paste": {
             "description": "link zur susgee-paste"
@@ -1494,11 +1552,11 @@
             "description": "gëtt eng zoufälleg prozentzuel zeréck"
         },
         "permission": {
-            "usage": "[status | default | vip | mod | ambassador | admin | dev] <user>",
+            "usage": "[status | default | vip | mod | ambassador | admin | dev] <notzer>",
             "description": "weist d'bot-berechtegung vun engem notzer oder ännert se"
         },
         "pick": {
-            "usage": "<option 1> <option 2> . . .",
+            "usage": "<optioun 1> <optioun 2> . . .",
             "description": "gëtt e zoufälleg gewielt wuert aus engem text zeréck"
         },
         "ping": {
@@ -1509,22 +1567,22 @@
             "description": "ännert de prefix vum bot (standard ass ?)"
         },
         "presence": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "frëscht deng (7TV) paint an badge op"
         },
         "prestige": {
             "description": "erhéicht däi prestige, fir méi botties ze kréien"
         },
         "pyramid": {
-            "usage": "<amount (1-25)> <text> or stop, to cancel the pyramid",
+            "usage": "<zuel (1-25)> <text> oder stop, fir d'pyramid ofzebriechen",
             "description": "mécht eng pyramid am chat"
         },
         "randLine": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "schéckt eng zoufälleg noriicht vun engem notzer"
         },
         "randLineChannel": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "schéckt eng zoufälleg noriicht aus dem kanal"
         },
         "randomColor": {
@@ -1537,7 +1595,7 @@
             "description": "gëtt all notzer am kanal en timeout mat zoufälleger dauer"
         },
         "receivedSubs": {
-            "usage": "[alltime | today | yesterday | month] <user>",
+            "usage": "[alltime | today | yesterday | month] <notzer>",
             "description": "weist wéi vill geloggt subs e notzer kritt huet"
         },
         "regex": {
@@ -1545,14 +1603,14 @@
             "description": "mécht e regex fir chatterino"
         },
         "remind": {
-            "usage": "<user> <text> (in 6 days 49 minutes) or (on 14.02.2023 15:38)",
+            "usage": "<notzer> <text> (in 6 days 49 minutes) oder (on 14.02.2023 15:38)",
             "description": "mécht e reminder fir en notzer oder dech selwer. reminder kënnen och op eng zäit gesat ginn",
             "usages": {
-                "me": "<text> (in 49 minutes 15 seconds) or (on 14.02.2023 15:38)"
+                "me": "<text> (in 49 minutes 15 seconds) oder (on 14.02.2023 15:38)"
             }
         },
         "say": {
-            "usage": "<channel> <text>",
+            "usage": "<kanal> <text>",
             "description": "seet eppes an engem uginnene chat"
         },
         "scrape": {
@@ -1560,11 +1618,11 @@
             "description": "scrapt e puer daten"
         },
         "seRank": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "weist deng plaz am StreamElements-ranking"
         },
         "seen": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "weist éischt/lescht gesinn an d'Noriichtenzuel vun engem Notzer an engem Kanal"
         },
         "short": {
@@ -1572,7 +1630,7 @@
             "description": "kierzt e link"
         },
         "spam": {
-            "usage": "<amount (1-50)> <message> or stop, to cancel the spam",
+            "usage": "<zuel (1-50)> <noriicht> oder stop, fir de spam ofzebriechen",
             "description": "spammt eng noriicht am chat"
         },
         "split": {
@@ -1584,31 +1642,31 @@
             "description": "féiert eng sql-query aus"
         },
         "stalk": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "gëtt déi lëscht gesinn noriicht vun engem notzer zeréck"
         },
         "stats": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "weist d'botties-stats vun engem notzer"
         },
         "streamInfo": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "gëtt informatiounen iwwer e stream zeréck"
         },
         "subAge": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "weist de substatus vun engem notzer an engem kanal"
         },
         "subGiftPing": {
-            "usage": "(whisper) when subgifts should be announced via whisper",
+            "usage": "(whisper) wann subgifts per whisper gemellt solle ginn",
             "description": "mécht benoriichtegungen un/aus, wann e subgift fir en notzer erkannt gëtt"
         },
         "subGifts": {
-            "usage": "[alltime | today | yesterday | month] <user> <channel>",
+            "usage": "[alltime | today | yesterday | month] <notzer> <kanal>",
             "description": "weist wéi vill subs e notzer an engem kanal verschenkt huet"
         },
         "subInfo": {
-            "usage": "[alltime | today | yesterday | month | date (Format: 2024-06-26)] <channel>",
+            "usage": "[alltime | today | yesterday | month | date (Format: 2024-06-26)] <kanal>",
             "description": "kuckt wéi vill subs an engem kanal verschenkt goufen"
         },
         "suggest": {
@@ -1616,11 +1674,11 @@
             "description": "proposéiert e feature oder mellt e bug"
         },
         "suggestion": {
-            "usage": "[approve | finish | deletesilent] <id> or list",
+            "usage": "[approve | finish | deletesilent] <id> oder list",
             "description": "geréiert virschléi"
         },
         "copySet": {
-            "usage": "<channel / emote-set id>",
+            "usage": "<kanal / emote-set id>",
             "description": "kopéiert en emote-set an en neit set an aktivéiert et"
         },
         "mergeSet": {
@@ -1628,59 +1686,59 @@
             "description": "setzt d'emotes vun engem set an dat aktiivt (oder ugi) set, emotes mam selwechten numm ginn ersat"
         },
         "syncSet": {
-            "usage": "<channel / emote-set id>",
+            "usage": "<kanal / emote-set id>",
             "description": "synchroniséiert dat aktuellt emote-set mat engem kanal oder emote-set"
         },
         "timeouts": {
-            "usage": "[today | alltime] <user> <channel>",
+            "usage": "[today | alltime] <notzer> <kanal>",
             "description": "weist wéi vill timeouts e notzer an engem kanal huet"
         },
         "topBadges": {
-            "description": "weist déi top 5 aktiv (7TV) badges"
+            "description": "weist déi top 10 aktiv 7TV- oder JilTV-badges"
         },
         "topBans": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "weist déi am meeschte verbannte notzer an engem kanal"
         },
         "topChatter": {
-            "usage": "[alltime | today | yesterday | month | date (Format: 2024-06-26)] <channel>",
+            "usage": "[alltime | today | yesterday | month | date (Format: 2024-06-26)] <kanal>",
             "description": "weist déi aktivst chatter an engem kanal"
         },
         "topCommands": {
             "description": "weist déi 10 am meeschte benotzte commands"
         },
         "topPaints": {
-            "description": "weist déi top 5 aktiv (7TV) paints"
+            "description": "weist déi top 10 aktiv 7TV- oder JilTV-paints"
         },
         "topSubGifts": {
-            "usage": "[alltime | today | yesterday | month | date (Format: 2024-06-26)] <channel>",
+            "usage": "[alltime | today | yesterday | month | date (Format: 2024-06-26)] <kanal>",
             "description": "weist d'notzer mat de meeschte subgifts an engem kanal"
         },
         "topTimeouts": {
-            "usage": "[alltime | today | yesterday | month | date (Format: 2024-06-26)] <channel>",
+            "usage": "[alltime | today | yesterday | month | date (Format: 2024-06-26)] <kanal>",
             "description": "weist déi 10 notzer mat de meeschten timeouts an engem kanal"
         },
         "unban": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "entbant en notzer"
         },
         "unbanList": {
-            "usage": "<raw user list url, one user per line>",
+            "usage": "<raw user list url, een notzer pro zeil>",
             "description": "entbant eng lëscht vun notzer"
         },
         "unRemind": {
-            "usage": "<id>",
-            "description": "läscht e reminder"
+            "usage": "<id | last | notzer>",
+            "description": "läscht e reminder per id, däi lëschten oder däi lëschte fir en notzer"
         },
         "updateMsg": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "mécht titel- a kategorie-updates fir e kanal un/aus"
         },
         "updateMsgs": {
             "description": "weist all ugemaachten titel- a kategorie-updates an dësem kanal"
         },
         "user": {
-            "usage": "<User | UserId>",
+            "usage": "<notzer | user-ID>",
             "description": "weist informatiounen iwwer en twitch-notzer"
         },
         "vanish": {
@@ -1690,19 +1748,19 @@
             "description": "test paint/badge-kombinatiounen"
         },
         "vipAge": {
-            "usage": "<user> <channel>",
+            "usage": "<notzer> <kanal>",
             "description": "weist de vip-status vun engem notzer an engem kanal"
         },
         "vipLookup": {
-            "usage": "<user>",
+            "usage": "<notzer>",
             "description": "weist eng lëscht vu kanäl, wou e notzer vip ass"
         },
         "vips": {
-            "usage": "<channel>",
+            "usage": "<kanal>",
             "description": "weist eng lëscht vun de vips an engem kanal"
         },
         "weather": {
-            "usage": "<location> or user <username>",
+            "usage": "<uert> oder user <username>",
             "description": "weist wiederinformatiounen fir en uginnenen uert"
         },
         "whoAddedThisEmote": {
@@ -1710,7 +1768,7 @@
             "description": "weist wien en uginnent emote dobäigesat huet"
         },
         "xd": {
-            "usage": "[restart | pull | load/reload/unload <command> | module <Module>] chainable with ,|",
+            "usage": "[restart | pull | load/reload/unload <command> | module <Module>] chainable mat ,",
             "description": "start de bot nei, pullt vu git, lued commands/moduler nei"
         },
         "y": {
@@ -1718,31 +1776,31 @@
             "description": "Laze only"
         },
         "yoink": {
-            "usage": "<emote> (<new name>)",
+            "usage": "<emote> (<neien numm>)",
             "description": "klaut en emote a setzt et an däi kanal (optional mat alias)"
         },
         "z": {
             "usage": "[add | remove | rename | replace | yoink | import]",
             "description": "Laze only",
             "usages": {
-                "add": "<emote> (<new name>)",
+                "add": "<emote> (<neien numm>)",
                 "remove": "<emote> <emote>",
-                "rename": "<emote> <new name>",
-                "replace": "<old emote> <new emote> (<new name>)",
-                "yoink": "<channel> <emote> (<new name>)",
-                "import": "<Channel / Emote-Set-Id>"
+                "rename": "<emote> <neien numm>",
+                "replace": "<aalt emote> <neit emote> (<neien numm>)",
+                "yoink": "<kanal> <emote> (<neien numm>)",
+                "import": "<kanal / emote-set id>"
             }
         },
         "tldr": {
             "description": "mécht eng zesummefaassung vum aktuellen chat-verlaf."
         },
         "block": {
-            "description": "blockéiert en notzer, datt e dech mat bestëmmte commands net méi als zil huelen kann.",
-            "usage": "<User>"
+            "description": "blockéiert en notzer, sou datt e der keng reminder méi setze kann. d'selwecht wéi ?optout remind <notzer>.",
+            "usage": "<notzer>"
         },
         "unblock": {
-            "description": "hieft d'blockéierung vun engem notzer fir bestëmmt commands op.",
-            "usage": "<User>",
+            "description": "léisst en notzer der erëm reminder setzen. d'selwecht wéi ?optin remind <notzer>.",
+            "usage": "<notzer>",
             "notBlocked": "susgeeDank {user|antiPing} ass net blockéiert.",
             "success": "susgeeOK du hues d'blockéierung vun {user|antiPing} opgehuewen"
         },
@@ -1756,6 +1814,146 @@
         "error": {
             "usage": "[finish | delete] <ID> oder Lëscht",
             "description": "Gespäichert Feeler verwalten"
+        },
+        "setTitle": {
+            "usage": "[neien titel]",
+            "description": "weist oder ännert de stream-titel"
+        },
+        "setGame": {
+            "usage": "[kategorie]",
+            "description": "weist oder ännert d'stream-kategorie"
+        },
+        "timer": {
+            "usage": "[list | add | edit | append | enable | disable | remove | info | test] <numm> <noriicht>",
+            "usages": {
+                "add": "<numm> [interval:<minutten>] [lines:<zuel>] [live:always|online|offline] <noriicht>",
+                "edit": "<numm> [interval:<minutten>] [lines:<zuel>] [live:always|online|offline] [nei noriicht]",
+                "append": "<numm> <nach eng noriicht>",
+                "name": "<numm>"
+            },
+            "description": "noriichten, déi de bot regelméisseg an de chat schéckt",
+            "flags": {
+                "interval": "all wéi vill minutten den timer postt (mindestens 5)",
+                "lines": "wéi vill chat-noriichten zënter dem lëschte post néideg sinn",
+                "live": "wéini den timer postt: always, online oder offline"
+            }
+        },
+        "giveaway": {
+            "description": "giveaways am chat: matmaache per keyword, auslousung mat ofhuelzäit a méi louse fir subs, VIPs a mods",
+            "usage": "[start | stop | draw | reroll | end | cancel | info] <keyword>",
+            "usages": {
+                "start": "<keyword> [duration:5m] [winners:<zuel>] [claim:<sekonnen>] [followage:7d] [accountage:30d] [subluck:<lousen>] [vipluck:<lousen>] [modluck:<lousen>] [subonly:true]",
+                "draw": "[zuel]"
+            },
+            "flags": {
+                "duration": "wéi laang ee matmaache kann, z. B. 5m oder 1h",
+                "winners": "wéi vill gewënner gezu ginn",
+                "claim": "a wéi vill sekonnen d'gewënner sech am chat melle mussen",
+                "followage": "wéi laang d'participanten mindestens follege mussen, z. B. 7d (0 = just follegen)",
+                "accountage": "wéi al den account mindestens muss sinn, z. B. 30d",
+                "subluck": "louse fir subs (1 bis 10)",
+                "vipluck": "louse fir VIPs (1 bis 10)",
+                "modluck": "louse fir mods (1 bis 10)",
+                "subonly": "nëmme subs kënne matmaachen"
+            }
+        },
+        "permit": {
+            "usage": "<notzer> [sekonnen]",
+            "description": "léisst en notzer kuerz laanscht d'filteren, z. B. fir e link"
+        },
+        "immune": {
+            "usage": "[list | add | remove] <notzer>",
+            "description": "hëlt en notzer ganz vun der moderatioun aus"
+        },
+        "resetescalation": {
+            "usage": "<notzer>",
+            "description": "setzt d'eskalatioun vun den timeouts fir en notzer zeréck"
+        },
+        "nuke": {
+            "usage": "<phrase | /regex/> [-r <dauer>] [zeréckkucken] [timeout | timeout:<dauer> | delete | ban]",
+            "description": "bestrooft jiddereen, deen d'phrase viru kuerzem geschriwwen huet. mat -r och nei noriichten"
+        },
+        "undonuke": {
+            "usage": "<id>",
+            "description": "hieft d'timeouts a bans vun engem nuke op"
+        },
+        "clearnuke": {
+            "usage": "[id]",
+            "description": "stoppt lafend nukes"
+        },
+        "cft": {
+            "usage": "<noriicht>",
+            "description": "weist, wat d'moderatioun mat enger noriicht maache géif, ouni eppes ze maachen"
+        },
+        "modstats": {
+            "usage": "[notzer]",
+            "description": "weist d'mod-aktioune vun engem mod an dësem kanal an de lëschten 30 deeg"
+        },
+        "add": {
+            "description": "setzt emotes dobäi, op der standard-plattform vum kanal oder per flag op 7TV, BTTV, FFZ oder JilTV",
+            "usage": "<emote> (<neien numm>) | <emote> <emote> …"
+        },
+        "remove": {
+            "description": "hëlt emotes aus dem kanal ewech",
+            "usage": "<emote> (<emote> …)"
+        },
+        "rename": {
+            "description": "benennt en emote am kanal ëm",
+            "usage": "<emote> <neien numm>"
+        },
+        "replace": {
+            "description": "ersetzt en emote duerch en anert, den numm bleift",
+            "usage": "<aalt emote> <neit emote> (<neien numm>)"
+        },
+        "emoteEditor": {
+            "flags": {
+                "from": "plattform: 7tv, bttv, ffz oder jiltv",
+                "as": "eegenen numm fir d'emote",
+                "7tv": "op 7TV",
+                "bttv": "op BTTV",
+                "ffz": "op FFZ",
+                "jiltv": "op JilTV",
+                "source": "plattform (7tv, bttv, ffz, jiltv) oder kanal, vun deem d'emote kënnt",
+                "in": "féiert d'aktioun an anere kanäl aus, e puer mat komma getrennt (nëmmen admins)"
+            }
+        },
+        "decoration": {
+            "usage": "<notzer | decoration>",
+            "description": "weist eng JilTV-decoration oder déi aktiv decoration vun engem notzer"
+        },
+        "font": {
+            "usage": "<notzer | font>",
+            "description": "weist e JilTV-font oder den aktive font vun engem notzer"
+        },
+        "cosmetics": {
+            "usage": "<notzer>",
+            "description": "weist, wéi vill 7TV- oder JilTV-cosmetics en notzer huet",
+            "flags": {
+                "twitch": "op Twitch",
+                "owners": "no besëtzer amplaz no aktive notzer sortéieren"
+            }
+        },
+        "rarest": {
+            "usage": "[paint | badge | decoration | font]",
+            "description": "weist déi 10 JilTV-cosmetics mat de mannste besëtzer"
+        },
+        "rewards": {
+            "description": "weist déi aktuell méintlech JilTV-rewards"
+        },
+        "jilStats": {
+            "description": "weist, wéi vill notzer, emotes a kanäl JilTV huet"
+        },
+        "jilUser": {
+            "usage": "<notzer>",
+            "description": "sicht en notzer op JilTV"
+        },
+        "jilSa": {
+            "usage": "<notzer>",
+            "description": "weist de supporter-status vun engem notzer op JilTV"
+        },
+        "undo": {
+            "description": "mécht deng lëscht emote-aktioun an dësem kanal réckgängeg, bis zu zwou stonnen duerno",
+            "usage": "(<notzer>)"
         }
     },
     "whisper": {
@@ -1781,8 +1979,8 @@
         "footer": {
             "rightsReserved": "steet a kenger Verbindung mat Twitch",
             "privacy": "dateschutz",
-            "suggestions": "Vorschläge",
-            "changelog": "Changelog"
+            "changelog": "Changelog",
+            "api": "API"
         },
         "pages": {
             "home": {
@@ -1824,7 +2022,7 @@
                         "demos": {
                             "gpt": "Moien @username ! Déi genee Zuel vu Twitch-Botte variéiert, well ëmmer nei entstinn an anerer ophalen. Bekannt Botte sinn z. B. Nightbot, Moobot a Streamlabs Cloudbot – si hëllefen bei Moderatioun, Ëmfroen, Giveaways a méi.",
                             "ezgif": "<ok></ok> <link>https://s.susgee.dev/5C5DH8uz</link>",
-                            "subage": "<glitch></glitch> susgeebot • abonnéiert bei revedtv zënter {months|plural(one|mount, other|méint)} • 57 mount streak • Tier 1 sub • erneiert sech an 2 months, 21 hours and 33 minutes",
+                            "subage": "<glitch></glitch> susgeebot • abonnéiert bei revedtv zënter {months|plural(one|mount, other|méint)} • 57 méint streak • Tier 1 sub • erneiert sech an 2 méint, 21 stonnen a 33 minutten",
                             "short": "<ok></ok> https://s.susgee.dev/abc123",
                             "weather": "📍 Berlin 🇩🇪 🌥️ wieder: Partly cloudy 🌡️ temperatur: 18°C 🌡️ fillt sech un: 17°C 💧 loftfiichtegkeet: 65% 🌬️ wandvitess: 12 km/h 🌅 sonnenopgang: 06:15 🌆 sonnenënnergang: 20:30",
                             "regex": "<ok></ok> Chatterino-Regex: /test/i",
@@ -1903,7 +2101,8 @@
                 "notFoundMessage": "et gëtt kee command mat dësem numm.",
                 "aliases": "Aliase",
                 "permission": "Berechtegung",
-                "cooldown": "Cooldown"
+                "cooldown": "Cooldown",
+                "flags": "Flags"
             },
             "bans": {
                 "description": "sich bans no kanal an/oder notzer",
@@ -1916,7 +2115,6 @@
                 "vod": "VOD",
                 "link": "Link",
                 "logs": "Logs",
-                "itemsLabel": "bans",
                 "findVod": "VOD sichen",
                 "searchingVod": "sich…",
                 "noVod": "kee VOD",
@@ -1929,7 +2127,10 @@
                 "description": "eng sammlung nëtzlech tools fir Twitch-notzer a streamer.",
                 "groups": {
                     "tools": "Tools",
-                    "services": "Servicer"
+                    "services": "Servicer",
+                    "stats": "Stats",
+                    "lookup": "Noliesen",
+                    "testers": "Tester"
                 },
                 "status": {
                     "checking": "préift",
@@ -1984,6 +2185,10 @@
                     "color": {
                         "title": "Farbwähler",
                         "description": "Farbe in Hex oder RGB wählen und als Twitch-Chat-Name vorschauen."
+                    },
+                    "badges": {
+                        "title": "Badge-Notzung",
+                        "description": "Global Twitch-badge-stats, kanal-sichtungen an d'inventar vun engem notzer."
                     },
                     "wrapped": {
                         "title": "Wrapped",
@@ -2046,7 +2251,6 @@
             },
             "seventv": {
                 "metaTitle": "7TV editor-rechter",
-                "title": "7TV editeuren",
                 "editorOf": "editor vun <count>{count}</count> kanäl:"
             },
             "bible": {
@@ -2071,8 +2275,6 @@
             "paint": {
                 "metaTitle": "7TV Paint \"{name}\"",
                 "metaNotFound": "paint konnt net fonnt ginn",
-                "noPaintTitle": "keng paint uginn",
-                "noPaintMessage": "gëff wgl eng paint-ID, e paint-numm oder en Twitch-username an der URL un",
                 "notFoundTitle": "paint konnt net fonnt ginn",
                 "notFoundMessage": "déi gefrote paint existéiert net",
                 "previewPlaceholder": "text fir d'virschau aginn...",
@@ -2108,7 +2310,6 @@
                 "note": "Notiz (optional)",
                 "noteHint": "Firwat ass den aktuellen Text falsch?",
                 "submit": "Areechen",
-                "submitted": "Ageeicht",
                 "empty": "Keng Keys passen op dëse Filter.",
                 "mine": "Deng Areechungen",
                 "mineEmpty": "Du hues nach näischt ageeicht.",
@@ -2163,57 +2364,44 @@
                 "errors": {
                     "save": "Vorschlag konnte nicht gespeichert werden."
                 },
-                "manage": "Manage all"
+                "manage": "All geréieren"
             },
             "emoteUsage": {
-                "metaTitle": "Emote usage",
-                "metaDescription": "See which emotes are used most in a channel or across the whole Susgee network.",
-                "title": "Emote usage",
-                "description": "The most used emotes across the whole network or in one channel, live and by platform.",
+                "metaTitle": "Emote-Notzung",
+                "metaDescription": "Kuck, wéi eng emotes an engem kanal oder am ganze Susgee-netzwierk am meeschte benotzt ginn.",
+                "title": "Emote-Notzung",
+                "description": "Déi meescht benotzt emotes am ganze netzwierk oder an engem kanal, live an no plattform.",
                 "modes": {
-                    "network": "Network",
-                    "channel": "Channel"
+                    "network": "Netzwierk",
+                    "channel": "Kanal"
                 },
-                "channel": "Channel",
-                "channelPlaceholder": "Username or Twitch ID",
-                "search": "Show usage",
-                "refresh": "Refresh",
-                "networkHint": "Live network stats across all logged channels, plus global emotes.",
-                "networkTitle": "Network leaderboard",
-                "networkSubtitle": "Top emotes across every logged channel.",
+                "channel": "Kanal",
+                "channelPlaceholder": "Username oder Twitch-ID",
+                "search": "Notzung weisen",
+                "refresh": "Aktualiséieren",
                 "inactive": "Not in set",
-                "filterSearch": "Filter by emote name or ID…",
-                "empty": "No emotes match these filters.",
-                "showing": "Showing {shown} of {total}",
-                "channelCount": "{count} channels",
-                "stats": {
-                    "emotes": "Emotes",
-                    "uses": "Total uses",
-                    "channelsReached": "Channel hits"
-                },
-                "columns": {
-                    "emote": "Emote",
-                    "uses": "Uses",
-                    "lastUsed": "Last used",
-                    "channels": "Channels"
-                },
+                "filterSearch": "No emote-numm oder ID filteren…",
+                "empty": "Keng emotes passen op dës filteren.",
+                "channelCount": "{count} kanäl",
                 "activeFilter": {
                     "all": "All",
-                    "active": "Active",
-                    "removed": "Removed"
+                    "active": "Aktiv",
+                    "removed": "Ewechgeholl"
+                },
+                "order": {
+                    "desc": "Am meeschte benotzt",
+                    "asc": "Am mannste benotzt"
                 },
                 "errors": {
-                    "noChannel": "Enter a channel username or ID.",
-                    "notFound": "Channel or user not found.",
-                    "notJoined": "That channel is not joined by the bot (logging).",
-                    "rateLimit": "Rate limit hit — try again in a moment.",
-                    "api": "Could not load emote usage."
+                    "noChannel": "Gëff e kanal-username oder eng ID un.",
+                    "notFound": "Kanal oder notzer net fonnt.",
+                    "notJoined": "De bot ass deem kanal net bäigetrueden (logging).",
+                    "rateLimit": "Rate-limit erreecht — probéier et gläich nach eng Kéier.",
+                    "api": "Emote-notzung konnt net geluede ginn."
                 },
                 "platformColumns": {
-                    "globals": "Globals",
-                    "bttvFfz": "BTTV / FFZ / JilTV"
+                    "globals": "Globals"
                 },
-                "lastUsed": "Last used",
                 "live": "Live"
             },
             "changelog": {
@@ -2250,15 +2438,10 @@
                 "filterPlaceholder": "Nach Name filtern…",
                 "loadingCatalog": "7TV-Katalog wird geladen…",
                 "catalogError": "7TV-Katalog konnte nicht geladen werden",
-                "showing": "Zeige {shown} von {total}",
                 "userNotFound": "User nicht gefunden",
-                "noPaint": "Dieser User hat kein aktives 7TV-Paint",
                 "noCosmetics": "Dieser User hat kein aktives 7TV-Paint oder Badge",
                 "apiError": "User konnte nicht geladen werden",
-                "previewText": "Vorschautext",
-                "openShare": "Teilbare Paint-Seite öffnen",
                 "pageStatus": "Säit {page}/{pages} · weisen {shown} vu(n) {total}",
-                "chatPreview": "Chat-Virschau",
                 "scopeOwned": "Eegen",
                 "scopeGlobal": "All",
                 "ownedHint": "Lued engem Twitch-User, fir seng Paints a Badges ze gesinn.",
@@ -2297,90 +2480,167 @@
                 "previewMessage": "Nachricht",
                 "defaultMessage": "hallo chat"
             },
-            "wrapped": {
-                "metaTitle": "Wrapped",
-                "metaDescription": "Däin eegent Joer mat Susgee, op e puer Kaarten.",
-                "title": "Wrapped",
-                "description": "Een Twitch-Account, an d'Joer, dat Susgee wierklech behalen huet.",
-                "username": "Benotzernumm",
-                "go": "Joer weisen",
-                "notFound": "Dësen Account kennt Susgee net.",
-                "optedOut": "Dësen Account huet Logging aus. Dofir gëtt et hei kee Joer.",
-                "failed": "D'Joer konnt grad net geluede ginn.",
-                "invalid": "De Benotzernumm gesäit net richteg aus.",
-                "back": "Zréck",
-                "next": "Weider",
-                "again": "Eng aner Persoun",
-                "introKicker": "Susgee Wrapped",
-                "introBody": "Däin {year}. Alles, wat Susgee dovunner behalen huet.",
-                "messagesKicker": "Messagen",
-                "messagesBody": "Sou dacks hues du {year} geschriwwen. {channels|number} Chaten, op {days|number} Deeg.",
-                "daysKicker": "Deeg",
-                "daysBody": "Op sou engem Dag koumen am Schnëtt {avg|number} Messagen zesummen.",
-                "channelKicker": "Däin Chat",
-                "channelBody": "Hei bass du hänke bliwwen. {count|number} Messagen, {share} Prozent vun allem.",
-                "channelAlso": "Duerno {others}.",
-                "hourKicker": "Liblingsstonn",
-                "hourTitle": "{hour} Auer",
-                "hourBody": "Ëm dës Zäit waars du am haartsten. {count|number} Messagen.",
-                "monthKicker": "Däin Mount",
-                "monthBody": "Méi wéi an all anerem Mount. {count|number} Messagen.",
-                "nightKicker": "Nuetsdéngscht",
-                "nightBody": "Tëscht Mëtternuecht a sechs waars du nach do.",
-                "weekendKicker": "Weekend",
-                "weekendBody": "Samschdeg a Sonndeg hunn hiren Deel ofkritt.",
-                "emotesKicker": "Emotes",
-                "emotesBody": "Dat koum am heefegsten. A {count|number} Messagen stoung iwwerhaapt en Emote.",
-                "stvKicker": "7TV",
-                "stvBody": "Dësen 7TV-Emote koum am heefegsten.",
-                "weekdayKicker": "Däin Wochendag",
-                "weekdayBody": "Un engem {weekday} koum am meeschte vun dir.",
-                "busiestKicker": "Däin Dag",
-                "busiestBody": "Den {day} hues du den Chat iwwerholl. {count|number} Messagen.",
-                "streakKicker": "Serie",
-                "streakBody": "Deeg hannereneen, ouni eng Paus.",
-                "badgeKicker": "Badge",
-                "badgeBody": "Bei {count|number} Messagen war dat un.",
-                "palKicker": "Verschenkt un",
-                "palBody": "{count|number} Mol Botties un {login}.",
-                "biggestKicker": "Gréisste Gewënn",
-                "biggestBody": "Sou vill Botties op eemol.",
-                "dailiesKicker": "Dailies",
-                "dailiesBody": "{dailies|number} Daily-Bonusen a {treasures|number} Këschten.",
-                "sharedKicker": "Weiderginn",
-                "sharedBody": "{given|number} Mol Botties verschenkt, {received|number} Mol der kritt.",
-                "prestigeKicker": "Prestige",
-                "prestigeBody": "Sou dacks hues du {year} Prestige gemaach.",
-                "afkKicker": "AFK",
-                "afkBody": "Sou dacks bass du {year} aus dem AFK zréckkomm.",
-                "monthsKicker": "Abo-Méint",
-                "monthsBody": "Déi längst Abo-Serie, déi Susgee {year} gesinn huet.",
-                "namesKicker": "Nimm",
-                "namesOne": "Dëst Joer hues du {name} geheescht.",
-                "namesMany": "Vun {first} op {last}.",
-                "bottiesKicker": "Botties",
-                "bottiesRate": "{wins|number} gewonnen, {losses|number} verluer.",
-                "bottiesExtra": "{dailies|number} Daily-Bonusen, {treasures|number} Këschten, {given|number} verschenkt, {received|number} kritt.",
-                "bottiesChannel": "Am léifsten an {channel}.",
-                "bottiesQuiet": "{dailies|number} Daily-Bonusen a {prestige|number} Prestige.",
-                "hugsKicker": "Ëmaarmungen",
-                "hugsBody": "Sou dacks hues du een ëmaarmt. Gezielt iwwer déi ganz Zäit, net nëmmen {year}.",
-                "remindersKicker": "Erënnerungen",
-                "remindersBody": "Erënnerungen, déi du {year} geschéckt hues.",
-                "commandsKicker": "Befehler",
-                "commandsBody": "{count|number} Mol. Donieft {others}.",
-                "commandsOnly": "{count|number} Mol am {year}.",
-                "subsKicker": "Subs",
-                "subsBody": "Subs, déi Susgee {year} fir dësen Account gesinn huet.",
-                "giftsKicker": "Kaddoen",
-                "giftsBody": "Subs, déi du {year} verschenkt hues.",
-                "timeoutsKicker": "Timeouts",
-                "timeoutsBody": "{year} zesummen {minutes|number} Minutten am Timeout.",
-                "timeoutsShort": "{year} zesummen manner wéi eng Minutt am Timeout.",
-                "outroKicker": "Dat war {year}",
-                "outroBody": "Bis déi nächst Kéier am Chat.",
-                "emptyBody": "Fir {year} huet Susgee vun dësem Account bal näischt opgeschriwwen.",
-                "lastSeen": "Fir d'lescht gesinn an {channel}."
+            "badges": {
+                "metaTitle": "Twitch-badges",
+                "metaDescription": "Wéi eng Twitch-badges am meeschte gedroe ginn, wat an engem chat opdaucht, a wat eng persoun huet.",
+                "title": "Twitch-badges",
+                "description": "Déi heefegst badges, een eenzelen chat oder d'badges vun enger persoun.",
+                "modes": {
+                    "global": "Am heefegsten",
+                    "channel": "Ee chat",
+                    "user": "Eng persoun"
+                },
+                "hints": {
+                    "global": "Weltwäit ranglëscht. Déi grouss zuel follegt der auswiel hei drënner.",
+                    "channel": "Badges, déi an dësem chat an der gewielter zäit gedroe goufen. D'zuel sinn ënnerschiddlech leit.",
+                    "user": "Wat dës persoun am chat gedroen huet, a wat beim lëschten inventar-check do war."
+                },
+                "sortHelp": {
+                    "worn": "Ënnerschiddlech accounts, déi d'badge mindestens eemol am chat gedroen hunn.",
+                    "held": "Gepréift accounts, déi d'badge am inventar hunn. Net gepréift accounts ginn net gezielt.",
+                    "active": "Accounts, déi et an de lëschten {days} deeg am chat gedroen hunn."
+                },
+                "summary": "{worn} hunn et am chat gedroen. {held} hunn et am inventar.",
+                "channel": "Kanal",
+                "channelPlaceholder": "Username oder Twitch-ID",
+                "user": "Notzer",
+                "userPlaceholder": "Username oder Twitch-ID",
+                "search": "Badges weisen",
+                "refresh": "Aktualiséieren",
+                "filterSearch": "Badges sichen…",
+                "peopleSearch": "No login filteren…",
+                "empty": "Keng badges passen op dës filteren.",
+                "peopleEmpty": "Keen an dëser lëscht.",
+                "showing": "Weist {shown} vun {total}",
+                "back": "Zeréck",
+                "loading": "Badge-index gëtt gelueden…",
+                "loadMore": "Méi lueden",
+                "untracked": "Dat ass e kanal-badge, z. B. subscriber oder bits. Dofir gëtt et keng weltwäit ranglëscht. D'zuele gëllen nëmme fir de chat, vun deem s du komm bass.",
+                "heldUnchecked": "Den inventar gouf nach net gepréift. Wat dës persoun am chat gedroen huet, steet ënner „Gedroen“.",
+                "checkedAt": "Gepréift {date}",
+                "computedAt": "Stand {date}",
+                "window": "Lëscht {days} deeg",
+                "sections": {
+                    "worn": "Gedroen",
+                    "held": "Am inventar"
+                },
+                "order": {
+                    "desc": "Meescht fir d'éischt",
+                    "asc": "Mannst fir d'éischt"
+                },
+                "sort": {
+                    "held": "Besëtzen",
+                    "worn": "Gedroen",
+                    "active": "Aktiv ({days} deeg)"
+                },
+                "metrics": {
+                    "held": "am inventar",
+                    "worn": "am chat gedroen",
+                    "active": "aktiv",
+                    "messages": "Noriichten",
+                    "wearers": "Leit",
+                    "firstSeen": "Fir d'éischt gesinn",
+                    "lastSeen": "Fir d'lescht gesinn"
+                },
+                "stats": {
+                    "tracked": "Badges",
+                    "trackedHint": "All versioun zielt eenzeln",
+                    "checked": "Inventare gepréift",
+                    "checkedHint": "Nëmmen dës accounts hunn eng inventar-zuel",
+                    "trackingSince": "Beobachtet zënter",
+                    "liveSince": "Deeglech zuelen zënter"
+                },
+                "people": {
+                    "owners": "Gedroen",
+                    "holders": "Am inventar",
+                    "ownersHelp": "Dës accounts hunn d'badge am chat gedroen.",
+                    "holdersHelp": "Dës accounts haten et am inventar.",
+                    "recent": "Viru kuerzem aktiv",
+                    "first": "Fir d'éischt gesinn",
+                    "allVersions": "All versiounen"
+                },
+                "chart": "Un dësen deeg gedroen",
+                "chartEmpty": "An dësem zäitraum huet keen d'badge gedroen.",
+                "errors": {
+                    "noQuery": "Gëff en username oder eng Twitch-ID un.",
+                    "notFound": "Kanal, notzer oder badge net fonnt.",
+                    "rateLimit": "Rate-limit erreecht — probéier et gläich nach eng Kéier.",
+                    "invalidLogin": "Login-filtere benotzen nëmme buschtawen, zuelen an ënnerstrécher.",
+                    "api": "Badge-stats konnte net geluede ginn."
+                }
+            },
+            "channelProfile": {
+                "title": "{name}",
+                "description": "Wat Susgeebot am kanal vun {name} mécht: astellungen, commands, benoriichtegungen an emotes.",
+                "private": "Dëse kanal huet säin ëffentlecht profil ausgeschalt.",
+                "live": "Live",
+                "offline": "Offline",
+                "partner": "Partner",
+                "affiliate": "Affiliate",
+                "openTwitch": "Twitch",
+                "wrappedKicker": "Susgee Wrapped {year}",
+                "wrappedTitle": "D'joer am chat vun {name}",
+                "wrappedCta": "Opmaachen",
+                "stats": {
+                    "commands": "Commands, lëscht 7 deeg",
+                    "commandsSub": "vun {users} chatter",
+                    "custom": "Custom commands",
+                    "builtins": "Agebaut commands",
+                    "builtinsSub": "vun {total} aktiv",
+                    "since": "Susgeebot hei zënter",
+                    "sinceSub": "{days} deeg",
+                    "hidden": "verstoppt",
+                    "customSub": "ëffentlech"
+                },
+                "settingsTitle": "Astellungen",
+                "settings": {
+                    "prefix": "Prefix",
+                    "language": "Sprooch",
+                    "botMode": "Bot",
+                    "commandsWhenLive": "Commands wann live",
+                    "commandsWhenOffline": "Commands wann offline",
+                    "notificationsWhenLive": "Benoriichtegunge wann live",
+                    "birthdayGreetings": "Gebuertsdagsnoriichten",
+                    "bottiesReminder": "Botties-reminder",
+                    "logging": "Chat-logging"
+                },
+                "botModes": {
+                    "active": "aktiv",
+                    "stvOnly": "nëmmen 7TV",
+                    "off": "aus"
+                },
+                "on": "un",
+                "off": "aus",
+                "topCommands": "Am meeschte benotzt, lëscht 7 deeg",
+                "topCommandsEmpty": "An de lëschte 7 deeg gouf kee command benotzt.",
+                "hiddenStats": "Verstoppt, dëse kanal ass vu lookups verstoppt.",
+                "customCommands": "Custom commands",
+                "customAll": "All custom commands",
+                "emotes": "Top-emotes",
+                "emotesEmpty": "Nach keng emote-notzung erfaasst.",
+                "emotesMore": "All emotes",
+                "notifications": "Benoriichtegungen",
+                "notificationsEmpty": "Keng global benoriichtegungen.",
+                "own": {
+                    "dashboard": "Dashboard",
+                    "private": "Däin ëffentlecht profil ass aus, nëmmen du gesäis dësen hiweis. Du kanns et am dashboard ënner Privatsphär aschalten.",
+                    "wrappedTitle": "Däi joer am chat",
+                    "since": "Susgeebot bei dir zënter",
+                    "settingsTitle": "Deng astellungen",
+                    "settingsEdit": "Am dashboard änneren",
+                    "customEdit": "Am dashboard beaarbechten",
+                    "hiddenStats": "Verstoppt, well däi kanal vu lookups verstoppt ass.",
+                    "emotesEmpty": "An dengem chat gouf nach keng emote-notzung erfaasst.",
+                    "notificationsEmpty": "Du kriss nach keng global benoriichtegungen.",
+                    "notificationsEdit": "Benoriichtegungen ariichten"
+                }
+            },
+            "jiltv": {
+                "paintMetaTitle": "JilTV-paint \"{name}\"",
+                "fontMetaTitle": "JilTV-font \"{name}\"",
+                "fontName": "Font-numm:",
+                "fontNotFoundTitle": "Font net fonnt",
+                "fontNotFoundMessage": "De gefrote font existéiert net"
             }
         },
         "common": {
@@ -2401,7 +2661,7 @@
             "chars": "{used} / {limit}",
             "id": "ID:",
             "new": "nei",
-            "showMore": "Show more ({shown} of {total})"
+            "showMore": "Méi weisen ({shown} vun {total})"
         },
         "nav": {
             "commands": "Commands",
@@ -2419,7 +2679,7 @@
             "language": "Sprooch",
             "admin": "Admin",
             "suggestions": "Virschléi",
-            "back": "Back"
+            "back": "Zeréck"
         },
         "errors": {
             "badRequest": {
@@ -2485,10 +2745,11 @@
             "live": "Live & offline",
             "title": "Titel- & kategoriewiessel",
             "bans": "Bans & Timeouts",
-            "emotes": "7TV emote-ännerungen",
+            "emotes": "emote-ännerungen",
             "subgift": "Subgifts",
             "affiliate": "Affiliate-status",
             "7tv": "7TV-Cosmetics & global Emotes",
+            "jiltv": "JilTV cosmetics",
             "twitchglobals": "Twitch global Emotes & Badges",
             "blog": "Twitch-blog",
             "changelog": "Twitch-changelog",
@@ -2520,11 +2781,33 @@
             "saveAlert": "den alert konnt net gespäichert ginn.",
             "removeAlert": "den alert konnt net ausgemaach ginn.",
             "loadAudit": "de verlaf konnt net geluede ginn.",
-            "lookupChannelEmoteUsage": "Failed to load channel emote usage.",
-            "lookupNetworkEmoteUsage": "Failed to load network emote usage.",
+            "lookupChannelEmoteUsage": "Kanal-emote-notzung konnt net geluede ginn.",
+            "lookupNetworkEmoteUsage": "Netzwierk-emote-notzung konnt net geluede ginn.",
             "loadApiUsage": "d'API-notzung konnt net geluede ginn.",
             "lookupPaint": "Paint konnte nicht geladen werden",
-            "lookupSevenTvEmotes": "7TV-Emotes konnten net gesicht ginn."
+            "lookupSevenTvEmotes": "7TV-Emotes konnten net gesicht ginn.",
+            "searchCategories": "D'kategorie konnten net gesicht ginn.",
+            "previewImport": "D'commands konnten net geluede ginn.",
+            "runImport": "Den import huet net geklappt.",
+            "loadRewards": "D'beloununge konnten net geluede ginn.",
+            "loadGiveaways": "D'giveaways konnten net geluede ginn.",
+            "startGiveaway": "D'giveaway konnt net gestart ginn.",
+            "giveawayAction": "D'giveaway konnt net geännert ginn.",
+            "giveawayTicket": "D'live-verbindung konnt net opgebaut ginn.",
+            "saveModeration": "D'moderatioun konnt net gespäichert ginn.",
+            "addModerationPhrase": "D'phrase konnt net dobäigesat ginn.",
+            "removeModerationPhrase": "D'phrase konnt net ewechgeholl ginn.",
+            "saveKeyword": "D'keyword konnt net gespäichert ginn.",
+            "deleteKeyword": "D'keyword konnt net geläscht ginn.",
+            "addModerationImmune": "Den notzer konnt net ausgeholl ginn.",
+            "removeModerationImmune": "Den notzer konnt net ewechgeholl ginn.",
+            "testModeration": "Den test huet net geklappt.",
+            "loadModerationLog": "De log konnt net geluede ginn.",
+            "loadBlockedTerms": "d'blocked terms konnten net geluede ginn.",
+            "blockedTerms": "d'blocked terms konnten net geännert ginn.",
+            "loadModStats": "d'mod-stats konnten net geluede ginn.",
+            "exportModStats": "den export huet net geklappt.",
+            "undoModAction": "dat konnt net réckgängeg gemaach ginn."
         },
         "dashboard": {
             "title": "Dashboard",
@@ -2540,13 +2823,16 @@
                 "alerts": "Events",
                 "notifications": "Benoriichtegungen",
                 "joinFirst": "disponibel, soubal Susgeebot dësem kanal bäigetrueden ass",
-                "audit": "Verlaf"
+                "audit": "Verlaf",
+                "moderation": "Moderatioun",
+                "modstats": "Mod-stats"
             },
             "selector": {
                 "label": "Kanal",
                 "you": "(Du)",
                 "adminAccess": "admin-zougang",
-                "suspended": "gespaart"
+                "suspended": "gespaart",
+                "mod": "(Mod)"
             },
             "join": {
                 "title": "Susgeebot verbannen",
@@ -2569,7 +2855,7 @@
                 "title": "Allgemeng",
                 "prefix": "Command-prefix",
                 "prefixPlaceholder": "z. B. !",
-                "prefixError": "max 15 zeechen, däerf net mat . oder / ufänken",
+                "prefixError": "max 15 zeechen, keng espaces, däerf net mat . oder / ufänken",
                 "language": "Kanal-sprooch",
                 "disabled": "Bot ausgemaach",
                 "disabledHint": "näischt äntwert, näischt gëtt gepost. déi aner astellunge bleiwen wéi se sinn.",
@@ -2593,34 +2879,51 @@
                 "title": "Privatsphär",
                 "logging": "noriichten an mengem kanal loggen",
                 "hideFromLookups": "mäi kanal bei ofroen verstoppen",
-                "hideFromLookupsHint": "de kanal taucht net méi an ?ac-lëschten oder an der ban-sich op. commands am kanal selwer lafe weider."
+                "hideFromLookupsHint": "de kanal taucht net méi an ?ac-lëschten oder an der ban-sich op. commands am kanal selwer lafe weider.",
+                "publicProfile": "Ëffentlech profilsäit",
+                "publicProfileHint": "weist commands, benoriichtegungen an emotes vun dengem kanal op susgee.dev/c/{login}. ausgeschalt bleift nëmmen däin numm siichtbar."
             },
             "autoMessages": {
-                "title": "Automatesch noriichten",
                 "birthdayGreetings": "Gebuertsdagsnoriichten",
                 "bottiesReminder": "Botties-reminder"
             },
             "alerts": {
                 "title": "Events",
-                "description": "Susgeebot mellt subs, geschenker, bits-badges a raids an däinem chat. eidel noriicht heescht standardtext.",
-                "affiliateOnly": "events gëtt et fir affiliate- a partner-kanäl.",
+                "description": "Susgeebot mellt subs, bits, raids, follows, shoutouts, hype trains, belounungen a reklammpausen an dengem chat. eidel noriicht heescht standardtext.",
+                "affiliateOnly": "alerts fir subs, bits, raids a co. gëtt et nëmme fir affiliate- a partner-kanäl. giveaways kanns du trotzdem starten.",
                 "minValue": {
                     "raid": "ab esou ville zuschauer",
-                    "bits": "ab esou ville bits"
+                    "bits": "ab esou ville bits",
+                    "shoutout": "ab esou ville zuschauer",
+                    "charity": "ab dësem betrag"
                 },
                 "types": {
                     "sub": "Nei subs",
                     "resub": "Resubs",
                     "gift": "Verschenkt subs",
                     "raid": "Raids",
-                    "bits": "Bits"
+                    "bits": "Bits",
+                    "follow": "Follows",
+                    "shoutout": "Shoutouts",
+                    "charity": "Spenden",
+                    "hypetrain": "Hype-train start",
+                    "hypetrainend": "Hype-train enn",
+                    "redemption": "Belounungen",
+                    "adbreak": "Reklammpausen"
                 },
                 "hints": {
                     "sub": "een abonnéiert fir d'éischt Kéier",
                     "resub": "een erneiert säi sub",
                     "gift": "een verschenkt een oder méi subs",
                     "raid": "en anere kanal raidet däinen",
-                    "bits": "een cheert bits"
+                    "bits": "een cheert bits",
+                    "follow": "nei follower, all 30 sekonnen an enger noriicht gesammelt",
+                    "shoutout": "en anere kanal gëtt dir e shoutout",
+                    "charity": "een spent iwwer Twitch Charity",
+                    "hypetrain": "en hype train start",
+                    "hypetrainend": "en hype train ass eriwwer",
+                    "redemption": "een léist eng kanalpunkte-belounung an",
+                    "adbreak": "eng reklammpaus fänkt un"
                 },
                 "message": "noriicht fir {type}",
                 "variables": "Variabelen",
@@ -2631,7 +2934,24 @@
                 "saveAndEnable": "späicheren an aschalten",
                 "from": {
                     "raid": "ab {value} zuschauer",
-                    "bits": "ab {value} bits"
+                    "bits": "ab {value} bits",
+                    "shoutout": "ab {value} zuschauer",
+                    "charity": "ab {value}"
+                },
+                "requires": {
+                    "mod": "Susgeebot muss mod an dengem kanal sinn",
+                    "scope": "brauch deng zoustëmmung beim login"
+                },
+                "denied": {
+                    "mod": "Twitch refuséiert dat: maach Susgeebot zum mod a schalt den alert nei an.",
+                    "scope": "Twitch refuséiert dat: mell dech nei un a schalt den alert nei an."
+                },
+                "rewards": {
+                    "title": "Belounungen",
+                    "loading": "beloununge ginn gelueden …",
+                    "empty": "du hues keng eege belounungen.",
+                    "all": "näischt ausgewielt: de bot mellt all belounungen.",
+                    "selected": "de bot mellt nëmmen déi {count} ausgewielte belounungen."
                 }
             },
             "ambassadors": {
@@ -2714,7 +3034,8 @@
                     "aliases": "weider trigger fir dee selwechte command, héchstens {limit}",
                     "count": "aktuell wäert vun $(count). setz en op eng zuel, fir e zeréckzesetzen",
                     "enabled": "en ausgemaache command bleift gespäichert, äntwert awer net",
-                    "public": "ëffentlech commands stinn op denger ëffentlecher command-säit"
+                    "public": "ëffentlech commands stinn op denger ëffentlecher command-säit",
+                    "userCooldown": "wéi laang dee selwechte notzer waarde muss. 0 heescht kee cooldown pro notzer"
                 },
                 "count": "Zieler",
                 "linked": "leeft {name} vun {channel}",
@@ -2740,7 +3061,16 @@
                     "date": "aktuellen datum an enger IANA-zäitzon (standard UTC)",
                     "count": "zielt bei all benotzung ëm eens erop",
                     "customApi": "daten vun enger externer URL huelen (nëmmen erlaabte hosts). d'URL däerf all variabel enthalen, och argumenter wéi $(1) - all wäert gëtt URL-kodéiert",
-                    "allowlist": "custom API allowlist (ufroen dobaussen ginn blockéiert). kontaktéier eis, wann s du eng ergänzung brauchs"
+                    "allowlist": "custom API allowlist (ufroen dobaussen ginn blockéiert). kontaktéier eis, wann s du eng ergänzung brauchs",
+                    "counters": "benannt zieler, déi méi commands deele kënnen. increment zielt ëm eent oder ëm déi uginn zuel erop",
+                    "if": "konditioun mat ==, !=, <, >, <=, >= oder contains. text mat komma kënnt an \"…\"",
+                    "math": "rechent den ausdrock aus",
+                    "uptime": "wéi laang de stream leeft oder wéi laang e schonn offline ass",
+                    "followage": "wéi laang den ofsender oder den uginnen notzer follegt",
+                    "accountage": "wéi al den account vum ofsender oder vum uginnen notzer ass",
+                    "randomChatter": "en zoufällegen notzer, deen grad am chat ass",
+                    "urlencode": "kodéiert text fir eng URL. querystring kodéiert all argumenter",
+                    "setStream": "ännert titel oder kategorie. geet nëmmen, wann e mod de command benotzt"
                 },
                 "docsExamples": {
                     "channel": "Wëllkomm am Stream vu $(channel)!",
@@ -2760,8 +3090,19 @@
                     "count": "$(channel) huet schonn $(count) Mol eppes Frogewierdeges gesot",
                     "customApi1": "$(channel) huet $(customapi https://decapi.me/twitch/followcount/$(channel)) Follower!",
                     "customApi2": "$(user) follegt zanter $(customapi https://decapi.me/twitch/followage/$(channel)/$(user))",
-                    "customApi3": "$(1) ass live: $(customapi https://decapi.me/twitch/status/$(1))"
-                }
+                    "customApi3": "$(1) ass live: $(customapi https://decapi.me/twitch/status/$(1))",
+                    "counters": "Doudeger: $(count.increment deaths)",
+                    "if1": "$(if $(1) == moien, Moien $(sender)!, Äddi $(sender))",
+                    "if2": "$(if $(count.get deaths) > 10, \"Uff, schonn $(count.get deaths)\", Alles gutt)",
+                    "math": "$(1) Euro sinn $(math $(1) * 1.08) Dollar",
+                    "uptime": "$(channel) ass zanter $(uptime) live",
+                    "followage": "$(sender) follegt zanter $(followage)",
+                    "accountage": "Däin Account ass $(accountage) al",
+                    "randomChatter": "$(sender) dréckt $(chatters.random)",
+                    "urlencode": "$(customapi https://decapi.me/youtube/latest_video?id=$(urlencode $(1)))",
+                    "setStream": "Neien Titel: $(settitle $(1:))"
+                },
+                "userCooldown": "Cooldown pro notzer (sekonnen)"
             },
             "builtin": {
                 "title": "Built-in Commands",
@@ -2780,7 +3121,10 @@
                     "spam": "Spam",
                     "rude": "Derb",
                     "botties": "Botties"
-                }
+                },
+                "uses": "Benotzungen: {count}",
+                "usesHint": "benotzungen an de leschten 30 deeg",
+                "sortByUse": "Am meeschte benotzt fir d'éischt"
             },
             "notifications": {
                 "announcements": "Kanal-ukënnegungen",
@@ -2826,7 +3170,8 @@
                     "commands": "Commands",
                     "alerts": "Events",
                     "notifications": "Benoriichtegungen",
-                    "settings": "Astellungen"
+                    "settings": "Astellungen",
+                    "moderation": "Moderatioun"
                 },
                 "persons": "Jiddereen",
                 "bot": "Susgeebot",
@@ -2845,13 +3190,18 @@
                     "reply": "Als äntwert",
                     "action": "Als /me",
                     "liveState": "Äntwert",
-                    "hideFromLookups": "Hide channel from lookups",
-                    "logging": "Log messages",
-                    "commandsWhenLive": "Commands while live",
-                    "commandsWhenOffline": "Commands while offline"
+                    "hideFromLookups": "Kanal bei ofroe verstoppen",
+                    "logging": "Noriichte loggen",
+                    "commandsWhenLive": "Commands wann live",
+                    "commandsWhenOffline": "Commands wann offline",
+                    "messages": "Noriichten",
+                    "minutes": "Intervall",
+                    "minLines": "Mindestens noriichten",
+                    "rewards": "Belounungen",
+                    "automod": "AutoMod och préiwen",
+                    "escalation": "Eskalatioun"
                 },
                 "values": {
-                    "on": "un",
                     "off": "aus",
                     "empty": "eidel",
                     "defaultText": "standardtext",
@@ -2872,7 +3222,8 @@
                         "aliases": "aliase vun {name}: {aliases}",
                         "aliasesCleared": "all aliase vun {name} ewechgeholl",
                         "link": "command {name} mat {command} vun {channel} verlinkt",
-                        "copy": "command {name} vun {channel} kopéiert"
+                        "copy": "command {name} vun {channel} kopéiert",
+                        "import": "command {name} vun {source} importéiert"
                     },
                     "builtin": {
                         "enable": "{name} ugemaach",
@@ -2911,8 +3262,525 @@
                         "part": "Susgeebot huet de kanal verlooss",
                         "rejoin": "Susgeebot ass dem kanal erëm bäigetrueden",
                         "downgrade": "Susgeebot op logging zeréckgestuft: {reason}"
+                    },
+                    "timer": {
+                        "create": "timer {name} erstallt (all {minutes} min)",
+                        "update": "timer {name} geännert: {changes}",
+                        "saved": "timer {name} gespäichert",
+                        "delete": "timer {name} geläscht"
+                    },
+                    "stream": {
+                        "title": "titel vun {before} op {after} geännert",
+                        "game": "kategorie vun {before} op {after} geännert"
+                    },
+                    "giveaway": {
+                        "start": "giveaway {keyword} gestart",
+                        "close": "deelnam u {keyword} zougemaach ({entries} participanten)",
+                        "draw": "bei {keyword} gezunn: {winners}",
+                        "reroll": "bei {keyword} nei gezunn amplaz {replaced}: {winners}",
+                        "end": "giveaway {keyword} ofgeschloss ({entries} participanten)",
+                        "cancel": "giveaway {keyword} ofgebrach ({entries} participanten)"
+                    },
+                    "moderation": {
+                        "settings": "moderatioun geännert: {changes}",
+                        "settingsSaved": "moderatioun gespäichert",
+                        "settingsFilters": "filteren {filters}",
+                        "settingsLinks": "erlaabt domainen",
+                        "settingsProtection": "bot-schutz",
+                        "phrase": {
+                            "add": "phras {phrase} gespaart",
+                            "remove": "phras {phrase} fräigeschalt"
+                        },
+                        "keyword": {
+                            "create": "keyword {name} erstallt",
+                            "update": "keyword {name} geännert",
+                            "delete": "keyword {name} geläscht"
+                        },
+                        "immune": {
+                            "add": "{user} vun der moderatioun ausgeholl",
+                            "remove": "{user} gëtt erëm moderéiert"
+                        },
+                        "blockedTerms": {
+                            "add": "{count} Twitch blocked terms dobäigesat",
+                            "copy": "{count} Twitch blocked terms an d'phrase kopéiert",
+                            "replace": "Twitch blocked terms duerch {count} eege phrasen ersat",
+                            "remove": "{count} Twitch blocked terms geläscht"
+                        }
+                    },
+                    "modstats": {
+                        "undo": {
+                            "ban": "{user} iwwer d'mod-stats entbannt",
+                            "timeout": "timeout vun {user} iwwer d'mod-stats opgehuewen"
+                        }
                     }
                 }
+            },
+            "timers": {
+                "title": "Timer",
+                "description": "noriichten, déi de bot regelméisseg an de chat schéckt, soulaang de chat aktiv ass.",
+                "add": "timer dobäisetzen",
+                "empty": "nach keng timer.",
+                "timer": "Timer",
+                "schedule": "Intervall",
+                "every": "all {minutes} min, ab {lines} noriichten",
+                "moreMessages": "+{count} weider noriichten",
+                "enable": "{name} aktivéieren",
+                "edit": "{name} änneren",
+                "delete": "{name} läschen",
+                "editTitle": "{name} änneren",
+                "name": "Numm",
+                "namePlaceholder": "z. B. discord",
+                "message": "Noriicht {number}",
+                "messagePlaceholder": "wat de bot schreiwe soll",
+                "removeMessage": "noriicht {number} ewechhuelen",
+                "addMessage": "Weider noriicht",
+                "minutes": "Intervall (minutten)",
+                "minLines": "Mindestens noriichten",
+                "liveState": "posten, wann de stream",
+                "hints": {
+                    "name": "nëmme fir dech, fir datt s du den timer am chat mat ?timer uschwätze kanns",
+                    "messages": "méi noriichte wiesselen sech of, héchstens {limit}",
+                    "personal": "keen léist en timer aus: $(sender), $(user) an argumenter bleiwen eidel",
+                    "minutes": "tëscht {min} an {max} minutten",
+                    "minLines": "esou vill chat-noriichte musse zënter dem leschte post komm sinn"
+                },
+                "footnote": "de bot post héchstens een timer pro kanal pro minutt. am chat geet et och mat ?timer."
+            },
+            "stream": {
+                "title": "Stream",
+                "description": "titel a kategorie änneren, ouni d'Twitch-dashboard opzemaachen.",
+                "locked": "de streamer muss sech eemol nei bei susgee umellen, ier titel a kategorie geännert kënne ginn.",
+                "streamTitle": "Titel",
+                "category": "Kategorie sichen",
+                "noCategory": "keng kategorie",
+                "current": "Aktuell: {game}",
+                "saved": "gespäichert.",
+                "pending": "ausgewielt: {game}. gëtt beim späicheren iwwerholl."
+            },
+            "emotes": {
+                "title": "Emotes",
+                "platform": "Standard-plattform fir ?add",
+                "comingSoon": "(kënnt geschwënn)",
+                "editor": "Susgeebot ass editor",
+                "notEditor": "Susgeebot ass keen editor",
+                "addEditor": "Susgeebot als editor dobäisetzen",
+                "unknown": "status onbekannt",
+                "flagsHint": "flags wéi -7tv, -bttv oder from:bttv funktionéieren nach ëmmer, egal wéi eng plattform hei agestallt ass.",
+                "connect": "mat {platform} verbannen",
+                "connected": "verbonnen als {account}",
+                "disconnect": "Trennen",
+                "notConnected": "net verbonnen",
+                "ownerOnly": "nëmmen de broadcaster kann verbannen",
+                "openLink": "säit nach eng kéier opmaachen",
+                "waiting": "waart op d'bestätegung",
+                "denied": "d'verbindung gouf refuséiert.",
+                "expired": "de code ass ofgelaf, probéier et nach eng Kéier.",
+                "wrongAccount": "dësen {platform}-account gehéiert net zu dësem kanal.",
+                "compareCode": "d'säit {url} ass op. vergläich de code do a bestätegt.",
+                "failed": "d'verbindung huet net geklappt, probéier et nach eng Kéier."
+            },
+            "import": {
+                "open": "Importéieren",
+                "title": "Commands importéieren",
+                "description": "hëlt déi ëffentlech commands vun {channel} aus engem anere bot. bestoend commands bleiwen esou wéi se sinn.",
+                "source": "Bot",
+                "prefix": "Prefix",
+                "load": "Lueden",
+                "empty": "do goufe keng commands fonnt.",
+                "hint": "variabelen ginn iwwersat, wou et geet. commands mat enger warnung solls du nom import kontrolléieren.",
+                "run": "{count} importéieren",
+                "close": "Zoumaachen",
+                "done": "{imported} importéiert, {skipped} iwwersprongen.",
+                "sources": {
+                    "nightbot": "Nightbot",
+                    "streamelements": "StreamElements",
+                    "fossabot": "Fossabot",
+                    "moobot": "Moobot"
+                },
+                "warnings": {
+                    "name": "Ongëltegen numm",
+                    "exists": "Gëtt et schonn",
+                    "empty": "Eidel äntwert",
+                    "tooLong": "Méi laang wéi 500 zeechen",
+                    "reserved": "Fänkt mat / oder . un",
+                    "variables": "Onbekannt variabelen: {variables}",
+                    "permission": "Berechtegung net iwwerdrobar, gëllt fir jiddereen"
+                }
+            },
+            "giveaways": {
+                "title": "Giveaways",
+                "description": "wien de keyword an de chat schreift, mécht mat. nei participante weisen sech hei live.",
+                "live": "Live",
+                "offline": "Net verbonnen",
+                "keyword": "Keyword",
+                "duration": "Dauer (minutten)",
+                "winnerCount": "Gewënner",
+                "claim": "Ofhuelzäit (sekonnen)",
+                "followage": "Follow-alter (deeg)",
+                "accountage": "Account-alter (deeg)",
+                "luck": "Lousen pro roll",
+                "roles": {
+                    "sub": "Subs",
+                    "vip": "VIPs",
+                    "mod": "Mods"
+                },
+                "subOnly": "Nëmme subs",
+                "hints": {
+                    "keyword": "ee wuert, z. B. !join",
+                    "duration": "eidel heescht: op, bis s du et zoumaachs",
+                    "winners": "héchstens {max}",
+                    "claim": "eidel heescht: keen ofhuele néideg. soss {min} bis {max} sekonnen",
+                    "followage": "eidel heescht egal, 0 heescht: muss followen",
+                    "accountage": "eidel heescht egal",
+                    "luck": "wien e puer rolle huet, kritt den héchste wäert. héchstens {max} lousen"
+                },
+                "start": "Giveaway starten",
+                "status": {
+                    "open": "Op",
+                    "closed": "Zou",
+                    "ended": "Eriwwer",
+                    "cancelled": "Ofgebrach"
+                },
+                "endsIn": "Mécht zou an {time}",
+                "entries": "Participanten",
+                "tickets": "Lousen",
+                "winners": "Gewënner",
+                "winnerStatus": {
+                    "pending": "Muss ofhuelen",
+                    "claimed": "Ofgeholl",
+                    "won": "Gewonnen",
+                    "expired": "Net ofgeholl",
+                    "rerolled": "Nei gezunn"
+                },
+                "recent": "Neist participanten",
+                "reroll": "Nei zéien",
+                "close": "Deelnam zoumaachen",
+                "end": "Ofschléissen",
+                "cancel": "Ofbriechen",
+                "draw": "Zéien",
+                "history": "Lescht giveaways",
+                "historyEntries": "{count} participant(en)",
+                "advanced": "Erweidert"
+            },
+            "metaModeration": "moderatioun vun {name}",
+            "moderation": {
+                "title": "Moderatioun",
+                "description": "Susgeebot läscht, warnt, timeoutet oder bannt no denge reegelen. mods, de broadcaster, ambassadeuren an ausgeholl notzer sinn ni betraff.",
+                "enabled": "Moderatioun aktiv",
+                "enabledHint": "aus heescht: filteren, phrasen, keywords a bot-schutz raschten. nukes a commands ginn trotzdem.",
+                "escalation": "Eskalatioun",
+                "escalationOff": "Aus",
+                "escalationFactor": "×{factor} pro widderhuelung",
+                "automod": "AutoMod och préiwen",
+                "denied": "Twitch huet dat refuséiert. Susgeebot feelt eng berechtegung dofir.",
+                "immune": "Ausgeholl notzer",
+                "immuneLogin": "Username",
+                "removeImmune": "{login} ewechhuelen",
+                "action": "Aktioun",
+                "duration": "Dauer (sekonnen)",
+                "level": "Stuf",
+                "audience": "Gëllt fir",
+                "reason": "Grond",
+                "reasonPlaceholder": "eidel heescht standardgrond",
+                "hints": {
+                    "escalation": "wien déiselwecht reegel bannent 24 stonnen nach eng Kéier brécht, kritt e méi laangen timeout.",
+                    "automod": "vun AutoMod zeréckgehale noriichte lafen och duerch deng reegelen. passt eng, refuséiert Susgeebot d'noriicht.",
+                    "immune": "dës notzer moderéiert Susgeebot ni. am chat geet dat mat immune add."
+                },
+                "actions": {
+                    "none": "Nëmmen äntweren",
+                    "delete": "Läschen",
+                    "timeout": "Timeout",
+                    "ban": "Bannen",
+                    "warn": "Warnen"
+                },
+                "levels": {
+                    "loose": "Locker",
+                    "normal": "Normal",
+                    "strict": "Streng"
+                },
+                "audiences": {
+                    "viewers": "Zuschauer",
+                    "subs": "Zuschauer a subs",
+                    "vips": "Zuschauer, subs a VIPs",
+                    "everyone": "Jiddereen"
+                },
+                "tiers": {
+                    "viewer": "Zuschauer",
+                    "sub": "Sub",
+                    "vip": "VIP",
+                    "mod": "Mod"
+                },
+                "filters": {
+                    "title": "Filteren",
+                    "description": "spam-filtere mat dräi stufen. all filter huet seng eegen aktioun an zilgrupp.",
+                    "edit": "{name} änneren",
+                    "summary": "{level}, {action}, {audience}",
+                    "allow": "Erlaabt domainen",
+                    "allowHint": "links op dës domainen an hir subdomaine sinn ëmmer erlaabt.",
+                    "footnote": "mat permit däerf en notzer kuerz laanscht d'filteren.",
+                    "names": {
+                        "caps": "Grouss buschtawen",
+                        "symbols": "Symboler",
+                        "links": "Links",
+                        "repetition": "Widderhuelungen",
+                        "mentions": "Mass-mentions",
+                        "ascii": "ASCII-art",
+                        "zalgo": "Zalgo",
+                        "longwords": "Laang wierder",
+                        "length": "Laang noriichten",
+                        "copypasta": "Copypasta",
+                        "selfpromo": "Eegereklamm"
+                    },
+                    "hints": {
+                        "caps": "noriichten, déi bal nëmmen aus grousse buschtawe bestinn.",
+                        "symbols": "noriichten, déi virun allem aus sonnerzeeche bestinn.",
+                        "links": "links ausser op erlaabt domainen. streng erwëscht och „site dot com“.",
+                        "repetition": "dat selwecht wuert oder zeechen ganz dacks hannerteneen.",
+                        "mentions": "vill @-mentions an enger noriicht.",
+                        "ascii": "biller aus braille- a blockzeechen.",
+                        "zalgo": "text mat openee gestapelten akzenter.",
+                        "longwords": "eenzel, ganz laang wierder ouni espaces.",
+                        "length": "ganz laang noriichten.",
+                        "copypasta": "déiselwecht noriicht bannent enger stonn e puer mol schécken.",
+                        "selfpromo": "sätz wéi „follow my channel“ oder „f4f“."
+                    }
+                },
+                "phrases": {
+                    "title": "Gespaart phrasen",
+                    "description": "wierder a sätz, déi am chat net virkomme däerfen. lookalikes, fancy fonts an onsiichtbar zeeche ginn virdrun ewechgeholl.",
+                    "phrase": "Phras",
+                    "type": "Typ",
+                    "types": {
+                        "word": "Wuert",
+                        "exact": "Ganz noriicht",
+                        "regex": "Regex"
+                    },
+                    "hints": {
+                        "word": "erwëscht och gestreckt an ausernee geschriwwe varianten wéi „n i i c e“.",
+                        "exact": "nëmme wann déi ganz noriicht genee esou ass.",
+                        "regex": "ouni schréiestricher. grouss- a klengschreiwung egal."
+                    },
+                    "expiry": "Leeft of",
+                    "expiries": {
+                        "never": "Ni",
+                        "hour": "No 1 stonn",
+                        "day": "No 1 dag",
+                        "week": "No 7 deeg",
+                        "month": "No 30 deeg"
+                    },
+                    "add": "phras dobäisetzen",
+                    "duplicate": "dës phras gëtt et schonn.",
+                    "empty": "nach keng gespaart phrasen.",
+                    "until": "bis {date}",
+                    "remove": "{phrase} ewechhuelen",
+                    "footnote": "phrase gëllen fir jiddereen ausser mods an ausgeholl notzer.",
+                    "search": "phrasen duerchsichen"
+                },
+                "blockedTerms": {
+                    "title": "Twitch blocked terms",
+                    "description": "d'lëscht, déi Twitch selwer filtert. du kanns se an deng phrase kopéieren oder duerch deng phrasen ersetzen.",
+                    "empty": "Twitch huet fir dëse kanal keng blocked terms.",
+                    "remove": "{term} ewechhuelen",
+                    "term": "Begrëff",
+                    "copy": "An meng phrase kopéieren",
+                    "replace": "Duerch meng phrasen ersetzen",
+                    "clear": "All läschen",
+                    "done": {
+                        "copy": "{added} begrëffer als phrasen iwwerholl.",
+                        "replace": "{removed} ewechgeholl, {added} dobäigesat.",
+                        "clear": "{removed} begrëffer geläscht."
+                    }
+                },
+                "keywords": {
+                    "title": "Keywords",
+                    "description": "wann all phrase vun engem keyword an enger noriicht stinn, äntwert Susgeebot, handelt oder béides.",
+                    "add": "keyword dobäisetzen",
+                    "empty": "nach keng keywords.",
+                    "enable": "{name} aktivéieren",
+                    "edit": "{name} änneren",
+                    "delete": "{name} läschen",
+                    "editTitle": "{name} änneren",
+                    "name": "Numm",
+                    "phrase": "Phras {number}",
+                    "removePhrase": "phras ewechhuelen",
+                    "addPhrase": "Weider phras",
+                    "response": "Äntwert",
+                    "cooldown": "Cooldown (sekonnen)",
+                    "replies": "äntwert",
+                    "hints": {
+                        "phrases": "all phrase musse virkommen.",
+                        "response": "eidel heescht: keng äntwert. {user} ass den numm vum notzer.",
+                        "cooldown": "esou laang äntwert Susgeebot net nach eng Kéier."
+                    }
+                },
+                "protection": {
+                    "title": "Bot-schutz",
+                    "description": "erkennt spam-bots un hirer éischter noriicht an u frësche follows.",
+                    "enabled": "Bot-schutz aktiv",
+                    "obvious": "Kloer spam-bots bannen",
+                    "followBan": "Follow-bots bannen",
+                    "suspicious": "Verdächteg notzer bestrofen",
+                    "score": "Punkte fir verdächteg notzer",
+                    "threshold": "Handelen ab",
+                    "hints": {
+                        "obvious": "typesch spam-texter wéi „cheap viewers on …“. accounts méi jonk wéi 30 deeg ginn gebannt, bei eelere gëtt nëmmen d'noriicht geläscht.",
+                        "followBan": "wien mat engem account follegt, deen méi jonk wéi 15 minutten ass, gëtt gebannt.",
+                        "suspicious": "gëtt punkte fir typesch bot-merkmoler. nëmmen déi éischt noriicht vun accounts méi jonk wéi 30 deeg gëtt bewäert.",
+                        "threshold": "gepréift gëtt déi éischt noriicht vun zuschauer ouni sub a VIP."
+                    },
+                    "points": {
+                        "young": "Account méi jonk wéi 30 deeg",
+                        "noFollow": "Follegt net",
+                        "first": "Éischt noriicht am kanal",
+                        "avatar": "Standard-avatar",
+                        "bio": "Keng bio",
+                        "color": "Keng chatfaarf",
+                        "name": "Numm gesäit generéiert aus",
+                        "count": "{count} punkten"
+                    }
+                },
+                "tester": {
+                    "title": "Tester",
+                    "description": "préift eng noriicht géint all reegelen, ouni datt eppes geschitt. am chat geet dat mat cft.",
+                    "message": "Noriicht",
+                    "run": "Testen",
+                    "nothing": "näischt",
+                    "disabled": "d'moderatioun ass aus, am chat géif grad näischt geschéien.",
+                    "replies": "äntwert mat {names}",
+                    "obvious": "gesäit no spam-bot aus. mat bot-schutz gëtt en account ënner 30 deeg gebannt, bei eelere gëtt d'noriicht geläscht."
+                },
+                "log": {
+                    "title": "Log",
+                    "description": "wat Susgeebot zulescht gemaach huet.",
+                    "empty": "nach keng enträg.",
+                    "failed": "feelgeschloen",
+                    "more": "méi al lueden",
+                    "retention": "enträg bleiwen 30 deeg.",
+                    "sources": {
+                        "filter": "Filter",
+                        "phrase": "Gespaart phras",
+                        "keyword": "Keyword",
+                        "nuke": "Nuke",
+                        "protection": "Bot-schutz",
+                        "automod": "AutoMod"
+                    },
+                    "protection": {
+                        "obvious": "Spam-bot",
+                        "score": "Verdächteg",
+                        "follow": "Follow-bot"
+                    }
+                },
+                "readOnly": "als mod gesäis du hei alles, änneren kann et awer nëmmen de streamer oder en ambassador. den tester kanns du benotzen.",
+                "tabs": {
+                    "general": "Allgemeng",
+                    "rules": "Reegelen",
+                    "log": "Test a log",
+                    "stats": "Statistik"
+                },
+                "off": "d'moderatioun ass aus. reegele kanns du trotzdem virbereeden, se gräifen eréischt, wann s du se ënner Allgemeng aschalts."
+            },
+            "metaModStats": "mod-stats vun {name}",
+            "modstats": {
+                "denied": "Susgeebot gesäit an dësem kanal keng mod-aktiounen. e brauch mod-rechter, duerno fëllt sech d'säit vu selwer.",
+                "range": "Lescht {days|plural(one|dag, other|deeg)}",
+                "empty": "nach keng mod-aktiounen an dësem zäitraum.",
+                "retention": "mod-aktioune bleiwen {days} deeg, den text vu geläschte noriichten {messages} deeg. notzer, déi sech vun de logs ofgemellt hunn, tauchen hei net op.",
+                "overview": {
+                    "title": "Iwwersiicht",
+                    "description": "wat am chat moderéiert gouf, vu mods a vu Susgeebot.",
+                    "total": "Aktiounen",
+                    "bans": "Bans",
+                    "timeouts": "Timeouts",
+                    "deletes": "Geläscht",
+                    "warns": "Warnungen",
+                    "bucket": "{date}: {total|plural(one|aktioun, other|aktiounen)}, {bans|plural(one|ban, other|bans)}, {timeouts|plural(one|timeout, other|timeouts)}, {deletes} geläscht"
+                },
+                "leaderboard": {
+                    "title": "Ranglëscht",
+                    "description": "wien wéi vill moderéiert huet. e klick filtert de log op dee mod.",
+                    "split": "{bans|plural(one|ban, other|bans)} · {timeouts|plural(one|timeout, other|timeouts)} · {deletes} geläscht · {warns|plural(one|warnung, other|warnungen)}"
+                },
+                "log": {
+                    "title": "Log",
+                    "description": "all mod-aktioun am gewielten zäitraum. geläscht noriichte stinn {days} deeg mam text dran.",
+                    "search": "no notzer, mod oder grond sichen",
+                    "group": "Aart",
+                    "apply": "Sichen",
+                    "export": "CSV exportéieren",
+                    "more": "méi al lueden",
+                    "by": "vun {moderator}",
+                    "onlyMod": "nëmmen dëse mod",
+                    "moderatorFilter": "Mod: {moderator} ×",
+                    "unban": "Entbannen",
+                    "untimeout": "Timeout ophiewen",
+                    "undone": "Opgehuewen"
+                },
+                "groups": {
+                    "all": "All",
+                    "bans": "Bans",
+                    "timeouts": "Timeouts",
+                    "deletes": "Geläscht noriichten",
+                    "warns": "Warnungen",
+                    "roles": "Mods a VIPs",
+                    "chat": "Chat-modi",
+                    "terms": "Begrëffer",
+                    "other": "Anerer"
+                },
+                "streams": {
+                    "title": "Pro stream",
+                    "description": "déi lescht streams mat hire mod-aktiounen. klapp een op, fir ze gesinn, wat geschitt ass.",
+                    "empty": "nach keng streams erfaasst. ab dem nächste stream stinn se hei.",
+                    "live": "elo live",
+                    "hours": "{hours} h",
+                    "summary": "{total|plural(one|aktioun, other|aktiounen)} · {bans|plural(one|ban, other|bans)} · {timeouts|plural(one|timeout, other|timeouts)} · {deletes} geläscht",
+                    "topMod": "am meeschte moderéiert huet {login}.",
+                    "quiet": "e rouege stream, keng mod-aktiounen.",
+                    "truncated": "et gëtt méi, de ganze log steet uewen."
+                },
+                "rules": {
+                    "phrase": "Gespaart phras",
+                    "keyword": "Keyword",
+                    "automod": "AutoMod",
+                    "command": "per command {command}"
+                },
+                "actions": {
+                    "ban": "Ban",
+                    "unban": "Unban",
+                    "timeout": "Timeout",
+                    "untimeout": "Timeout opgehuewen",
+                    "delete": "Noriicht geläscht",
+                    "clear": "Chat gebotzt",
+                    "warn": "Warnung",
+                    "mod": "Mod ginn",
+                    "unmod": "Mod ewechgeholl",
+                    "vip": "VIP ginn",
+                    "unvip": "VIP ewechgeholl",
+                    "raid": "Raid",
+                    "unraid": "Raid ofgebrach",
+                    "emoteonly": "Nëmmen emotes un",
+                    "emoteonlyoff": "Nëmmen emotes aus",
+                    "followers": "Nëmme follower un",
+                    "followersoff": "Nëmme follower aus",
+                    "slow": "Slow mode un",
+                    "slowoff": "Slow mode aus",
+                    "subscribers": "Nëmme subs un",
+                    "subscribersoff": "Nëmme subs aus",
+                    "uniquechat": "Unique chat un",
+                    "uniquechatoff": "Unique chat aus",
+                    "add_blocked_term": "Begrëff gespaart",
+                    "add_permitted_term": "Begrëff erlaabt",
+                    "remove_blocked_term": "Spär opgehuewen",
+                    "remove_permitted_term": "Erlaabnis ewechgeholl",
+                    "approve_unban_request": "Unban-ufro ugeholl",
+                    "deny_unban_request": "Unban-ufro refuséiert"
+                }
+            },
+            "usage": {
+                "title": "Notzung",
+                "description": "built-in a custom commands an de leschte {days} deeg. custom commands ginn eréischt zënter kuerzem gezielt.",
+                "calls": "Benotzungen",
+                "users": "Notzer"
             }
         },
         "settings": {
@@ -2933,12 +3801,24 @@
                 "title": "Privatsphär",
                 "logging": "meng chat-noriichte späicheren",
                 "loggingHint": "néideg fir commands, déi deng noriichten noliesen, wéi lastline. maachs du et aus, späichert Susgeebot se net méi.",
+                "wrapped": "Mäi Wrapped erlaben",
+                "wrappedHint": "däin joresréckbléck op susgee.dev. geet och, wann Susgeebot deng noriichten net späichert. an de Wrappeds vun aneren dauchs du trotzdem net op.",
                 "location": "Wieder-standuert",
                 "locationPlaceholder": "z. B. Berlin",
                 "locationHint": "gëtt benotzt, wann s du wieder-commands ouni stad leeft. nëmmen du gesäis e hei, am chat weist de bot e ni.",
                 "optOut": "vun commands ofmellen",
                 "optOutPlaceholder": "commands wielen…",
-                "optOutHint": "keen kann dës commands op dech benotzen."
+                "optOutHint": "keen kann dës commands op dech uwenden. ausnamen dréis du ënnen an.",
+                "people": "Bestëmmt leit",
+                "peopleHint": "bei engem command, vun deem s du dech ofgemellt hues, däerfen d'leit hei e trotzdem op dech uwenden. bei all anere commands sinn nëmmen d'leit hei gespaart. ?block am chat dréit leit hei bei remind an.",
+                "peopleEmpty": "keen agedroen.",
+                "peopleCommand": "Command",
+                "peoplePlaceholder": "Username…",
+                "peopleAllow": "Däerf",
+                "peopleDeny": "Gespaart",
+                "peopleAddAllow": "Erlaben",
+                "peopleAddDeny": "Spären",
+                "peopleRemove": "{name} ewechhuelen"
             },
             "pings": {
                 "title": "Benoriichtegungen",
@@ -2957,14 +3837,6 @@
                 "atInChannel": "{name} an #{channel}, {date}",
                 "delete": "reminder {id} läschen",
                 "empty": "keng oppe reminder."
-            },
-            "blocks": {
-                "title": "Blockéiert notzer",
-                "description": "dës notzer kënnen dech net mat commands wéi ?remind oder ?hug treffen. datselwecht wéi ?block am chat.",
-                "empty": "du hues keen blockéiert.",
-                "add": "Blockéieren",
-                "placeholder": "Username…",
-                "remove": "{name} entblockéieren"
             }
         },
         "guide": {
@@ -2973,7 +3845,7 @@
             "description": "wéi s du Bescheed kritt, wann op Twitch oder 7TV eppes passéiert.",
             "howItWorks": {
                 "title": "esou funktionéiert et",
-                "lead": "mir kënnen an däi chat schreiwen, wann e streamer live geet, wann een seng 7TV-emotes ännert, oder wann Twitch eppes neies publizéiert.",
+                "lead": "mir kënnen an däi chat schreiwen, wann e streamer live geet, wann een seng emotes ännert oder wann Twitch eppes neies publizéiert.",
                 "body": "<data>?notify</data> an <data>?unnotify</data> riichten eng benoriichtegung fir de ganzen kanal an, <data>?pingme</data> nëmme fir dech, an <data>?notifications</data> weist wat grade agestallt ass."
             },
             "list": {
@@ -3002,7 +3874,7 @@
             },
             "types": {
                 "title": "Typen",
-                "lead": "eelef typen. e puer kucken op ee bestëmmte kanal, de rest ass global.",
+                "lead": "zwielef typen. e puer kucken op ee bestëmmte kanal, de rest ass global.",
                 "headers": {
                     "type": "Typ",
                     "fires": "léist aus, wann",
@@ -3022,10 +3894,11 @@
                     "live": "e streamer geet live, an erëm offline.",
                     "title": "e streamer ännert säin titel oder seng kategorie.",
                     "bans": "een gëtt an deem kanal, deen s du kucks, dauerhaft verbannt.",
-                    "emotes": "e streamer setzt emotes an säin 7TV-set dobäi, hëlt se ewech oder benennt se ëm.",
+                    "emotes": "e streamer setzt emotes an säin 7TV-, BTTV-, FFZ- oder JilTV-set dobäi, hëlt se ewech oder benennt se ëm.",
                     "subgift": "du kritt e subgift, iergendwou op Twitch.",
                     "affiliate": "e kanal gëtt Twitch-affiliate.",
                     "7tv": "7TV ännert seng global emotes, paints oder badges.",
+                    "jiltv": "JilTV setzt paints, badges, decorations oder fonts dobäi, benennt se ëm oder hëlt se ewech.",
                     "twitchglobals": "Twitch ännert seng global emotes oder badges.",
                     "blog": "Twitch publizéiert en neie blog-artikel.",
                     "changelog": "den Twitch-entwéckler-changelog gëtt aktualiséiert.",
@@ -3096,6 +3969,9 @@
                 },
                 "cooldown": {
                     "invalid": "de cooldown muss eng ganz zuel sekonnen tëscht 0 an 86400 sinn."
+                },
+                "userCooldown": {
+                    "invalid": "de cooldown pro notzer muss eng ganz zuel sekonnen tëscht 0 an 86400 sinn."
                 }
             },
             "field": {
@@ -3122,7 +3998,12 @@
                     "tooLong": "d'noriicht däerf héchstens {limit} zeechen hunn.",
                     "unknownVariable": "onbekannt variabel {variable}. disponibel: {variables}"
                 },
-                "affiliateOnly": "alerts gëtt et nëmme fir affiliate- a partner-kanäl."
+                "affiliateOnly": "alerts gëtt et nëmme fir affiliate- a partner-kanäl.",
+                "rewards": {
+                    "invalid": "ongëlteg auswiel u belounungen (héchstens {limit}).",
+                    "noToken": "mell dech nei un, fir deng belounungen ze lueden.",
+                    "failed": "d'beloununge konnten net geluede ginn."
+                }
             },
             "ping": {
                 "affiliateChatOnly": "affiliate-pings kënnen nëmmen iwwer de chat-command ageriicht ginn.",
@@ -3159,6 +4040,9 @@
                 },
                 "audience": {
                     "invalid": "erlaabt sinn: {audiences}."
+                },
+                "emotePlatform": {
+                    "invalid": "d'plattform muss eng vun dësen sinn: {platforms}."
                 }
             },
             "autoPresence": {
@@ -3179,13 +4063,6 @@
                 "idInvalid": "d'bibel-ID muss eng positiv zuel sinn.",
                 "notFound": "et gëtt kee bibel-atrag mat der id {id}."
             },
-            "block": {
-                "loginMissing": "kee username uginn.",
-                "userNotFound": "notzer \"{login}\" konnt net fonnt ginn.",
-                "self": "du kanns dech net selwer blockéieren.",
-                "exists": "\"{login}\" ass scho blockéiert.",
-                "notFound": "dësen notzer ass net blockéiert."
-            },
             "birthday": {
                 "loginMissing": "kee username uginn.",
                 "dateInvalid": "deen datum gëtt et net.",
@@ -3195,9 +4072,9 @@
             "suggestion": {
                 "actionInvalid": "onbekannt aktioun.",
                 "notFound": "dee virschlag gëtt et net méi.",
-                "tooShort": "A suggestion needs at least {min} characters.",
-                "tooLong": "A suggestion can be at most {max} characters long.",
-                "dailyLimit": "You already sent {limit} suggestions today, try again tomorrow."
+                "tooShort": "e virschlag brauch mindestens {min} zeechen.",
+                "tooLong": "e virschlag däerf héchstens {max} zeechen hunn.",
+                "dailyLimit": "du hues haut schonn {limit} virschléi geschéckt, probéier et muer nach eng Kéier."
             },
             "error": {
                 "notFound": "dee feeler gëtt et net méi."
@@ -3214,13 +4091,13 @@
             "translateUnknownKey": "Onbekannten Iwwersetzungsschlëssel.",
             "translateEmpty": "Gëff w.e.g. eng Iwwersetzung an.",
             "translation": {
-                "langInvalid": "Invalid language code.",
-                "statusInvalid": "Invalid status.",
-                "keyMissing": "No key given.",
-                "empty": "The text cannot be empty.",
-                "tooLong": "The text is too long.",
-                "langExists": "{code} has already been proposed.",
-                "notFound": "This entry no longer exists."
+                "langInvalid": "ongëltege sproochcode.",
+                "statusInvalid": "ongëltege status.",
+                "keyMissing": "kee key uginn.",
+                "empty": "den text däerf net eidel sinn.",
+                "tooLong": "den text ass ze laang.",
+                "langExists": "{code} gouf schonn virgeschloen.",
+                "notFound": "dësen atrag gëtt et net méi."
             },
             "changelogInvalidDate": "Gëff w.e.g. e gültegt Datum an.",
             "changelogItemsRequired": "Mindestens eng Entrée mat Titel néideg.",
@@ -3228,7 +4105,167 @@
             "changelogItemTooLong": "Titel oder Beschreiwung ass ze laang.",
             "changelogTooManyItems": "Ze vill Entréeën an dësem Release.",
             "changelogInvalidEmote": "Dëst Emote kann net als Reaction benotzt ginn.",
-            "changelogTooManyReactions": "Du kanns maximal {max} Reactions pro Release setzen."
+            "changelogTooManyReactions": "Du kanns maximal {max} Reactions pro Release setzen.",
+            "timer": {
+                "exists": "en timer namens \"{name}\" gëtt et schonn.",
+                "notFound": "et gëtt keen timer namens \"{name}\".",
+                "tooMany": "e kanal däerf héchstens {max} timer hunn.",
+                "name": {
+                    "invalid": "den numm däerf nëmme buschtawen, zuelen, - an _ enthalen (héchstens {max} zeechen)."
+                },
+                "messages": {
+                    "empty": "gëff mindestens eng noriicht an.",
+                    "tooMany": "en timer däerf héchstens {max} noriichten hunn.",
+                    "tooLong": "eng noriicht däerf héchstens {max} zeechen hunn.",
+                    "reserved": "eng noriicht däerf net mat engem reservéierten zeechen ufänken."
+                },
+                "minutes": {
+                    "invalid": "den intervall muss tëscht {min} an {max} minutte leien."
+                },
+                "lines": {
+                    "invalid": "d'mindestzuel u noriichte muss tëscht 0 an {max} leien."
+                },
+                "liveState": {
+                    "invalid": "ongëltege live-zoustand."
+                },
+                "enabled": {
+                    "invalid": "aktiv muss un oder aus sinn."
+                }
+            },
+            "stream": {
+                "noToken": "de streamer muss sech eemol nei umellen, fir datt susgee titel a kategorie ännere kann.",
+                "failed": "Twitch huet d'ännerung refuséiert.",
+                "empty": "den titel däerf net eidel sinn.",
+                "tooLong": "den titel däerf héchstens {max} zeechen hunn.",
+                "notFound": "keng kategorie fonnt fir \"{query}\".",
+                "game": "wiel eng kategorie aus der lëscht."
+            },
+            "import": {
+                "source": {
+                    "invalid": "onbekannt quell."
+                },
+                "notFound": "fir {channel} goufen op {source} keng commands fonnt.",
+                "names": {
+                    "missing": "wiel mindestens ee command aus."
+                }
+            },
+            "giveaway": {
+                "keyword": {
+                    "invalid": "de keyword muss een eenzelt wuert mat héchstens {max} zeeche sinn."
+                },
+                "duration": {
+                    "invalid": "d'dauer muss tëscht {min} sekonnen an {max} stonne leien."
+                },
+                "claim": {
+                    "invalid": "d'ofhuelzäit muss tëscht {min} an {max} sekonne leien."
+                },
+                "followage": {
+                    "invalid": "ongëltegt follow-alter."
+                },
+                "accountage": {
+                    "invalid": "ongëltegt account-alter."
+                },
+                "winners": {
+                    "invalid": "et brauch tëscht 1 an {max} gewënner."
+                },
+                "luck": {
+                    "invalid": "lousen pro roll: 1 bis {max}."
+                },
+                "action": {
+                    "invalid": "onbekannt aktioun."
+                },
+                "running": "et leeft schonn e giveaway ({keyword}).",
+                "none": "grad leeft kee giveaway.",
+                "notOpen": "d'deelnam ass schonn zou.",
+                "noEntries": "et gëtt keng participanten zum zéien.",
+                "noWinner": "dee gewënner gëtt et net.",
+                "busy": "et gëtt grad gezunn, waart e moment."
+            },
+            "moderation": {
+                "escalation": {
+                    "invalid": "ongëltegen eskalatiounsfaktor."
+                },
+                "links": {
+                    "invalid": "eng vun den erlaabten domainen ass ongëlteg, oder et sinn der ze vill."
+                },
+                "filter": {
+                    "unknown": "onbekannte filter {name}.",
+                    "level": "ongëlteg stuf fir {name}.",
+                    "audience": "ongëlteg zilgrupp fir {name}."
+                },
+                "action": {
+                    "invalid": "ongëlteg aktioun."
+                },
+                "duration": {
+                    "invalid": "d'dauer ass ongëlteg, héchstens 14 deeg."
+                },
+                "reason": {
+                    "invalid": "de grond ass ze laang."
+                },
+                "protection": {
+                    "threshold": "d'schwell muss tëscht 2 a 7 punkte leien."
+                },
+                "phrase": {
+                    "type": "onbekannten phrasentyp.",
+                    "invalid": "D'Phrase ass eidel oder ze laang.",
+                    "regex": "D'Regex ass ongëlteg.",
+                    "expiry": "Ongëlteg Oflafzäit.",
+                    "limit": "Héchstens {limit} Phrasen pro Kanal.",
+                    "ids": "Ongëlteg Auswiel."
+                },
+                "keyword": {
+                    "name": "Den Numm feelt oder ass ze laang.",
+                    "phrases": "E Keyword brauch 1 bis 10 Phrasen.",
+                    "response": "D'Äntwert ass ze laang.",
+                    "empty": "E Keyword brauch eng Äntwert oder eng Aktioun.",
+                    "cooldown": "Ongëltege Cooldown, héchstens 24 Stonnen.",
+                    "audience": "Ongëlteg Zilgrupp.",
+                    "notFound": "Dëst Keyword gëtt et net méi.",
+                    "limit": "Héchstens {limit} Keywords pro Kanal."
+                },
+                "immune": {
+                    "login": "Gëff en Username un.",
+                    "notFound": "Et gëtt keen Twitch-Notzer mam Numm „{login}“."
+                },
+                "test": {
+                    "text": "D'Noriicht muss 1 bis 500 Zeeche laang sinn."
+                },
+                "log": {
+                    "cursor": "Ongëlteg Säit."
+                },
+                "blockedTerms": {
+                    "failed": "Twitch huet d'Blocked Terms net erausginn. Feelt Susgeebot eng Berechtegung?",
+                    "invalid": "E Begrëff brauch 2 bis 500 Zeechen.",
+                    "empty": "Du hues nach keng Phrasen, déi Susgeebot un Twitch schécke kann.",
+                    "action": "Onbekannt Aktioun.",
+                    "ids": "Ongëlteg Auswiel."
+                }
+            },
+            "modstats": {
+                "days": "Dësen Zäitraum gëtt et net.",
+                "group": "Dës Zort Aktioun gëtt et net.",
+                "query": "D'Sich ass ze laang.",
+                "range": "Den Zäitraum ass ongëlteg.",
+                "undo": {
+                    "user": "Bei dëser Aktioun feelt den Notzer.",
+                    "action": "Nëmme Bans an Timeouts kënne réckgängeg gemaach ginn.",
+                    "notActive": "Den Notzer ass grad weder gebannt nach am Timeout.",
+                    "denied": "Susgeebot däerf dat an dësem Kanal net, e brauch Mod-Rechter.",
+                    "failed": "Twitch huet dat net ugeholl. Probéier et méi spéit nach eng Kéier."
+                }
+            },
+            "optOut": {
+                "self": "Dech selwer kanns du net androen.",
+                "exists": "\"{login}\" ass schonn agedroen.",
+                "tooMany": "Pro Command kanns du héchstens {max} Leit androen.",
+                "notFound": "Dësen Notzer ass net agedroen.",
+                "loginMissing": "Keen Username uginn.",
+                "userNotFound": "Notzer \"{login}\" net fonnt."
+            },
+            "emotePlatform": {
+                "notConnectable": "Dës Plattform léisst sech net verbannen",
+                "connectFailed": "D'Verbindung konnt net gestart ginn, probéier et gläich nach eng Kéier"
+            }
         },
         "admin": {
             "metaTitle": "Admin",
@@ -3249,15 +4286,15 @@
                 "approve": "Unhuelen",
                 "finish": "Fäerdeg",
                 "delete": "virschlag {id} läschen",
-                "confirmTitle": "Delete suggestion?",
-                "confirmBody": "Suggestion #{id} will be deleted without notifying anyone.",
-                "confirmDelete": "Delete"
+                "confirmTitle": "Virschlag läschen?",
+                "confirmBody": "Virschlag #{id} gëtt geläscht, ouni datt een informéiert gëtt.",
+                "confirmDelete": "Läschen"
             },
             "errors": {
                 "title": "Feeler",
                 "empty": "keng feeler.",
                 "delete": "feeler {id} läschen",
-                "search": "Search errors…",
+                "search": "Feeler duerchsichen…",
                 "allTypes": "All"
             },
             "channels": {
@@ -3294,11 +4331,11 @@
                 "reject": "Ofleenen"
             },
             "tabs": {
-                "overview": "Overview",
-                "channels": "Channels",
-                "suggestions": "Suggestions",
-                "translations": "Translations",
-                "errors": "Errors",
+                "overview": "Iwwersiicht",
+                "channels": "Kanäl",
+                "suggestions": "Virschléi",
+                "translations": "Iwwersetzungen",
+                "errors": "Feeler",
                 "api": "API",
                 "botties": "Botties",
                 "seventv": "7TV",
@@ -3306,7 +4343,7 @@
                 "badges": "Badges"
             },
             "seventv": {
-                "search": "Search channels…"
+                "search": "Kanäl sichen…"
             },
             "changelog": {
                 "title": "Changelog",
@@ -3347,20 +4384,16 @@
                 "empty": "keng requests an dësem zäitraum.",
                 "range": "{days|plural(one|dag, other|deeg)}",
                 "bucket": "{date}: {requests|plural(one|request, other|requests)} vun {clients|plural(one|client, other|clienten)}",
-                "source": {
-                    "external": "nëmmen extern",
-                    "all": "mam dashboard"
-                },
                 "totals": {
                     "requests": "requests",
+                    "sources": "Quellen",
                     "clients": "clienten",
                     "rateLimited": "rate-limitéiert",
-                    "errors": "serverfeeler",
-                    "p95": "latenz p95"
+                    "errors": "serverfeeler"
                 },
                 "clients": {
                     "title": "top-clienten",
-                    "hint": "clienten sinn no gehashter IP gruppéiert. user-agent, origin an twitch-user kommen aus hirem leschte request.",
+                    "hint": "clienten sinn no gehashter IP gruppéiert. user-agent, quell an twitch-notzer kommen aus hirem leschte request.",
                     "noAgent": "(keen user-agent)",
                     "rateLimited": "{count} rate-limitéiert",
                     "meta": "{routes|plural(one|route, other|routen)}, meeschtens {route} · lescht gesinn virun {delta|time(largest|1)}"
@@ -3368,6 +4401,18 @@
                 "routes": {
                     "title": "top-routen",
                     "meta": "{clients|plural(one|client, other|clienten)} · {failed} feelgeschloen · p95 {p95} ms"
+                },
+                "sources": {
+                    "title": "Wou d'Requests hierkommen",
+                    "hint": "Websäite erkennt een um Origin, alles anert um User-Agent. Nei heescht: fir d'éischt an de leschte 24 Stonne gesinn.",
+                    "meta": "{clients|plural(one|Client, other|Clienten)}, meeschtens {route} · lescht gesinn virun {delta|time(largest|1)}",
+                    "kind": {
+                        "site": "Websäit",
+                        "bot": "Bot",
+                        "browser": "Direkt am Browser",
+                        "script": "Skript",
+                        "unknown": "Ouni User-Agent"
+                    }
                 }
             },
             "badges": {
@@ -3385,7 +4430,418 @@
                 "revoke": "{name} ewechhuelen",
                 "kinds": {
                     "vip": "VIP",
-                    "translator": "Translator"
+                    "translator": "Iwwersetzer"
+                }
+            }
+        },
+        "wrapped": {
+            "meta": {
+                "title": "Wrapped {year}",
+                "description": "Däi Joer am Twitch-Chat, vum Susgee zesummegezielt.",
+                "userTitle": "{login} · Wrapped {year}",
+                "userDescription": "Wat {login} {year} am Chat esou gemaach huet.",
+                "channelTitle": "Chat vun {login} · Wrapped {year}",
+                "channelDescription": "Wat {year} am Chat vun {login} lass war."
+            },
+            "landing": {
+                "kicker": "Susgee Wrapped",
+                "body": "Däi Joer am Chat.",
+                "input": "Twitch-Numm",
+                "placeholder": "username",
+                "go": "Lass",
+                "modes": {
+                    "user": "Persoun",
+                    "chat": "Kanal"
+                },
+                "placeholderChat": "kanal"
+            },
+            "queue": {
+                "done": "Wrappeds erstallt"
+            },
+            "countdown": {
+                "days": "Deeg",
+                "hours": "Std.",
+                "minutes": "Min.",
+                "seconds": "Sek.",
+                "body": "Vum {date} un."
+            },
+            "wait": {
+                "queuedKicker": "Du stees an der Schlaang",
+                "runningKicker": "Du bass drun",
+                "joining": "Ee Moment, du kënns an d'Schlaang…",
+                "next": "Du bass als Nächst drun.",
+                "ahead": "Virun dir sinn nach {formatted}.",
+                "eta": "Dauert ongeféier {time}",
+                "running": "Susgee liest grad däi ganzt Joer no.",
+                "lines": {
+                    "0": "Zielen Noriichten. Et sinn der vill.",
+                    "1": "Iwwersprangen aus Respekt deng Noriichte vu 3 Auer moies…",
+                    "2": "Zielen, wéi oft s du xD geschriwwen hues…",
+                    "3": "Sichen däi Liblingsemote…",
+                    "4": "Kucken, a wéi engem Chat s du eigentlech wunns…",
+                    "5": "Bliederen duerch deng Timeouts. Uff.",
+                    "6": "Préiwen, wou deng Botties hin sinn…",
+                    "7": "Sortéieren deng al Nimm…",
+                    "8": "Froen Rustlog no denge Logs. Rustlog léisst sech Zäit.",
+                    "9": "Gläich fäerdeg, éierlech."
+                }
+            },
+            "problem": {
+                "back": "Anert Wrapped",
+                "optedOut": {
+                    "title": "Hei gëtt et näischt",
+                    "body": "Dësen Account huet säi Wrapped net fräiginn. Wann dat däin ass: an den Astellungen ënner Privatsphär kanns du et uschalten."
+                },
+                "notFound": {
+                    "title": "Wien soll dat sinn?",
+                    "body": "Ënner deem Numm kennt Susgee keen. Vläicht en Tippfeeler?"
+                },
+                "failed": {
+                    "title": "Dat huet net geklappt",
+                    "body": "Beim Ausrechnen ass eppes schifgaangen. Probéier et an e puer Minutten nach eng Kéier."
+                },
+                "queueFull": {
+                    "title": "Grad ass ze vill lass",
+                    "body": "D'Schlaang ass voll. Komm an e puer Minutten erëm."
+                },
+                "notJoined": {
+                    "title": "Do ass Susgee net",
+                    "body": "Kanal-Wrappeds gëtt et nëmme fir Chats, an deenen Susgee dran ass a matlogge däerf."
+                }
+            },
+            "intro": {
+                "kicker": "Susgee Wrapped {year}",
+                "bot": "Ee Moment {name}, ech sichen deng Logs zesummen…",
+                "title": "Däin {year} am Chat."
+            },
+            "messages": {
+                "kicker": "Fänke mer einfach un.",
+                "body": "Noriichten hues du {year} geschriwwen.",
+                "perDay": "Un engem normalen Dag am Chat waren et {count}.",
+                "perMessage": "Am Schnëtt mat {count} Wierder pro Noriicht.",
+                "top": "Domat schreiws du méi wéi {share}% vun de Leit am Chat."
+            },
+            "calendar": {
+                "kicker": "Sou oft wars du do.",
+                "body": "Un {days|plural(one|Dag, other|Deeg)} hues du eppes geschriwwen.",
+                "streak": "Am längsten um Stéck waren et {days} Deeg, vum {from} bis {to}.",
+                "break": "Déi längst Paus huet {days} Deeg gedauert. Mir froen net.",
+                "breakOngoing": "Zënter dem {date} ass Funkstëll, bis elo {days} Deeg. Mir froen net."
+            },
+            "busiest": {
+                "kicker": "An dann war do deen een Dag.",
+                "body": "{count} Noriichten un engem eenzegen Dag.",
+                "wild": "Dat ass {times}-mol sou vill wéi un engem normalen Dag. Do war eppes lass.",
+                "calm": "Sou richteg eskaléiert ass et bei dir ni.",
+                "normal": "normalen Dag"
+            },
+            "clock": {
+                "kicker": "Am meeschte lass war bei dir um",
+                "night": "Mëtten an der Nuecht. Schlof gëtt iwwerbewäert.",
+                "morning": "Moies. Fir d'éischt Chat, dann Kaffi.",
+                "day": "Mëtten am Dag. Schaffs du niewebäi och nach?",
+                "evening": "Owes, wéi normal Leit.",
+                "late": "Kuerz virun Mëtternuecht. Déi bescht Zäit fir schlecht Takes.",
+                "nightShare": "{share}% vun denge Noriichte koumen tëscht Mëtternuecht an 6 Auer moies."
+            },
+            "rhythm": {
+                "kicker": "A wéini am Joer?",
+                "month": "war däi lautste Mount.",
+                "monthChannel": "war de lautste Mount am Chat.",
+                "quiet": "Am roegste war et am {month}.",
+                "silentFrom": "Vum {month} un koum näischt méi.",
+                "empty": "Am {month} koum guer näischt."
+            },
+            "channels": {
+                "kicker": "Hei hues du dech erëmgedriwwen.",
+                "home": "Bei {channel} sinn {share}% vun allem gelant, wat s du geschriwwen hues.",
+                "total": "Am Ganze wars du an {count} Chats",
+                "others": "dovun {count} ouni Numm ({messages} Noriichten)"
+            },
+            "bestie": {
+                "kicker": "D'Persoun, déi s du am meeschte getaggt hues.",
+                "body": "{count}-mol mat @ ernimmt. Iergendwann mierkt een dat."
+            },
+            "first": {
+                "kicker": "Ganz am Ufank.",
+                "title": "Deng éischt Noriicht {year}",
+                "reply": {
+                    "a": "Gudde Start.",
+                    "c": "Na dann, e schéint neit Joer."
+                },
+                "latest": "An deng bis elo lescht"
+            },
+            "emotes": {
+                "kicker": "Däin Emote vum Joer.",
+                "count": "{count}-mol geschéckt",
+                "body": "Keen anert hues du méi dacks benotzt.",
+                "share": "An {share}% vun denge Noriichten war en Twitch-Emote"
+            },
+            "words": {
+                "kicker": "Dës Wierder koumen ëmmer erëm.",
+                "body": "„{word}“ eleng {count}-mol."
+            },
+            "badge": {
+                "kicker": "De Badge, deen s du am meeschte gedroen hues.",
+                "body": "Dobäi bei {count} Noriichten."
+            },
+            "names": {
+                "kicker": "Lust op en neien Numm?",
+                "one": "Dëst Joer eemol ëmbenannt.",
+                "many": "{count}-mol ëmbenannt. Wien bass du eigentlech?",
+                "now": "elo"
+            },
+            "botties": {
+                "kicker": "Däi Botties-Kont.",
+                "up": "Den 1. Januar hues du {start} gehat. Elo sinn et {change} méi.",
+                "down": "Den 1. Januar hues du {start} gehat. Elo sinn et {change} manner.",
+                "day": "{date}: {count} Botties",
+                "peak": "Héchststand: {count} um {date}.",
+                "collects": "{count}× ?botties",
+                "dailies": "{count} Dailies",
+                "treasures": "{count} Këschten",
+                "prestige": "{count}× Prestige",
+                "pal": "{login} hues du {count}-mol eppes geschenkt, am Ganzen {amount} Botties.",
+                "fromZero": "Den 1. Januar hues du nach keen eenzegen gehat.",
+                "even": "Genee sou vill wéi den 1. Januar.",
+                "roundtrip": "Vun null op {peak} an erëm zréck op null."
+            },
+            "commands": {
+                "kicker": "Du an Susgee.",
+                "body": "Commands hues du Susgee geschéckt, {distinct} verschiddener."
+            },
+            "timeouts": {
+                "kicker": "Komme mer zu den Timeouts.",
+                "body": "Timeouts. Mir zielen nëmmen, mir uerteelen net.",
+                "short": "Timeouts, zesumme keng Minutt. Zielt kaum.",
+                "total": "Rou am Ganzen",
+                "average": "pro Timeout",
+                "banLabel": "Bans uewendrop"
+            },
+            "facts": {
+                "kicker": "Nach e puer Zuelen.",
+                "questions": "Froe gestallt",
+                "caps": "Noriichten nëmmen a Groussbuschtawen",
+                "laughs": "mol gelaacht (xD, lol, haha)",
+                "links": "Linke geschéckt",
+                "longest": "Zeechen an denger längster Noriicht"
+            },
+            "ranks": {
+                "kicker": "Am Verglach mat all deenen aneren.",
+                "title": "Do läis du zimmlech wäit vir.",
+                "channel": "bei {channel}",
+                "channelOf": "vun {total} Leit am Chat",
+                "commands": "bei Susgee-Commands",
+                "commandsOf": "vun {total} Leit",
+                "botties": "bei Botties, mat +{net}",
+                "bottiesOf": "vun {total} Leit, déi gezockt hunn"
+            },
+            "persona": {
+                "kicker": "Alles zesummegeholl bass du",
+                "types": {
+                    "owl": {
+                        "title": "Nuetseil",
+                        "body": "De Chat schléift, du net."
+                    },
+                    "bird": {
+                        "title": "Fréi waakreg",
+                        "body": "Du bass schonn am Chat, ier anerer opstinn."
+                    },
+                    "regular": {
+                        "title": "Stammgaascht",
+                        "body": "Bal all Dag do. Ouni dech géif eppes feelen."
+                    },
+                    "local": {
+                        "title": "Trei Séil",
+                        "body": "Ee Chat, an deen ass dir genuch."
+                    },
+                    "nomad": {
+                        "title": "Ëmmer ënnerwee",
+                        "body": "Haut hei, muer do. Du kenns se all."
+                    },
+                    "spammer": {
+                        "title": "Emote-Fan",
+                        "body": "Wierder brauchs du éischter seelen."
+                    },
+                    "poet": {
+                        "title": "Vill ze verzielen",
+                        "body": "Deng Noriichte si méi laang wéi déi vu bal allen aneren."
+                    },
+                    "gambler": {
+                        "title": "Voll Risiko",
+                        "body": "Laang bleiwe Botties net bei dir."
+                    },
+                    "weekend": {
+                        "title": "Weekend-Mënsch",
+                        "body": "Ënner der Woch roueg, samschdes net ze bremsen."
+                    },
+                    "lurker": {
+                        "title": "Roueg Beobachtung",
+                        "body": "Vill matgelies, wéineg geschriwwen."
+                    }
+                }
+            },
+            "summary": {
+                "kicker": "Wrapped {year}",
+                "messages": "Noriichten",
+                "days": "Deeg am Chat",
+                "channel": "Liblingschat",
+                "hour": "Liblingszäit",
+                "emote": "Liblingsemote",
+                "type": "Typ",
+                "copy": "Link kopéieren",
+                "copied": "Kopéiert",
+                "image": "Bild späicheren",
+                "again": "Nach eng Kéier kucken"
+            },
+            "card": {
+                "messages": "Noriichten am Chat {year}",
+                "teaser": "Wéi war däin {year} am Chat?",
+                "channelMessages": "Noriichten an dësem Chat {year}"
+            },
+            "chart": {
+                "day": "{date}: {count|plural(one|Noriicht, other|Noriichten)}",
+                "hour": "{hour} Auer: {count|plural(one|Noriicht, other|Noriichten)}",
+                "average": "Duerchschnëtt pro Mount"
+            },
+            "gamba": {
+                "kicker": "An elo zum Gamba.",
+                "body": "{count} Asätz.",
+                "lucky": "D'Mënz hat dech gär.",
+                "unlucky": "D'Mënz hat dech net gär.",
+                "fair": "Zimmlech genee fifty-fifty, wéi et sech gehéiert.",
+                "wins": "gewonnen",
+                "losses": "verluer",
+                "biggestWin": "gréisste Gewënn",
+                "biggestLoss": "gréisste Verloscht",
+                "winStreak": "Gewënner hannereneen",
+                "lossStreak": "Verloschter hannereneen",
+                "wagered": "Botties am Ganze gesat",
+                "allIns": "{count}× alles gesat, {wins}× huet et gereecht"
+            },
+            "channel": {
+                "intro": {
+                    "kicker": "Susgee Wrapped {year}",
+                    "title": "D'Joer am Chat vun {name}."
+                },
+                "messages": {
+                    "kicker": "Sou vill gouf geschriwwen.",
+                    "body": "Noriichte vun {count} verschiddene Leit.",
+                    "broadcaster": "{name} selwer huet {count} dovunner geschriwwen."
+                },
+                "days": {
+                    "kicker": "De lautsten Dag war den",
+                    "busiest": "{count} Noriichten un engem Dag.",
+                    "crowded": "Déi meeschte Leit waren den {date} do, {count} op eemol.",
+                    "active": "Un {count|plural(one|Dag, other|Deeg)} huet iwwerhaapt een eppes geschriwwen."
+                },
+                "clock": {
+                    "kicker": "Am meeschte lass ass um",
+                    "weekday": "A virun allem um {weekday}."
+                },
+                "chatters": {
+                    "kicker": "Déi lautst Leit am Chat.",
+                    "title": "{name} vir, mat {count} Noriichten."
+                },
+                "regulars": {
+                    "kicker": "Déi waren einfach ëmmer do.",
+                    "title": "{name} war un {days} vun {total} Deeg dobäi.",
+                    "days": "{count} Deeg"
+                },
+                "emotes": {
+                    "kicker": "D'Emote vum Chat.",
+                    "share": "An {share}% vun de Noriichten war en Twitch-Emote"
+                },
+                "cleanup": {
+                    "kicker": "Timeouts gouf et och.",
+                    "body": "Zesumme ronn {hours} Stonne Rou.",
+                    "mods": "Déi fläissegst Mods",
+                    "bans": "Dozou {count} Bans."
+                },
+                "support": {
+                    "kicker": "Merci un all, déi supportéiert hunn.",
+                    "subs": "Subs a Resubs",
+                    "gifts": "verschenkt Subs",
+                    "raids": "Raids",
+                    "bits": "Bits",
+                    "bomb": "huet op eemol {count} Subs verschenkt",
+                    "raid": "koum mat {count} Leit laanscht"
+                },
+                "susgee": {
+                    "kicker": "Susgee hat hei och ze dinn.",
+                    "body": "Commands, vun {count|plural(one|Persoun, other|Leit)}."
+                },
+                "botties": {
+                    "kicker": "Am Chat gouf gezockt.",
+                    "up": "{bets} Asätz vun {players} Leit. Ënnert dem Stréch huet de Chat gewonnen.",
+                    "down": "{bets} Asätz vun {players} Leit. Ënnert dem Stréch ass dat fort.",
+                    "gambler": "huet {count}-mol gesat",
+                    "winner": "huet {count} Botties gewonnen",
+                    "loser": "huet {count} Botties verluer",
+                    "lucky": "huet mat engem Asaz {count} geholl"
+                },
+                "first": {
+                    "kicker": "Déi éischt Noriicht vum Joer.",
+                    "title": "Koum vun {name}"
+                },
+                "summary": {
+                    "kicker": "Chat-Wrapped {year}",
+                    "messages": "Noriichten",
+                    "chatters": "Leit am Chat",
+                    "loudest": "Am lautsten"
+                }
+            },
+            "bot": {
+                "intro": {
+                    "kicker": "Susgee Wrapped {year}",
+                    "title": "Esou war mäin {year}."
+                },
+                "commands": {
+                    "kicker": "Ech gouf zimmlech dacks geruff.",
+                    "body": "Commands vun {users} Leit an {channels} Chats.",
+                    "busiest": "Am meeschten ze dinn hat ech den {date}, {count} Commands un engem Dag.",
+                    "months": "war mäi lautste Mount."
+                },
+                "top": {
+                    "kicker": "Mäi meescht benotzte Command.",
+                    "body": "{count}-mol ausgefouert, vun {users|plural(one|Persoun, other|Leit)}."
+                },
+                "people": {
+                    "kicker": "Keen huet mech méi dacks geruff wéi",
+                    "count": "{count} Commands",
+                    "body": "Merci, {name}. Mengen ech."
+                },
+                "channels": {
+                    "body": "{added} dovunner sinn {year} dobäikomm.",
+                    "homes": "Hei gouf ech am meeschte benotzt"
+                },
+                "clock": {
+                    "night": "Mëtten an der Nuecht. Schlofen dinn ech souwisou net.",
+                    "day": "An dat all Dag nees."
+                },
+                "botties": {
+                    "kicker": "Botties, de Casino a mengem Keller.",
+                    "body": "Asätz vun {players} Leit, zesummen {wagered} Botties.",
+                    "up": "Um Enn hat dir {count} méi.",
+                    "down": "Um Enn hat dir {count} manner.",
+                    "gambler": "huet {count}-mol gesat, méi wéi all déi aner",
+                    "richest": "huet ënnert dem Stréch {count} gewonnen",
+                    "poorest": "huet ënnert dem Stréch {count} verluer",
+                    "lucky": "huet mat engem Asaz {count} geholl"
+                },
+                "misc": {
+                    "kicker": "Wat ech soss nach esou gemaach hunn.",
+                    "messages": "Noriichte selwer geschriwwen",
+                    "reminders": "Reminder gesat",
+                    "names": "Nummännerunge matkritt",
+                    "collects": "mol ?botties verdeelt",
+                    "wrappeds": "Wrappeds ausgerechent, däint vläicht och"
+                },
+                "summary": {
+                    "commands": "Commands",
+                    "users": "Leit",
+                    "channels": "Chats",
+                    "top": "Liblingscommand"
                 }
             }
         }
@@ -3405,5 +4861,360 @@
     "autopresence": {
         "disabled": "susgeeOK auto presence ausgemaach",
         "enabled": "susgeeOK auto presence ugemaach"
+    },
+    "flags": {
+        "invalid": "{flag}: \"{value}\" ass kee gëltege Wäert, erwaart gëtt {type}",
+        "types": {
+            "string": "en Text",
+            "number": "eng Zuel",
+            "boolean": "true oder false",
+            "channel": "e Kanalnumm",
+            "users": "eng Lëscht vun Nimm, mat Kommae getrennt",
+            "platform": "7tv, bttv, ffz oder jiltv",
+            "source": "eng Plattform oder e Kanalnumm"
+        }
+    },
+    "stream": {
+        "title": {
+            "current": "aktuellen titel: {title}",
+            "done": "susgeeOK titel geännert: {title}"
+        },
+        "game": {
+            "current": "aktuell kategorie: {game}",
+            "done": "susgeeOK kategorie geännert: {game}"
+        },
+        "errors": {
+            "noToken": "susgeeDank {channel} muss sech eemol op susgee.dev umellen, fir datt ech titel a kategorie ännere kann",
+            "failed": "susgeeDank Twitch huet d'ännerung refuséiert",
+            "empty": "susgeeDank gëff en titel oder eng kategorie un",
+            "tooLong": "susgeeDank den titel däerf héchstens {max} zeeche laang sinn",
+            "notFound": "susgeeDank keng kategorie fonnt fir {query}"
+        }
+    },
+    "timers": {
+        "empty": "susgeeDank dëse kanal huet keng timer",
+        "list": "timer: {timers} susgeePoint {link}",
+        "added": "susgeeOK timer {name} erstallt: all {minutes} minutten, wann op d'mannst {lines} noriichten am chat waren",
+        "edited": "susgeeOK timer {name} geännert",
+        "enabled": "susgeeOK timer {name} ageschalt",
+        "disabled": "susgeeOK timer {name} ausgeschalt",
+        "removed": "susgeeOK timer {name} geläscht",
+        "messages": "{count} noriichten",
+        "errors": {
+            "exists": "susgeeDank en timer mam numm {name} gëtt et schonn",
+            "tooMany": "susgeeDank e kanal däerf héchstens {max} timer hunn",
+            "notFound": "susgeeDank et gëtt keen timer mam numm {name}",
+            "inactive": "susgeeDank de bot ass an dësem kanal grad net aktiv",
+            "failed": "susgeeDank d'noriicht konnt net geschéckt ginn",
+            "name": {
+                "invalid": "susgeeDank den numm däerf nëmme buschtawen, zuelen, - an _ enthalen (héchstens {max} zeechen)"
+            },
+            "messages": {
+                "empty": "susgeeDank gëff op d'mannst eng noriicht un",
+                "tooMany": "susgeeDank en timer däerf héchstens {max} noriichten hunn",
+                "tooLong": "susgeeDank eng noriicht däerf héchstens {max} zeeche laang sinn",
+                "reserved": "susgeeDank eng noriicht däerf net mat engem reservéierten zeechen ufänken"
+            },
+            "minutes": {
+                "invalid": "susgeeDank den intervall muss tëscht {min} an {max} minutte leien"
+            },
+            "lines": {
+                "invalid": "susgeeDank d'mindestzuel u noriichte muss tëscht 0 an {max} leien"
+            },
+            "liveState": {
+                "invalid": "susgeeDank live muss always, online oder offline sinn"
+            },
+            "enabled": {
+                "invalid": "susgeeDank enabled muss true oder false sinn"
+            }
+        }
+    },
+    "giveaways": {
+        "started": "Giveaway gestart! Schreif {keyword} an de Chat, fir matzemaachen. Et gëtt {winners} Gewënner.",
+        "startedTimed": "Giveaway gestart! Schreif {keyword} an de Chat, fir matzemaachen. Du hues {duration} Zäit, et gëtt {winners} Gewënner.",
+        "closed": "D'Participatioun un {keyword} ass zou, {count} Participanten. Gläich gëtt gezunn!",
+        "noEntries": "Et gëtt keng passend Participante méi fir ze zéien.",
+        "winner": "{users} huet de Giveaway gewonnen! ({count} Participanten)",
+        "winners": "Gewonnen hunn: {users}! ({count} Participanten)",
+        "claimHint": "Schreif bannent {seconds} Sekonnen eppes an de Chat, soss gëtt nei gezunn.",
+        "claimed": "{user} huet de Gewënn ofgeholl susgeeOK",
+        "expired": "{user} huet sech net gemellt, et gëtt nei gezunn.",
+        "ended": "De Giveaway {keyword} ass eriwwer.",
+        "cancelled": "De Giveaway {keyword} gouf ofgebrach.",
+        "conditions": {
+            "subOnly": "nëmme Subs",
+            "follow": "nëmme Follower",
+            "followage": "Follow zënter op d'mannst {age}",
+            "accountage": "Account méi al wéi {age}",
+            "luck": "méi Lous fir {luck}"
+        },
+        "info": {
+            "none": "Grad leeft kee Giveaway. Du kanns een och am Dashboard starten: {link}",
+            "open": "Giveaway {keyword}: op, {count} Participanten, nach {remaining}",
+            "closed": "Giveaway {keyword}: zou, {count} Participanten, Gewënner: {winners}"
+        },
+        "errors": {
+            "keyword": {
+                "invalid": "D'Keyword muss een eenzegt Wuert mat héchstens {max} Zeeche sinn."
+            },
+            "duration": {
+                "invalid": "D'Dauer muss tëscht {min} Sekonnen an {max} Stonne leien, z. B. 5m oder 1h."
+            },
+            "claim": {
+                "invalid": "D'Ofhuelzäit muss tëscht {min} an {max} Sekonne leien."
+            },
+            "followage": {
+                "invalid": "Ongëltegt Follow-Alter, z. B. 7d. Mat 0 mussen d'Participanten nëmme followen."
+            },
+            "accountage": {
+                "invalid": "Ongëltegt Account-Alter, z. B. 30d."
+            },
+            "winners": {
+                "invalid": "Et brauch tëscht 1 an {max} Gewënner."
+            },
+            "luck": {
+                "invalid": "Lous pro Roll: 1 bis {max}."
+            },
+            "action": {
+                "invalid": "Onbekannt Aktioun."
+            },
+            "running": "Et leeft schonn e Giveaway ({keyword}). Maach en als éischt zou oder beend en.",
+            "none": "Grad leeft kee Giveaway.",
+            "notOpen": "D'Participatioun ass schonn zou.",
+            "noEntries": "Et gëtt keng Participante fir ze zéien.",
+            "noWinner": "Dee Gewënner gëtt et net.",
+            "busy": "Et gëtt grad gezunn, waart e Moment."
+        }
+    },
+    "moderation": {
+        "inactive": "Dat geet nëmmen, wann Susgeebot an dësem Kanal Mod ass.",
+        "permit": {
+            "done": "{user} däerf {seconds} Sekonne laang Linken a Co. posten."
+        },
+        "immune": {
+            "added": "{user} ass elo vun der Moderatioun ausgeholl.",
+            "removed": "{user} gëtt nees moderéiert.",
+            "list": "Ausgeholl: {users}",
+            "none": "Keen ass ausgeholl."
+        },
+        "escalation": {
+            "reset": "Eskalatioun fir {user} zeréckgesat ({count} Reegelen)."
+        },
+        "nuke": {
+            "done": "Nuke #{id}: {users} Notzer, {messages} Noriichten.",
+            "running": "Nuke #{id}: {users} Notzer, {messages} Noriichten. Leeft nach {repeat} Sekonne weider, stopp en mat clearnuke.",
+            "undone": "Nuke #{id} réckgängeg: {lifted} vun {users} Notzer fräiginn.",
+            "cleared": "Gestoppt: {ids}",
+            "noneRunning": "Grad leeft keen Nuke.",
+            "lookback": "Zeréckkucken geet héchstens {max} Sekonnen.",
+            "repeat": "Mat -r geet et héchstens {max} Sekonne weider."
+        },
+        "errors": {
+            "phrase": {
+                "type": "Onbekannte Phrasentyp.",
+                "invalid": "D'Phrase ass eidel oder ze laang.",
+                "regex": "D'Regex ass ongëlteg."
+            },
+            "nuke": {
+                "notFound": "Nuke #{id} gëtt et net oder en ass méi al wéi 24 Stonnen.",
+                "deleteOnly": "Nuke #{id} huet nëmmen Noriichte geläscht, dat kann een net réckgängeg maachen."
+            }
+        },
+        "test": {
+            "disabled": "Moderatioun ass aus",
+            "obvious": "gesäit no Spam-Bot aus"
+        },
+        "tiers": {
+            "viewer": "Viewer",
+            "sub": "Sub",
+            "vip": "VIP",
+            "mod": "Mod"
+        },
+        "actions": {
+            "none": "näischt",
+            "delete": "läschen",
+            "timeout": "Timeout",
+            "ban": "Ban",
+            "warn": "Verwarnung"
+        },
+        "filters": {
+            "caps": "Groussbuschtawen",
+            "symbols": "Symboler",
+            "links": "Linken",
+            "repetition": "Widderhuelungen",
+            "mentions": "Massen-Mentions",
+            "ascii": "ASCII-Art",
+            "zalgo": "Zalgo",
+            "longwords": "Laang Wierder",
+            "length": "Laang Noriichten",
+            "copypasta": "Copypasta",
+            "selfpromo": "Eegereklamm"
+        },
+        "reasons": {
+            "caps": "Ze vill Groussbuschtawen",
+            "symbols": "Ze vill Symboler",
+            "links": "Linke sinn hei net erlaabt",
+            "repetition": "Ze vill Widderhuelungen",
+            "mentions": "Ze vill Mentions",
+            "ascii": "ASCII-Art",
+            "zalgo": "Zalgo-Text",
+            "longwords": "Ze laang Wierder",
+            "length": "Noriicht ze laang",
+            "copypasta": "Selwecht Noriicht ze dacks",
+            "selfpromo": "Eegereklamm",
+            "phrase": "Gespaart Phrase",
+            "keyword": "Keyword",
+            "nuke": "Nuke",
+            "protection": "Bot-Schutz",
+            "automod": "AutoMod",
+            "obvious": "Spam-Bot",
+            "score": "Verdacht op Spam-Bot ({total} Punkten: {points})",
+            "follow": "Follow-Bot"
+        },
+        "points": {
+            "young": "neien Account",
+            "noFollow": "followt net",
+            "first": "éischt Noriicht",
+            "avatar": "Standard-Avatar",
+            "bio": "keng Bio",
+            "color": "keng Chatfaarf",
+            "name": "generéierten Numm"
+        }
+    },
+    "modstats": {
+        "summary": "{user} huet an de leschten {days} Deeg {total|plural(one|mod-aktioun, other|mod-aktiounen)} gemaach: {bans|plural(one|ban, other|bans)}, {timeouts|plural(one|timeout, other|timeouts)}, {deletes|plural(one|geläscht noriicht, other|geläscht noriichten)}, {warns|plural(one|verwarnung, other|verwarnungen)}",
+        "none": "{user} huet an de leschten {days} Deeg keng mod-aktioune gemaach"
+    },
+    "emoteEditor": {
+        "added": "susgeeOK ({platform}) emote {emote} dobäigesat",
+        "addedMany": "susgeeOK ({platform}) dobäigesat: {emotes}",
+        "nothingAdded": "susgeeDank ({platform}) näischt dobäigesat",
+        "removed": "susgeeOK ({platform}) emote {emote} ewechgeholl",
+        "removedMany": "susgeeOK ({platform}) ewechgeholl: {emotes}",
+        "renamed": "susgeeOK ({platform}) {oldName} ëmbenannt an {newName}",
+        "replaced": "susgeeOK ({platform}) {oldEmote} ersat duerch {newEmote}",
+        "replacedAs": "susgeeOK ({platform}) {oldEmote} ersat duerch {newEmote} als {name}",
+        "replaceFailed": "susgeeDank ({platform}) {emote} konnt net dobäigesat ginn, {old} ass erëm dran: {reason}",
+        "slots": "({count|number}/{capacity|number})",
+        "exists": "susgeeDank ({platform}) {emote} ass schonn dran",
+        "existsAs": "susgeeDank ({platform}) {emote} ass schonn dran als {name}",
+        "nameTaken": "susgeeDank ({platform}) den numm {name} ass schonn vergeben",
+        "full": "susgeeDank ({platform}) d'emote-set ass voll ({count|number}/{capacity|number})",
+        "private": "susgeeDank ({platform}) {emote} ass privat a kann net dobäigesat ginn",
+        "notInSet": "susgeeDank ({platform}) {emote} ass net an dësem kanal",
+        "noneFound": "susgeeDank ({platform}) keent dovun ass an dësem kanal: {emotes}",
+        "sameName": "susgeeDank ({platform}) {emote} heescht schonn esou",
+        "renameUnsupported": "susgeeDank ({platform}) kann emotes net ëmbenennen",
+        "whoAdded": "susgeeNoted ({platform}) emote {emote} gouf vun {actor|antiPing} virun {delta|time} dobäigesat",
+        "whoAddedUnknown": "susgeeDank ({platform}) {emote} gouf net iwwer Susgeebot dobäigesat, ({platform}) weist net, vu wiem",
+        "botNotEditor": "susgeeDank Susgeebot ass keen ({platform}) editor an dësem kanal. setz mech hei dobäi: {url}",
+        "comingSoon": "susgeeDank ({platform}) kënnt geschwënn, am moment ginn nëmmen {available}",
+        "asSingle": "susgeeDank as: geet nëmme mat engem emote",
+        "lists": {
+            "notFound": "net fonnt: {emotes}",
+            "notInSet": "net dran: {emotes}",
+            "exists": "schonn dran: {emotes}",
+            "taken": "numm vergeben: {emotes}",
+            "private": "privat: {emotes}",
+            "full": "keng plaz méi: {emotes}",
+            "failed": "feelgeschloen: {emotes}",
+            "undoRemoved": "ewechgeholl: {emotes}",
+            "undoAdded": "erëm dobäigesat: {emotes}",
+            "undoRenamed": "zeréck ëmbenannt: {emotes}",
+            "undoSkipped": "net méiglech: {emotes}"
+        },
+        "noRights": "du hues keng ({platform}) editor-rechter an dësem kanal. @{streamer} kann dech mam command {prefix}7tveditor {user} dobäisetzen susgeeOK",
+        "notConnected": "susgeeDank ({platform}) ass an dësem kanal net verbonnen. de broadcaster kann dat am dashboard maachen: {url}",
+        "inAdminOnly": "susgeeDank in: ass nëmme fir admins",
+        "noSource": "susgeeDank ({platform}) kanal {channel|antiPing} huet keen emote-set",
+        "notInSource": "susgeeDank ({platform}) {emote} ass net am set vun {channel|antiPing}",
+        "undo": {
+            "ownOnly": "susgeeDank du kanns nëmmen deng eegen aktiounen réckgängeg maachen",
+            "nothing": "susgeeDank näischt réckgängeg ze maachen an de leschten {hours} stonnen",
+            "failed": "susgeeDank ({platform}) dës aktioun kann net méi réckgängeg gemaach ginn",
+            "done": "susgeeOK ({platform}) réckgängeg gemaach"
+        }
+    },
+    "jiltv": {
+        "error": {
+            "notFound": "susgeeDank (JilTV) emote {emote} net fonnt",
+            "forbidden": "susgeeDank de verbonnenen (JilTV)-account däerf an dësem set näischt änneren",
+            "rateLimit": "susgeeDank (JilTV) rate-limit erreecht, probéier et gläich nach eng Kéier",
+            "invalidName": "susgeeDank (JilTV) erlaabt dësen numm net",
+            "notConnected": "susgeeDank (JilTV) ass an dësem kanal net méi verbonnen, de broadcaster kann et am dashboard nei verbannen",
+            "noSet": "susgeeDank dëse kanal huet keen aktiivt emote-set op (JilTV)",
+            "api": "susgeeDank (JilTV) hat e feeler, probéier et gläich nach eng Kéier"
+        }
+    },
+    "cosmetics": {
+        "kind": {
+            "paint": "paint",
+            "badge": "badge",
+            "decoration": "decoration",
+            "font": "font"
+        },
+        "count": {
+            "paint": "{count|plural(one|paint, other|paints)}",
+            "badge": "{count|plural(one|badge, other|badges)}",
+            "decoration": "{count|plural(one|decoration, other|decorations)}",
+            "font": "{count|plural(one|font, other|fonts)}"
+        },
+        "rarities": {
+            "COMMON": "Common",
+            "UNCOMMON": "Uncommon",
+            "RARE": "Rare",
+            "EPIC": "Epic",
+            "LEGENDARY": "Legendary",
+            "MYTHIC": "Mythic"
+        },
+        "name": "{kind|include}: {name}",
+        "rarity": "raritéit: {rarity|include}",
+        "owned": "{owned|plural(one|besëtzer, other|besëtzer)} ({percent|number}%)",
+        "rank": "#{rank} no besëtzer",
+        "active": "{active|plural(one|notzer dréit et, other|notzer droen et)}",
+        "exclusive": "exklusiv",
+        "tradeLocked": "net handelbar",
+        "tenure": "fir {months|plural(one|mount, other|méint)} support",
+        "designers": "vun {designers}",
+        "none": "keen {kind|include} aktiv",
+        "notFound": "susgeeDank keen {kind|include} oder notzer fonnt",
+        "inventory": {
+            "empty": "huet keng cosmetics",
+            "rarest": "am seelensten: {kind|include} \"{name}\" ({owned|plural(one|besëtzer, other|besëtzer)})"
+        },
+        "rarest": {
+            "text": "Top 10 seelenst (JilTV) cosmetics susgeePoint {leaderboard}",
+            "entry": "{kind|include} \"{name}\": {owned|number}",
+            "none": "(JilTV) nach keng cosmetics mat besëtzer"
+        },
+        "rewards": {
+            "text": "{platform} aktuell rewards susgeePoint {rewards}",
+            "entry": "{kind|include} \"{name}\" (bis {date|date})",
+            "none": "grad keng rewards disponibel"
+        },
+        "stats": {
+            "users": "{count|plural(one|notzer, other|notzer)}",
+            "emotes": "{count|plural(one|emote, other|emotes)}",
+            "channels": "{count|plural(one|kanal, other|kanäl)}"
+        },
+        "sub": {
+            "since": "supporter zënter {months|plural(one|mount, other|méint)}",
+            "past": "war {months|plural(one|mount, other|méint)} supporter",
+            "never": "war nach ni (JilTV) supporter",
+            "gifted": "geschenkt"
+        },
+        "user": {
+            "owned": "huet {count|plural(one|cosmetic, other|cosmetics)}",
+            "personalSet": "personal set: {count|number} / {capacity|number}",
+            "followers": "{count|plural(one|follower, other|follower)}"
+        },
+        "twitch": {
+            "held": "bei {held|number} vun {checked|number} gepréifte notzer am inventar",
+            "worn": "vun {worn|plural(one|notzer, other|notzer)} am chat gedroen",
+            "active": "{active|number} aktiv an de leschten {days} deeg",
+            "seen": "mat {count|plural(one|badge, other|badges)} gesinn",
+            "recent": "lescht: {badges}",
+            "unseen": "nach mat kengem badge gesinn"
+        }
     }
 }

@@ -32,9 +32,7 @@
             "emote": "susgeeDank эмоут {emote} не является twitch-эмоутом",
             "permission": "susgeeDank права {permission} не существует. доступные права: {permissions}",
             "user": "susgeeDank пользователь {user} не найден",
-            "userPlatform": "susgeeDank пользователь {user|antiPing} не найден на {platform}",
-            "userOrBadge": "susgeeDank бейдж или пользователь не найдены",
-            "userOrPaint": "susgeeDank краска или пользователь не найдены"
+            "userPlatform": "susgeeDank пользователь {user|antiPing} не найден на {platform}"
         },
         "unknown": {
             "category": "(нет категории)",
@@ -46,9 +44,6 @@
         "userOptOut": "susgeeDank этот пользователь отключил логирование"
     },
     "toggle": {
-        "are": {
-            "changed": "susgeeOK {type|include} теперь {state|include}"
-        },
         "channel": {
             "changed": "susgeeOK {type|include} для {channel|antiPing} теперь {state|include}"
         },
@@ -58,7 +53,7 @@
             "state": "{type|include} сейчас {state|include}"
         },
         "names": {
-            "7tv": "обновления эмоутов (7TV)",
+            "emotes": "обновления эмоутов",
             "banMsg": "обновления банов",
             "command": "команда {command}",
             "updateMsg": "обновления названия/категории"
@@ -72,10 +67,9 @@
     "7tv": {
         "dod": "(7TV) сейчас лежит, попробуй позже",
         "badge": {
-            "active": "{active|plural(one|пользователь использует, other|пользователей используют)} этот бейдж",
+            "active": "{active|plural(one|пользователь использует, few|пользователя используют, many|пользователей используют, other|пользователя используют)} этот бейдж",
             "name": "бейдж: {badge}",
-            "none": "нет активного бейджа",
-            "owned": "{owned|plural(one|пользователь владеет, other|пользователей владеют)} этим бейджем",
+            "owned": "{owned|plural(one|пользователь владеет, few|пользователя владеют, many|пользователей владеют, other|пользователя владеют)} этим бейджем",
             "added": "добавлен {date|time} назад"
         },
         "editor": {
@@ -89,16 +83,7 @@
         },
         "emote": {
             "added": "susgeeOK добавлен эмоут {emote}",
-            "removed": "susgeeOK удалён эмоут {emote}",
-            "renamed": "susgeeOK {oldName} переименован в {newName}",
-            "replaced": "susgeeOK {oldEmote} заменён на {newEmote}",
-            "yoinked": "susgeeOK эмоут {emote} украден с {channel|antiPing}",
             "fromChannel": "с канала {channel|antiPing}"
-        },
-        "emotes": {
-            "removed": "удалённые эмоуты: {emotes}",
-            "notRemoved": "не удалённые эмоуты: {emotes}",
-            "notFound": "не найденные эмоуты: {emotes}"
         },
         "emoteSet": {
             "capacity": "вместимость: {count|number} / {capacity|number}",
@@ -124,7 +109,6 @@
             "emoteNotFound": "susgeeDank эмоут {emote} не найден",
             "emoteNotFoundInSet": "susgeeDank эмоут {emote} не найден в этом наборе",
             "emoteLinkNotFound": "susgeeDank по этой ссылке эмоут не найден",
-            "noEmotesFoundToRemove": "susgeeDank нечего удалять",
             "emoteSetFull": "susgeeDank эмоут не добавлен, набор уже полный",
             "emoteSetLimitReached": "susgeeDank достигнут максимум наборов эмоутов. Удали неиспользуемый набор на https://7tv.app и попробуй снова",
             "invalidName": "susgeeDank в имени эмоута есть символ, который (7TV) не разрешает",
@@ -135,7 +119,6 @@
             "noEditor": "susgeeDank Susgeebot не является редактором (7TV) этого канала. добавь меня на https://7tv.app/settings/editors",
             "noEmoteSetCreation": "susgeeDank у бота нет права создавать новый набор эмоутов. https://7tv.app/settings/editors",
             "noActiveEmoteSetChange": "susgeeDank у бота нет права менять активный набор эмоутов. https://7tv.app/settings/editors",
-            "privateEmote": "susgeeDank эмоут {emote} приватный и его нельзя добавить",
             "ezGifError": "susgeeDank сейчас поддерживаются только ссылки на эмоуты с BTTV, 7TV и FFZ",
             "cantStealFromSelf": "susgeeDank нельзя тырить свои же эмоуты",
             "emoteSetNotOwned": "susgeeDank этот набор эмоутов не принадлежит {channel|antiPing}",
@@ -143,10 +126,9 @@
             "alreadySynced": "susgeeDank синхронизировать нечего, набор уже такой же"
         },
         "paint": {
-            "active": "{active|plural(one|пользователь использует, other|пользователей используют)} эту краску",
+            "active": "{active|plural(one|пользователь использует, few|пользователя используют, many|пользователей используют, other|пользователя используют)} эту краску",
             "name": "Краска: {paint}",
-            "none": "нет активной краски",
-            "owned": "{owned|plural(one|пользователь владеет, other|пользователей владеют)} этой краской",
+            "owned": "{owned|plural(one|пользователь владеет, few|пользователя владеют, many|пользователей владеют, other|пользователя владеют)} этой краской",
             "added": "добавлена {date|time} назад"
         },
         "presence": {
@@ -161,19 +143,19 @@
             "giftedSub": "подарена {giftedBy|antiPing}",
             "neverSubbed": "никогда не был подписан на (7TV)",
             "nextBadge": "следующий бейдж \"{badge}\" {delta} ({percent}%)",
-            "nextBadgeInDays": "через {days|plural(one|день, other|дней)}",
-            "nextBadgeInHours": "через {hours|plural(one|час, other|часов)}",
+            "nextBadgeInDays": "через {days|plural(one|день, few|дня, many|дней, other|дня)}",
+            "nextBadgeInHours": "через {hours|plural(one|час, few|часа, many|часов, other|часа)}",
             "renews": "продлится через {delta|time}",
-            "since": "всего подписан {days|plural(one|день, other|дней)}",
-            "subscribedFor": "раньше был подписан {days|plural(one|день, other|дней)}"
+            "since": "всего подписан {days|plural(one|день, few|дня, many|дней, other|дня)}",
+            "subscribedFor": "раньше был подписан {days|plural(one|день, few|дня, many|дней, other|дня)}"
         },
         "copySet": {
-            "success": "susgeeOK скопировано {count|plural(one|эмоут, other|эмоутов)} в https://7tv.app/emote-sets/{emoteSetId} и набор активирован",
-            "notActivated": "susgeeOK скопировано {count|plural(one|эмоут, other|эмоутов)} в https://7tv.app/emote-sets/{emoteSetId}, но активировать не вышло",
+            "success": "susgeeOK скопировано {count|plural(one|эмоут, few|эмоута, many|эмоутов, other|эмоута)} в https://7tv.app/emote-sets/{emoteSetId} и набор активирован",
+            "notActivated": "susgeeOK скопировано {count|plural(one|эмоут, few|эмоута, many|эмоутов, other|эмоута)} в https://7tv.app/emote-sets/{emoteSetId}, но активировать не вышло",
             "notCopied": "не скопированные эмоуты: {emotes}"
         },
         "mergeSet": {
-            "success": "susgeeOK добавлено {added|plural(one|эмоут, other|эмоутов)}, заменено {replaced} в https://7tv.app/emote-sets/{emoteSetId}",
+            "success": "susgeeOK добавлено {added|plural(one|эмоут, few|эмоута, many|эмоутов, other|эмоута)}, заменено {replaced} в https://7tv.app/emote-sets/{emoteSetId}",
             "nothingToDo": "susgeeDank все эмоуты уже есть в наборе"
         },
         "syncSet": {
@@ -183,20 +165,21 @@
         "user": {
             "badge": "бейдж: {badge}",
             "created": "создан {date|time} назад",
-            "editorOf": "редактор в {channels|plural(one|канале, other|каналах)}",
-            "editors": "{editors|plural(one|редактор, other|редакторов)}",
+            "editorOf": "редактор в {channels|plural(one|канале, few|каналах, many|каналах, other|канала)}",
+            "editors": "{editors|plural(one|редактор, few|редактора, many|редакторов, other|редактора)}",
             "emoteSet": "набор эмоутов: {count|number} / {capacity|number}",
             "paint": "краска: {paint}",
             "profile": "Профиль: {profile}",
             "roles": "Роли: {roles}",
-            "unlocked": "открыто {paints|plural(one|краска, other|красок)} и {badges|plural(one|бейдж, other|бейджей)}"
+            "unlocked": "открыто {paints|plural(one|краска, few|краски, many|красок, other|краски)} и {badges|plural(one|бейдж, few|бейджа, many|бейджей, other|бейджа)}"
         },
         "updates": {
             "channel": "канал {channel|antiPing}",
             "actor": "редактор {actor|antiPing}",
             "emote": {
                 "added": "добавлен эмоут {emote}",
-                "removed": "удалён эмоут {emote}"
+                "removed": "удалён эмоут {emote}",
+                "many": "изменено эмоутов: {count}"
             },
             "emoteSet": {
                 "changed": "активный набор изменён с {old} на {new}",
@@ -207,6 +190,20 @@
         },
         "whoAddedThisEmote": "susgeeNoted эмоут {emote} добавил {actor|antiPing} {delta|time} назад",
         "yoink": "susgeeOK эмоут {emote} стырен с канала {channel|antiPing} WideHardo Clap"
+    },
+    "bttv": {
+        "error": {
+            "notFound": "susgeeDank (BTTV) эмоут {emote} не найден",
+            "notApproved": "susgeeDank (BTTV) {emote} ещё не одобрен, добавить нельзя",
+            "notAllowed": "susgeeDank (BTTV) {emote} нельзя добавить в этот канал",
+            "full": "susgeeDank (BTTV) нет места для {emote}",
+            "forbidden": "susgeeDank Susgeebot не может ничего менять на (BTTV) в этом канале. https://betterttv.com/dashboard/editors",
+            "token": "susgeeDank логин Susgeebot на (BTTV) истёк, сообщи об этом",
+            "api": "susgeeDank (BTTV) выдал ошибку, попробуй чуть позже",
+            "rateLimit": "susgeeDank (BTTV) rate limit, попробуй чуть позже",
+            "invalidName": "susgeeDank (BTTV) не принимает такое имя, только буквы и цифры",
+            "renameUpload": "susgeeDank (BTTV) собственные загрузки канала переименовать не могу"
+        }
     },
     "8ball": {
         "msg1": "скорее всего",
@@ -224,9 +221,9 @@
     },
     "aare": "Ааре в {city} сейчас {temp}°C",
     "activeChannel": {
-        "messages": "{channel} ({entries|plural(one|сообщение, other|сообщений)})",
+        "messages": "{channel} ({entries|plural(one|сообщение, few|сообщения, many|сообщений, other|сообщения)})",
         "noEntries": "сообщений пользователя {user|antiPing} в базе нет",
-        "success": "susgeeNoted {messages|number} сообщений найдено в {channels|plural(one|channel, other|channels)} susgeePoint {paste}"
+        "success": "susgeeNoted {messages|number} сообщений найдено в {channels|plural(one|канале, few|каналах, many|каналах, other|канала)} susgeePoint {paste}"
     },
     "addBot": "Добавьте Susgeebot через мой сайт susgeePoint https://susgee.dev/",
     "affiliatePing": {
@@ -280,7 +277,7 @@
         "notBanned": "susgeeDank не удалось забанить {user}"
     },
     "banList": {
-        "success": "susgeeOK забанено {count|plural(one|пользователь, other|пользователей)}"
+        "success": "susgeeOK забанено {count|plural(one|пользователь, few|пользователя, many|пользователей, other|пользователя)}"
     },
     "bans": {
         "noEntries": "susgeeDank у {channel|antiPing} нет залогированных банов {delta|include}",
@@ -312,7 +309,7 @@
         "none": "У Susgeebot нет сабов"
     },
     "botties": {
-        "appendix": "🏦 {botties|plural(one|bottie, other|botties)}, престиж {prestige}",
+        "appendix": "🏦 {botties|plural(one|bottie, few|botties, many|botties, other|botties)}, престиж {prestige}",
         "banned": "FeelsBadMan тебя забанили в botties",
         "cooldown": "susgeeDank {randomMessage|include} будет доступно через {cooldown|time}",
         "cooldowns": {
@@ -384,7 +381,7 @@
             "msg31": "🌌 Банк Botties уже ждёт. Бери ещё Botties и расширяй техколлекцию. Используй шанс воплотить цифровые мечты, {user}"
         },
         "newUser": "Добро пожаловать в виртуальный мир, {user}! Как новичок ты получаешь стартовый набор из 20 цифровых Botties. Трать их с умом, начинай технологическое путешествие и открывай крутые апгрейды. Кайфуй от мира компьютеров!",
-        "notEnough": "susgeeDank у тебя не хватает botties! у тебя {botties|plural(one|bottie, other|botties)}",
+        "notEnough": "susgeeDank у тебя не хватает botties! у тебя {botties|plural(one|bottie, few|botties, many|botties, other|botties)}",
         "prestigeAvailable": "У тебя хватает Botties на следующий престиж. Престиж {prestige} стоит {cost|number} Botties",
         "treasureChest": "🎁 Ты нашёл сундук! Получаешь {bonus} Botties!"
     },
@@ -402,10 +399,10 @@
     },
     "channelStats": {
         "added": "добавлен {added|time} назад",
-        "messages": "{messages|plural(one|залогированное сообщение, other|залогированных сообщений)}"
+        "messages": "{messages|plural(one|залогированное сообщение, few|залогированных сообщения, many|залогированных сообщений, other|залогированного сообщения)}"
     },
     "channelSettings": {
-        "dashboard": "susgeePoint настройки этого канала живут в дашборде: {url}"
+        "dashboard": "susgeePoint настройки {channel} живут в дашборде: {url}"
     },
     "chat": {
         "noData": "у меня нет данных по этому пользователю",
@@ -420,7 +417,7 @@
     },
     "chatting": {
         "noEntries": "susgeeDank сообщений от {user|antiPing} в канале {channel|antiPing} не найдено {delta|include}",
-        "success": "susgeeOK {user|antiPing} отправил {count|plural(one|сообщение, other|сообщений)} в канале {channel|antiPing} {delta|include}"
+        "success": "susgeeOK {user|antiPing} отправил {count|plural(one|сообщение, few|сообщения, many|сообщений, other|сообщения)} в канале {channel|antiPing} {delta|include}"
     },
     "clip": {
         "forbidden": "susgeeSad канал {channel|antiPing} не разрешает создавать клипы",
@@ -469,6 +466,14 @@
             "taken": "susgeeDank {name} уже занято командой или алиасом",
             "brokenSource": "susgeeDank эта команда ссылается на удалённую команду",
             "isLink": "susgeeDank {name} запускает команду другого канала, правь её там"
+        },
+        "flagInvalid": "susgeeDank неверное значение для {flag}: {value}",
+        "variables": {
+            "notLive": "{channel} не в эфире",
+            "live": "{channel} сейчас в эфире",
+            "unknown": "неизвестно",
+            "notFollowing": "{user} не фолловит {channel}",
+            "noPermission": "(только для модов)"
         }
     },
     "deleteSuggest": {
@@ -481,15 +486,15 @@
         "link": "susgeeBot загляни к нам в discord susgeePoint {link}"
     },
     "eCount": {
-        "entry": "{emote} использовали {count|plural(one|раз, other|раз)} в канале {channel|antiPing}",
+        "entry": "{emote} использовали {count|plural(one|раз, few|раза, many|раз, other|раза)} в канале {channel|antiPing}",
         "noEntries": "susgeeDank в базе ничего нет"
     },
     "eCountToday": {
-        "entry": "эмоут {emote} сегодня использовали {count|plural(one|раз, other|раз)} в канале {channel|antiPing}",
+        "entry": "эмоут {emote} сегодня использовали {count|plural(one|раз, few|раза, many|раз, other|раза)} в канале {channel|antiPing}",
         "noEntries": "susgeeDank за сегодня в базе ничего нет"
     },
     "eCountUser": {
-        "entry": "{user|antiPing} использовал эмоут {emote} {entries|plural(one|раз, other|раз)} в канале {channel|antiPing}"
+        "entry": "{user|antiPing} использовал эмоут {emote} {entries|plural(one|раз, few|раза, many|раз, other|раза)} в канале {channel|antiPing}"
     },
     "eLast": {
         "entry": "эмоут {emote} последний раз использовали {date} в канале {channel|antiPing} ({delta|time} назад)",
@@ -523,18 +528,18 @@
     "gamba": {
         "lost": "проиграл 📉",
         "noBotties": "susgeeDank у тебя нет botties! набери {prefix}botties, чтобы получить",
-        "notEnough": "susgeeDank нельзя ставить больше botties, чем есть. у тебя {botties|plural(one|bottie, other|botties)}",
+        "notEnough": "susgeeDank нельзя ставить больше botties, чем есть. у тебя {botties|plural(one|bottie, few|botties, many|botties, other|botties)}",
         "notZero": "susgeeDank нельзя ставить 0 botties",
         "prestige": "У тебя хватает Botties на следующий престиж! Престиж {prestige} стоит {cost|number}. Чтобы перейти дальше, используй {prefix}prestige",
-        "response": "ты {result|include} {betAmount|plural(one|bottie, other|botties)}! теперь у тебя {newAmount|plural(one|bottie, other|botties)}",
+        "response": "ты {result|include} {betAmount|plural(one|bottie, few|botties, many|botties, other|botties)}! теперь у тебя {newAmount|plural(one|bottie, few|botties, many|botties, other|botties)}",
         "won": "выиграл 📈"
     },
     "give": {
         "neverPlayed": "susgeeDank {user|antiPing} никогда не играл в botties",
-        "notEnough": "susgeeDank нельзя отдать больше botties, чем есть! у тебя {botties|plural(one|bottie, other|botties)}",
+        "notEnough": "susgeeDank нельзя отдать больше botties, чем есть! у тебя {botties|plural(one|bottie, few|botties, many|botties, other|botties)}",
         "notZero": "susgeeDank нельзя отдать 0 botties",
         "self": "susgeeDank нельзя дарить botties самому себе",
-        "success": "ты отдал {user|antiPing} {amount|plural(one|bottie, other|botties)}. теперь у тебя {senderBotties|plural(one|bottie, other|botties)}, у {user|antiPing} теперь {receiverBotties|plural(one|bottie, other|botties)}"
+        "success": "ты отдал {user|antiPing} {amount|plural(one|bottie, few|botties, many|botties, other|botties)}. теперь у тебя {senderBotties|plural(one|bottie, few|botties, many|botties, other|botties)}, у {user|antiPing} теперь {receiverBotties|plural(one|bottie, few|botties, many|botties, other|botties)}"
     },
     "globalMessage": {
         "preview": "предпросмотр: {link}",
@@ -554,6 +559,11 @@
             "added": "(7TV) {kind} \"{name}\" добавлен",
             "removed": "(7TV) {kind} \"{name}\" удалён",
             "renamed": "(7TV) {kind} \"{oldName}\" переименован в \"{newName}\""
+        },
+        "jiltv": {
+            "added": "(JilTV) добавлено: {kind} \"{name}\"",
+            "removed": "(JilTV) удалено: {kind} \"{name}\"",
+            "renamed": "(JilTV) переименовано: {kind} \"{oldName}\" → \"{newName}\""
         }
     },
     "gpt": {
@@ -564,18 +574,20 @@
         "access": "доступ: {access}",
         "cooldown": "кулдаун: {cooldown}с",
         "everyone": "все",
-        "usage": "использование: {usage|include}"
+        "usage": "использование: {usage|include}",
+        "category": "категория {category} • команд: {count} • {link}",
+        "flags": "флаги: {flags}"
     },
     "hug": {
         "bot": "MrDestructoid // 🤗",
         "noUser": "{hugger} обнимает {receiver} VirtualHug",
         "self": "{hugger} обнимает сам себя FeelsBadMan",
-        "success": "{hugger} обнимает {receiver} VirtualHug {receiver} обняли {count|plural(one|раз, other|раз)}"
+        "success": "{hugger} обнимает {receiver} VirtualHug {receiver} обняли {count|plural(one|раз, few|раза, many|раз, other|раза)}"
     },
     "rehug": {
         "noLastHug": "Тебя никто не обнимал за последние 24 часа. FeelsBadMan",
         "userNotFound": "Пользователь не найден.",
-        "success": "{hugger} обнимает {receiver} в ответ! ({receiver} обняли {count|plural(one|раз, other|раз)})"
+        "success": "{hugger} обнимает {receiver} в ответ! ({receiver} обняли {count|plural(one|раз, few|раза, many|раз, other|раза)})"
     },
     "irc": {
         "banned": "@{user} забанен в канале @{channel}",
@@ -596,8 +608,8 @@
         "average": "Ø {length} символов",
         "words": "слова: {words}",
         "emotes": "эмоуты: {emotes}",
-        "timeouts": "{count|plural(one|таймаут, other|таймаутов)}",
-        "bans": "{count|plural(one|бан, other|банов)}"
+        "timeouts": "{count|plural(one|таймаут, few|таймаута, many|таймаутов, other|таймаута)}",
+        "bans": "{count|plural(one|бан, few|бана, many|банов, other|бана)}"
     },
     "language": {
         "changed": "susgeeOK язык теперь русский",
@@ -612,16 +624,18 @@
     "leaderboard": {
         "cat": {
             "badges": "бейджи (7TV)",
+            "jiltvBadges": "бейджи (JilTV)",
             "botties": "botties",
             "commands": "Команды",
             "paints": "краски (7TV)",
+            "jiltvPaints": "краски (JilTV)",
             "prestige": "престиж",
             "treasures": "сундуки"
         },
         "template": {
             "badges": "\"{name}\": {count|number}",
-            "botties": "престиж {prestige}, {botties|plural(one|bottie, other|botties)}",
-            "command": "{command}: {count|plural(one|использование, other|использований)}",
+            "botties": "престиж {prestige}, {botties|plural(one|bottie, few|botties, many|botties, other|botties)}",
+            "command": "{command}: {count|plural(one|использование, few|использования, many|использований, other|использования)}",
             "paints": "\"{name}\": {count|number}",
             "prestige": "{prestige}",
             "treasures": "{treasures}"
@@ -629,10 +643,10 @@
         "text": "топ-10 {rankingType} {category|include} susgeePoint {leaderboard}"
     },
     "lines": {
-        "success": "в канале {channel|antiPing} {count|plural(one|залогированная строка, other|залогированных строк)} {time|include}"
+        "success": "в канале {channel|antiPing} {count|plural(one|залогированная строка, few|залогированные строки, many|залогированных строк, other|залогированной строки)} {time|include}"
     },
     "linesUser": {
-        "success": "{user|antiPing} написал {count|plural(one|залогированную строку, other|залогированных строк)} {time|include} в канале {channel|antiPing}"
+        "success": "{user|antiPing} написал {count|plural(one|залогированную строку, few|залогированные строки, many|залогированных строк, other|залогированной строки)} {time|include} в канале {channel|antiPing}"
     },
     "liveMsg": "susgeeOK {state|include} лайв-обновления для {streamer|antiPing}",
     "livePing": {
@@ -655,7 +669,7 @@
         "noRole": "susgeeDank {user|antiPing} не {type|include} в канале {channel|antiPing}",
         "noTracked": "susgeeDank {user|antiPing} не {type|include} ни в одном отслеживаемом канале",
         "since": "{type|include} уже {since|time}",
-        "success": "{user|antiPing} {type|include} в {count|plural(one|отслеживаемом канале, other|отслеживаемых каналах)} susgeePoint {link}",
+        "success": "{user|antiPing} {type|include} в {count|plural(one|отслеживаемом канале, few|отслеживаемых каналах, many|отслеживаемых каналах, other|отслеживаемого канала)} susgeePoint {link}",
         "vip": "vip"
     },
     "maersuggest": {
@@ -669,13 +683,13 @@
         "noEntries": "susgeeDank {user|antiPing} никогда не писал в {channel|antiPing}",
         "success": "самое частое сообщение {user|antiPing} в канале {channel|antiPing}",
         "message": "Сообщение: {message}",
-        "count": "{count|plural(one|раз, other|раз)}"
+        "count": "{count|plural(one|раз, few|раза, many|раз, other|раза)}"
     },
     "mostSentChannel": {
         "noEntries": "susgeeDank в {channel|antiPing} не нашлось сообщений {delta|include}",
         "success": "самое частое сообщение {delta|include} в {channel|antiPing}",
         "message": "сообщение: {message}",
-        "count": "{count|plural(one|раз, other|раз)}"
+        "count": "{count|plural(one|раз, few|раза, many|раз, other|раза)}"
     },
     "myReminder": {
         "noEntries": "susgeeDank у тебя нет активных напоминаний",
@@ -699,13 +713,14 @@
     "notifications": {
         "blog": "Новый пост в Twitch Blog: {title} susgeePoint {url}",
         "changelog": "Ченджлог Twitch для разрабов обновился! susgeePoint {url}",
-        "susgeechangelog": "Новый changelog susgee: {summary} susgeePoint {url}",
+        "susgeechangelog": "Новый changelog Susgee: {summary} susgeePoint {url}",
         "types": {
             "7tv": "косметика 7TV / глобальные эмоуты",
+            "jiltv": "изменения косметики JilTV",
             "twitch": "глобальные эмоуты / бейджи Twitch",
             "blog": "обновления Twitch blog",
             "changelog": "обновления ченджлога Twitch",
-            "susgeechangelog": "changelog susgee"
+            "susgeechangelog": "changelog Susgee"
         }
     },
     "notify": {
@@ -740,6 +755,11 @@
         "paste": {
             "header": "Активные уведомления в {channel}",
             "ping": "пинг: {users}"
+        },
+        "in": {
+            "notJoined": "Susgeebot не сидит в {channel}",
+            "noAccess": "Ты не мод в {channel}",
+            "where": "в {channel}"
         }
     },
     "optOut": {
@@ -750,7 +770,13 @@
         "notOptOutCommand": "susgeeDank от {command} нельзя отписаться",
         "list": "Ты отписан от этих команд susgeePoint {list}",
         "noList": "susgeeDank ты ни от каких команд не отписан.",
-        "optedOutOfAllList": "susgeeOK ты отписан от всех команд."
+        "self": "susgeeDank себя добавить нельзя, на тебя команды работают всегда",
+        "namesAndExcept": "susgeeDank либо ники, либо except:, не оба сразу",
+        "tooMany": "susgeeDank можно указать максимум {max} человек на команду",
+        "successExcept": "susgeeOK ты отписался от {command} для всех, кроме {users}",
+        "blockedUsers": "susgeeOK {users} больше не может использовать {command} на тебе",
+        "listExcept": "{command} (кроме {users})",
+        "listOnly": "{command} (только {users})"
     },
     "optIn": {
         "success": "susgeeOK ты снова подписался на команду {command}",
@@ -758,7 +784,9 @@
         "optedIntoAll": "susgeeOK ты снова подписан на все команды",
         "cannotOptInSingle": "susgeeDank ты отписан от всех команд, нельзя включить только одну",
         "nothingToOptIn": "susgeeDank ты и так подписан на всё",
-        "notOptOutCommand": "susgeeDank от {command} нельзя отписаться"
+        "notOptOutCommand": "susgeeDank от {command} нельзя отписаться",
+        "allowedUsers": "susgeeOK {users} снова может использовать {command} на тебе",
+        "notInList": "susgeeDank {users} не был заблокирован для {command}"
     },
     "permissions": {
         "insufficient": {
@@ -787,8 +815,8 @@
         "tooLong": "susgeeDank префикс может быть максимум 15 символов"
     },
     "prestige": {
-        "notEnough": "у тебя не хватает botties. престиж {prestige} стоит {cost|number} botties, у тебя {botties|plural(one|bottie, other|botties)}",
-        "success": "престиж успешен! теперь у тебя {botties|plural(one|bottie, other|botties)} и ты на престиже {prestige}. следующий стоит {cost|number} botties"
+        "notEnough": "у тебя не хватает botties. престиж {prestige} стоит {cost|number} botties, у тебя {botties|plural(one|bottie, few|botties, many|botties, other|botties)}",
+        "success": "престиж успешен! теперь у тебя {botties|plural(one|bottie, few|botties, many|botties, other|botties)} и ты на престиже {prestige}. следующий стоит {cost|number} botties"
     },
     "randLine": {
         "noEntries": "susgeeDank {user|antiPing} никогда не писал в {channel|antiPing}",
@@ -797,7 +825,7 @@
     },
     "receivedSubs": {
         "noEntries": "susgeeDank мы не логировали подаренных сабов для {user|antiPing}",
-        "success": "{user|antiPing} получил {count|plural(one|сабгифт, other|сабгифтов)} {delta|include}"
+        "success": "{user|antiPing} получил {count|plural(one|сабгифт, few|сабгифта, many|сабгифтов, other|сабгифта)} {delta|include}"
     },
     "remind": {
         "at": "{time}",
@@ -810,8 +838,7 @@
         "other": "я напомню {user|antiPing}",
         "pastDate": "susgeeDank нельзя ставить напоминания в прошлое",
         "self": "я тебе напомню",
-        "tooFarAway": "susgeeDank нельзя ставить напоминание больше чем на 2 года вперёд",
-        "userBlocked": "susgeePoint тебе нельзя ставить напоминания {user|antiPing}"
+        "tooFarAway": "susgeeDank нельзя ставить напоминание больше чем на 2 года вперёд"
     },
     "reminder": {
         "tooLong": "@{receiver} твои напоминания слишком длинные для чата susgeePoint {paste}",
@@ -871,8 +898,8 @@
         "renews": "продлится через {delta|time}",
         "statusHidden": "пользователь {user|antiPing} скрыл статус подписки",
         "streak": "стрик {streak} мес.",
-        "since": "подписан на {channel|antiPing} уже {months|plural(one|месяц, other|месяцев)}",
-        "subscribedFor": "раньше был подписан на {channel|antiPing} {months|plural(one|месяц, other|месяцев)}",
+        "since": "подписан на {channel|antiPing} уже {months|plural(one|месяц, few|месяца, many|месяцев, other|месяца)}",
+        "subscribedFor": "раньше был подписан на {channel|antiPing} {months|plural(one|месяц, few|месяца, many|месяцев, other|месяца)}",
         "tier": "саб {tier} тира"
     },
     "subgifts": {
@@ -889,7 +916,15 @@
         "resub": "$(user) продлил саб $(tier) — подписан уже $(months) мес. sheCrazy",
         "gift": "$(user) дарит $(count) саб(ов)!! sheCrazy всего подарено $(total) саб(ов)!",
         "raid": "$(user) рейдит с $(viewers) зрител(ями) sheCrazy",
-        "bits": "$(user) закинул $(bits) битов, спасибо sheCrazy"
+        "bits": "$(user) закинул $(bits) битов, спасибо sheCrazy",
+        "follow": "Спасибо за фоллов, $(users) sheCrazy",
+        "followMore": "и ещё {count}",
+        "shoutout": "$(user) дал нам шаутаут, спасибо sheCrazy",
+        "charity": "$(user) пожертвовал $(amount) в $(charity) sheCrazy",
+        "hypetrain": "Хайп-трейн стартовал! sheCrazy",
+        "hypetrainend": "Хайп-трейн закончился, достигнут уровень $(level) sheCrazy",
+        "redemption": "$(user) активировал $(reward)",
+        "adbreak": "Рекламная пауза на $(duration), скоро вернёмся"
     },
     "subinfo": {
         "noEntries": "В канале {channel|antiPing} не раздавали сабы {delta|include}",
@@ -928,7 +963,7 @@
     },
     "timeouts": {
         "noEntries": "{user|antiPing} ещё не получал таймаутов в канале {channel|antiPing} {delta|include}",
-        "userStats": "{user|antiPing} набрал всего {count|plural(one|таймаут, other|таймаутов)} в канале {channel|antiPing} {delta|include}"
+        "userStats": "{user|antiPing} набрал всего {count|plural(one|таймаут, few|таймаута, many|таймаутов, other|таймаута)} в канале {channel|antiPing} {delta|include}"
     },
     "unban": {
         "noUsers": "susgeeDank никого не удалось найти",
@@ -937,7 +972,10 @@
     "unRemind": {
         "notFound": "susgeeDank напоминания с id {id} нет",
         "notYours": "susgeeDank напоминание с id {id} не твоё",
-        "success": "susgeeOK напоминание с id {id} удалено"
+        "success": "susgeeOK напоминание с id {id} удалено",
+        "noneLeft": "susgeeDank у тебя нет открытых напоминаний",
+        "noneFor": "susgeeDank у тебя нет открытого напоминания для {user}",
+        "successFor": "susgeeOK напоминание с id {id} для {user} удалено"
     },
     "user": {
         "age": "возраст: {age|time}",
@@ -1050,7 +1088,7 @@
         },
         "addBetween": {
             "usage": "<слово-вставка> <слово-разделитель>",
-            "description": "разбивает каждое слово в отдельное сообщение"
+            "description": "вставляет слово-вставку между каждым словом или буквой"
         },
         "addBot": {
             "description": "информация, как добавить бота"
@@ -1087,7 +1125,8 @@
             "description": "отправляет ссылку на аватарку пользователя"
         },
         "badge": {
-            "description": "показывает текущий бейдж (7TV) пользователя"
+            "description": "показывает бейдж 7TV, JilTV или Twitch либо активный бейдж пользователя, на платформе эмоутов канала по умолчанию, если флаг не задаёт другую",
+            "usage": "<пользователь | бейдж>"
         },
         "ban": {
             "usage": "<Пользователь>",
@@ -1212,7 +1251,17 @@
                 "live": "<имя> [always | online | offline]",
                 "info": "<имя>"
             },
-            "description": "управляет кастомными командами (добавить, удалить, настройки, алиасы, копировать, линковать)"
+            "description": "управляет кастомными командами (добавить, удалить, настройки, алиасы, копировать, линковать)",
+            "flags": {
+                "cooldown": "Кулдаун для всех в секундах",
+                "usercooldown": "Кулдаун на пользователя в секундах",
+                "type": "Как отвечать: say, reply или me",
+                "perm": "Кто может использовать команду: everyone, vip, mod или broadcaster",
+                "live": "Когда команда отвечает: always, online или offline",
+                "public": "Показывать на публичной странице команд",
+                "enabled": "Включить или выключить команду",
+                "disabled": "Создать команду выключенной"
+            }
         },
         "deleteSuggest": {
             "usage": "<id>",
@@ -1222,7 +1271,7 @@
             "description": "отправляет ссылку на наш discord-сервер"
         },
         "dislikes": {
-            "usage": "<YouTube Video ID/Link>",
+            "usage": "<ID/ссылка на видео YouTube>",
             "description": "показывает статистику youtube-видео"
         },
         "duhuuuuuuure": {
@@ -1265,8 +1314,8 @@
             "description": "показывает информацию обо всех наборах эмоутов (7TV) канала"
         },
         "eSearch": {
-            "usage": "[bttv | ffz | seventv] <эмоут>",
-            "description": "ищет эмоут на bttv/ffz/7tv по имени"
+            "usage": "[bttv | ffz | seventv | jiltv] <эмоут>",
+            "description": "ищет эмоут на bttv/ffz/7tv/jiltv по имени"
         },
         "eval": {
             "usage": "<код>",
@@ -1459,7 +1508,10 @@
         },
         "notify": {
             "description": "Подписаться на уведомления о разных событиях",
-            "usage": "<тип> (<канал>)"
+            "usage": "<тип> (<канал>)",
+            "flags": {
+                "in": "Меняет уведомления другого канала, где ты мод"
+            }
         },
         "notifications": {
             "description": "Показывает, какие уведомления активны в этом канале"
@@ -1470,22 +1522,28 @@
         },
         "unnotify": {
             "description": "Выключает уведомление для этого канала",
-            "usage": "<тип> (<канал>)"
+            "usage": "<тип> (<канал>)",
+            "flags": {
+                "in": "Меняет уведомления другого канала, где ты мод"
+            }
         },
         "nextBirthday": {
             "description": "показывает ближайшие дни рождения"
         },
         "optOut": {
             "description": "отписывает тебя от одной команды или от всех",
-            "usage": "[all | list | <команда>]"
+            "usage": "[all | list | <команда>] [пользователи…] [except:пользователи]",
+            "flags": {
+                "except": "Отписывает тебя для всех, кроме этих людей, например except:lucas,zoe"
+            }
         },
         "optIn": {
             "description": "снова подписывает тебя на одну команду или на все",
-            "usage": "[all | <команда>]"
+            "usage": "[all | <команда>] [пользователи…]"
         },
         "paint": {
             "usage": "<Пользователь | Краска>",
-            "description": "показывает информацию о краске или текущую краску пользователя"
+            "description": "показывает краску 7TV или JilTV либо активную краску пользователя, на платформе эмоутов канала по умолчанию, если флаг не задаёт другую"
         },
         "paste": {
             "description": "ссылка на susgee-paste"
@@ -1636,7 +1694,7 @@
             "description": "показывает, сколько таймаутов у пользователя в канале"
         },
         "topBadges": {
-            "description": "показывает топ-5 активных бейджей (7TV)"
+            "description": "показывает топ-10 активных бейджей 7TV или JilTV"
         },
         "topBans": {
             "usage": "<Канал>",
@@ -1650,7 +1708,7 @@
             "description": "показывает 10 самых используемых команд"
         },
         "topPaints": {
-            "description": "показывает топ-5 активных красок (7TV)"
+            "description": "показывает топ-10 активных красок 7TV или JilTV"
         },
         "topSubGifts": {
             "usage": "[alltime | today | yesterday | month | date (Format: 2024-06-26)] <канал>",
@@ -1665,12 +1723,12 @@
             "description": "разбанивает пользователя"
         },
         "unbanList": {
-            "usage": "<raw user list url, one user per line>",
+            "usage": "<raw-ссылка на список пользователей, по одному на строку>",
             "description": "разбанивает список пользователей"
         },
         "unRemind": {
-            "usage": "<id>",
-            "description": "удаляет напоминание"
+            "usage": "<id | last | пользователь>",
+            "description": "удаляет напоминание по id, твоё последнее или последнее для пользователя"
         },
         "updateMsg": {
             "usage": "<канал>",
@@ -1737,11 +1795,11 @@
             "description": "Делает саммари текущей истории чата."
         },
         "block": {
-            "description": "Блокирует пользователя, чтобы он не мог целиться в тебя отдельными командами.",
+            "description": "Запрещает пользователю ставить тебе напоминания. То же, что ?optout remind <пользователь>.",
             "usage": "<Пользователь>"
         },
         "unblock": {
-            "description": "Разблокирует пользователя для таких команд.",
+            "description": "Снова разрешает пользователю ставить тебе напоминания. То же, что ?optin remind <пользователь>.",
             "usage": "<Пользователь>",
             "notBlocked": "susgeeDank {user|antiPing} не заблокирован.",
             "success": "susgeeOK ты успешно разблокировал {user|antiPing}"
@@ -1756,6 +1814,146 @@
         "error": {
             "usage": "[finish | delete] <ID> или список",
             "description": "управление сохраненными ошибками"
+        },
+        "setTitle": {
+            "usage": "[новое название]",
+            "description": "Показывает или меняет название стрима"
+        },
+        "setGame": {
+            "usage": "[категория]",
+            "description": "Показывает или меняет категорию стрима"
+        },
+        "timer": {
+            "usage": "[list | add | edit | append | enable | disable | remove | info | test] <название> <сообщение>",
+            "usages": {
+                "add": "<название> [interval:<минуты>] [lines:<кол-во>] [live:always|online|offline] <сообщение>",
+                "edit": "<название> [interval:<минуты>] [lines:<кол-во>] [live:always|online|offline] [новое сообщение]",
+                "append": "<название> <ещё сообщение>",
+                "name": "<название>"
+            },
+            "description": "Сообщения, которые бот регулярно отправляет в чат",
+            "flags": {
+                "interval": "Раз в сколько минут таймер пишет (минимум 5)",
+                "lines": "Сколько сообщений в чате нужно с последнего поста",
+                "live": "Когда таймер пишет: always, online или offline"
+            }
+        },
+        "giveaway": {
+            "description": "Розыгрыши в чате: участие по ключевому слову, розыгрыш со временем на отклик и больше билетов для сабов, VIP и модов",
+            "usage": "[start | stop | draw | reroll | end | cancel | info] <ключевое слово>",
+            "usages": {
+                "start": "<ключевое слово> [duration:5m] [winners:<кол-во>] [claim:<секунды>] [followage:7d] [accountage:30d] [subluck:<билеты>] [vipluck:<билеты>] [modluck:<билеты>] [subonly:true]",
+                "draw": "[кол-во]"
+            },
+            "flags": {
+                "duration": "Сколько открыт приём участников, например 5m или 1h",
+                "winners": "Сколько победителей выбрать",
+                "claim": "За сколько секунд победители должны отписаться в чате",
+                "followage": "Сколько участники должны фолловить минимум, например 7d (0 = просто фоллов)",
+                "accountage": "Минимальный возраст аккаунта, например 30d",
+                "subluck": "Билеты для сабов (от 1 до 10)",
+                "vipluck": "Билеты для VIP (от 1 до 10)",
+                "modluck": "Билеты для модов (от 1 до 10)",
+                "subonly": "Участвовать могут только сабы"
+            }
+        },
+        "permit": {
+            "usage": "<пользователь> [секунды]",
+            "description": "Ненадолго пропускает пользователя мимо фильтров, например для ссылки"
+        },
+        "immune": {
+            "usage": "[list | add | remove] <пользователь>",
+            "description": "Полностью исключает пользователя из модерации"
+        },
+        "resetescalation": {
+            "usage": "<пользователь>",
+            "description": "Сбрасывает эскалацию таймаутов для пользователя"
+        },
+        "nuke": {
+            "usage": "<фраза | /regex/> [-r <длительность>] [период] [timeout | timeout:<длительность> | delete | ban]",
+            "description": "Наказывает всех, кто недавно писал эту фразу. С -r ещё и новые сообщения"
+        },
+        "undonuke": {
+            "usage": "<id>",
+            "description": "Снимает таймауты и баны нюка"
+        },
+        "clearnuke": {
+            "usage": "[id]",
+            "description": "Останавливает активные нюки"
+        },
+        "cft": {
+            "usage": "<сообщение>",
+            "description": "Показывает, что модерация сделала бы с сообщением, ничего не делая"
+        },
+        "modstats": {
+            "usage": "[пользователь]",
+            "description": "Показывает действия мода в этом канале за последние 30 дней"
+        },
+        "add": {
+            "description": "Добавляет эмоуты на платформе канала по умолчанию или через флаг на 7TV, BTTV, FFZ или JilTV",
+            "usage": "<эмоут> (<новоеИмя>) | <эмоут> <эмоут> …"
+        },
+        "remove": {
+            "description": "Удаляет эмоуты из канала",
+            "usage": "<эмоут> (<эмоут> …)"
+        },
+        "rename": {
+            "description": "Переименовывает эмоут в канале",
+            "usage": "<эмоут> <новоеИмя>"
+        },
+        "replace": {
+            "description": "Заменяет эмоут другим, имя остаётся",
+            "usage": "<старый эмоут> <новый эмоут> (<новоеИмя>)"
+        },
+        "emoteEditor": {
+            "flags": {
+                "from": "Платформа: 7tv, bttv, ffz или jiltv",
+                "as": "Своё имя для эмоута",
+                "7tv": "На 7TV",
+                "bttv": "На BTTV",
+                "ffz": "На FFZ",
+                "jiltv": "На JilTV",
+                "source": "Платформа (7tv, bttv, ffz, jiltv) или канал, откуда эмоут",
+                "in": "Выполняет действие в других каналах, несколько через запятую (только админы)"
+            }
+        },
+        "decoration": {
+            "usage": "<пользователь | декорация>",
+            "description": "показывает декорацию JilTV или активную декорацию пользователя"
+        },
+        "font": {
+            "usage": "<пользователь | шрифт>",
+            "description": "показывает шрифт JilTV или активный шрифт пользователя"
+        },
+        "cosmetics": {
+            "usage": "<пользователь>",
+            "description": "показывает, сколько косметики 7TV или JilTV у пользователя",
+            "flags": {
+                "twitch": "На Twitch",
+                "owners": "Сортировать по владельцам, а не по активным пользователям"
+            }
+        },
+        "rarest": {
+            "usage": "[paint | badge | decoration | font]",
+            "description": "показывает 10 предметов косметики JilTV с наименьшим числом владельцев"
+        },
+        "rewards": {
+            "description": "показывает текущие ежемесячные награды JilTV"
+        },
+        "jilStats": {
+            "description": "показывает, сколько на JilTV пользователей, эмоутов и каналов"
+        },
+        "jilUser": {
+            "usage": "<пользователь>",
+            "description": "ищет пользователя на JilTV"
+        },
+        "jilSa": {
+            "usage": "<пользователь>",
+            "description": "Показывает статус саппортера пользователя на JilTV"
+        },
+        "undo": {
+            "description": "Отменяет твоё последнее действие с эмоутами в этом канале, в течение двух часов",
+            "usage": "(<пользователь>)"
         }
     },
     "whisper": {
@@ -1781,8 +1979,8 @@
         "footer": {
             "rightsReserved": "не связан с Twitch",
             "privacy": "конфиденциальность",
-            "suggestions": "Suggestions",
-            "changelog": "Changelog"
+            "changelog": "Changelog",
+            "api": "API"
         },
         "pages": {
             "home": {
@@ -1824,7 +2022,7 @@
                         "demos": {
                             "gpt": "Привет, @username ! Точное число Twitch-ботов меняется: одни появляются, другие исчезают. Популярные — Nightbot, Moobot и Streamlabs Cloudbot; они помогают с модерацией, опросами, розыгрышами и не только.",
                             "ezgif": "<ok></ok> <link>https://s.susgee.dev/5C5DH8uz</link>",
-                            "subage": "<glitch></glitch> susgeebot • подписан на revedtv уже {months|plural(one|месяц, other|месяцев)} • стрик 57 мес. • саб Tier 1 тира • продлится через 2 months, 21 hours and 33 minutes",
+                            "subage": "<glitch></glitch> susgeebot • подписан на revedtv уже {months|plural(one|месяц, few|месяца, many|месяцев, other|месяца)} • стрик 57 мес. • саб Tier 1 • продлится через 2 месяца, 21 час и 33 минуты",
                             "short": "<ok></ok> https://s.susgee.dev/abc123",
                             "weather": "📍 Berlin 🇩🇪 🌥️ Погода: Partly cloudy 🌡️ Температура: 18°C 🌡️ Ощущается как: 17°C 💧 Влажность: 65% 🌬️ Скорость ветра: 12 km/h 🌅 Восход: 06:15 🌆 Закат: 20:30",
                             "regex": "<ok></ok> Regex для Chatterino: /test/i",
@@ -1903,7 +2101,8 @@
                 "notFoundMessage": "Команды с таким именем нет.",
                 "aliases": "Алиасы",
                 "permission": "Права",
-                "cooldown": "Кулдаун"
+                "cooldown": "Кулдаун",
+                "flags": "Флаги"
             },
             "bans": {
                 "description": "Ищи баны по каналу и/или пользователю",
@@ -1916,7 +2115,6 @@
                 "vod": "VOD",
                 "link": "Ссылка",
                 "logs": "Логи",
-                "itemsLabel": "банов",
                 "findVod": "Найти VOD",
                 "searchingVod": "Ищем…",
                 "noVod": "Нет VOD",
@@ -1929,7 +2127,10 @@
                 "description": "Набор полезных инструментов для пользователей и стримеров Twitch.",
                 "groups": {
                     "tools": "Инструменты",
-                    "services": "Сервисы"
+                    "services": "Сервисы",
+                    "stats": "Статистика",
+                    "lookup": "Поиск",
+                    "testers": "Тестеры"
                 },
                 "status": {
                     "checking": "Проверяем",
@@ -1984,6 +2185,10 @@
                     "color": {
                         "title": "Выбор цвета",
                         "description": "Выберите цвет в hex или RGB и посмотрите его как имя в чате Twitch."
+                    },
+                    "badges": {
+                        "title": "Использование бейджей",
+                        "description": "Статистика глобальных бейджей Twitch, где их видели в каналах и инвентарь пользователя."
                     },
                     "wrapped": {
                         "title": "Wrapped",
@@ -2046,7 +2251,6 @@
             },
             "seventv": {
                 "metaTitle": "Права редактора 7TV",
-                "title": "Редакторы 7TV",
                 "editorOf": "Редактор <count>{count}</count> каналов:"
             },
             "bible": {
@@ -2071,8 +2275,6 @@
             "paint": {
                 "metaTitle": "краска 7TV \"{name}\"",
                 "metaNotFound": "Краска не найдена",
-                "noPaintTitle": "Краска не указана",
-                "noPaintMessage": "Укажи в URL id краски, имя краски или ник Twitch",
                 "notFoundTitle": "Краска не найдена",
                 "notFoundMessage": "Запрошенной краски не существует",
                 "previewPlaceholder": "Введи текст для предпросмотра...",
@@ -2092,7 +2294,7 @@
                 "codeHint": "ISO-код, например fr или pt-br",
                 "name": "Название на английском",
                 "nativeName": "Собственное название",
-                "locale": "Locale",
+                "locale": "Локаль",
                 "localeHint": "например fr-FR",
                 "propose": "Предложить язык",
                 "keys": "{count} ключей",
@@ -2108,7 +2310,6 @@
                 "note": "Заметка (необязательно)",
                 "noteHint": "Почему текущий текст неверный?",
                 "submit": "Отправить",
-                "submitted": "Отправлено",
                 "empty": "Нет ключей по этому фильтру.",
                 "mine": "Твои предложения",
                 "mineEmpty": "Ты ещё ничего не отправлял.",
@@ -2129,91 +2330,78 @@
                 "nativeNamePlaceholder": "Français"
             },
             "suggestions": {
-                "metaTitle": "Suggestions",
-                "title": "Suggestions & Feedback",
-                "description": "Submit ideas, feature requests, and improvements, and track the status of your suggestions.",
+                "metaTitle": "Предложения",
+                "title": "Предложения и фидбек",
+                "description": "Предлагай идеи, новые фичи и улучшения и следи за статусом своих предложений.",
                 "form": {
-                    "title": "Submit a new suggestion",
-                    "description": "Have an idea for new features, commands, or improvements?",
-                    "loginRequired": "Authentication required",
-                    "loginRequiredHint": "Log in with Twitch to submit suggestions and track your ideas.",
-                    "loginButton": "Log in with Twitch",
-                    "placeholder": "Describe your suggestion or feature request in detail (e.g. new command, parameter, integration)…",
-                    "minLength": "At least 5 characters",
-                    "submittingAs": "Submitting as",
-                    "submit": "Submit suggestion",
-                    "success": "Your suggestion has been submitted successfully and sent to the team! Thank you."
+                    "title": "Новое предложение",
+                    "description": "Есть идея для новых фич, команд или улучшений?",
+                    "loginRequired": "Нужно войти",
+                    "loginRequiredHint": "Войди через Twitch, чтобы отправлять предложения и следить за своими идеями.",
+                    "loginButton": "Войти через Twitch",
+                    "placeholder": "Опиши своё предложение или идею подробно (например, новая команда, параметр, интеграция)…",
+                    "minLength": "Минимум 5 символов",
+                    "submittingAs": "Отправляешь как",
+                    "submit": "Отправить предложение",
+                    "success": "Твоё предложение отправлено команде! Спасибо."
                 },
                 "tabs": {
-                    "mine": "My suggestions"
+                    "mine": "Мои предложения"
                 },
                 "filters": {
                     "all": "All",
-                    "pending": "Pending",
-                    "approved": "Approved"
+                    "pending": "На рассмотрении",
+                    "approved": "Одобрено"
                 },
                 "status": {
-                    "pending": "Pending",
-                    "approved": "Approved"
+                    "pending": "На рассмотрении",
+                    "approved": "Одобрено"
                 },
                 "empty": {
-                    "title": "No suggestions found",
-                    "mine": "You have not submitted any suggestions yet or the filter excludes them."
+                    "title": "Предложений не найдено",
+                    "mine": "Ты ещё не отправлял предложений, или фильтр их скрывает."
                 },
                 "errors": {
-                    "save": "Could not save the suggestion."
+                    "save": "Не удалось сохранить предложение."
                 },
-                "manage": "Manage all"
+                "manage": "Управлять всеми"
             },
             "emoteUsage": {
-                "metaTitle": "Emote usage",
-                "metaDescription": "See which emotes are used most in a channel or across the whole Susgee network.",
-                "title": "Emote usage",
-                "description": "The most used emotes across the whole network or in one channel, live and by platform.",
+                "metaTitle": "Использование эмоутов",
+                "metaDescription": "Смотри, какие эмоуты чаще всего используют в канале или во всей сети Susgee.",
+                "title": "Использование эмоутов",
+                "description": "Самые используемые эмоуты во всей сети или в одном канале, вживую и по платформам.",
                 "modes": {
-                    "network": "Network",
-                    "channel": "Channel"
+                    "network": "Сеть",
+                    "channel": "Канал"
                 },
-                "channel": "Channel",
-                "channelPlaceholder": "Username or Twitch ID",
-                "search": "Show usage",
-                "refresh": "Refresh",
-                "networkHint": "Live network stats across all logged channels, plus global emotes.",
-                "networkTitle": "Network leaderboard",
-                "networkSubtitle": "Top emotes across every logged channel.",
+                "channel": "Канал",
+                "channelPlaceholder": "Ник или Twitch ID",
+                "search": "Показать",
+                "refresh": "Обновить",
                 "inactive": "Not in set",
-                "filterSearch": "Filter by emote name or ID…",
-                "empty": "No emotes match these filters.",
-                "showing": "Showing {shown} of {total}",
-                "channelCount": "{count} channels",
-                "stats": {
-                    "emotes": "Emotes",
-                    "uses": "Total uses",
-                    "channelsReached": "Channel hits"
-                },
-                "columns": {
-                    "emote": "Emote",
-                    "uses": "Uses",
-                    "lastUsed": "Last used",
-                    "channels": "Channels"
-                },
+                "filterSearch": "Фильтр по имени или ID эмоута…",
+                "empty": "Под эти фильтры не подходит ни один эмоут.",
+                "channelCount": "каналов: {count}",
                 "activeFilter": {
                     "all": "All",
-                    "active": "Active",
-                    "removed": "Removed"
+                    "active": "Активные",
+                    "removed": "Удалённые"
+                },
+                "order": {
+                    "desc": "Чаще всего",
+                    "asc": "Реже всего"
                 },
                 "errors": {
-                    "noChannel": "Enter a channel username or ID.",
-                    "notFound": "Channel or user not found.",
-                    "notJoined": "That channel is not joined by the bot (logging).",
-                    "rateLimit": "Rate limit hit — try again in a moment.",
-                    "api": "Could not load emote usage."
+                    "noChannel": "Введи ник или ID канала.",
+                    "notFound": "Канал или пользователь не найден.",
+                    "notJoined": "Бот не подключён к этому каналу (логирование).",
+                    "rateLimit": "Упёрлись в rate limit — попробуй чуть позже.",
+                    "api": "Не удалось загрузить использование эмоутов."
                 },
                 "platformColumns": {
-                    "globals": "Globals",
-                    "bttvFfz": "BTTV / FFZ / JilTV"
+                    "globals": "Глобальные"
                 },
-                "lastUsed": "Last used",
                 "live": "Live"
             },
             "changelog": {
@@ -2229,36 +2417,31 @@
                 "suggestedReactions": "Популярные"
             },
             "paintLookup": {
-                "metaTitle": "Vanity tester",
+                "metaTitle": "Vanity-тестер",
                 "title": "7TV vanity-тестер",
                 "description": "Смотрите все 7TV paints и badges или загрузите косметику пользователя.",
-                "username": "Username",
-                "usernamePlaceholder": "Load cosmetics from a Twitch user…",
+                "username": "Ник",
+                "usernamePlaceholder": "Загрузить косметику пользователя Twitch…",
                 "search": "Загрузить",
-                "displayName": "Display name",
-                "message": "Chat message",
-                "color": "Name color",
-                "config": "Config",
+                "displayName": "Отображаемое имя",
+                "message": "Сообщение в чате",
+                "color": "Цвет ника",
+                "config": "Настройки",
                 "clear": "Сбросить paint и badge",
-                "loadedUser": "Loaded from {name}",
-                "paintLabel": "Paint",
-                "badgeLabel": "Badge",
-                "none": "None",
+                "loadedUser": "Загружено от {name}",
+                "paintLabel": "Краска",
+                "badgeLabel": "Бейдж",
+                "none": "Нет",
                 "defaultMessage": "pog",
-                "tabPaints": "Paints ({count})",
-                "tabBadges": "Badges ({count})",
-                "filterPlaceholder": "Filter by name…",
+                "tabPaints": "Краски ({count})",
+                "tabBadges": "Бейджи ({count})",
+                "filterPlaceholder": "Фильтр по имени…",
                 "loadingCatalog": "Загрузка каталога 7TV…",
                 "catalogError": "Не удалось загрузить каталог 7TV",
-                "showing": "Показано {shown} из {total}",
-                "userNotFound": "User not found",
-                "noPaint": "This user has no active 7TV paint",
+                "userNotFound": "Пользователь не найден",
                 "noCosmetics": "У этого пользователя нет активного 7TV paint или badge",
-                "apiError": "Could not look up this user",
-                "previewText": "Preview text",
-                "openShare": "Open shareable paint page",
+                "apiError": "Не удалось найти этого пользователя",
                 "pageStatus": "Страница {page}/{pages} · показано {shown} из {total}",
-                "chatPreview": "Превью чата",
                 "scopeOwned": "Свои",
                 "scopeGlobal": "Все",
                 "ownedHint": "Загрузите пользователя Twitch, чтобы увидеть его paints и badges.",
@@ -2297,90 +2480,167 @@
                 "previewMessage": "Сообщение",
                 "defaultMessage": "привет чат"
             },
-            "wrapped": {
-                "metaTitle": "Wrapped",
-                "metaDescription": "Твой год с Susgee, на нескольких карточках.",
-                "title": "Wrapped",
-                "description": "Один аккаунт Twitch и год, который Susgee правда сохранил.",
-                "username": "Ник",
-                "go": "Показать год",
-                "notFound": "Susgee не знает этот аккаунт.",
-                "optedOut": "У этого аккаунта выключено логирование. Поэтому года здесь нет.",
-                "failed": "Год сейчас не загрузился.",
-                "invalid": "Этот ник выглядит неправильно.",
+            "badges": {
+                "metaTitle": "Бейджи Twitch",
+                "metaDescription": "Какие бейджи Twitch носят чаще всего, что встречается в чате и что есть у одного человека.",
+                "title": "Бейджи Twitch",
+                "description": "Самые популярные бейджи, один чат или бейджи одного человека.",
+                "modes": {
+                    "global": "Популярные",
+                    "channel": "Один чат",
+                    "user": "Один человек"
+                },
+                "hints": {
+                    "global": "Мировой рейтинг. Большое число зависит от выбора ниже.",
+                    "channel": "Бейджи, которые носили в этом чате за выбранный период. Число — разные люди.",
+                    "user": "Что этот человек носил в чате и что было в его инвентаре при последней проверке."
+                },
+                "sortHelp": {
+                    "worn": "Разные аккаунты, которые хотя бы раз носили бейдж в чате.",
+                    "held": "Проверенные аккаунты, у которых бейдж есть в инвентаре. Непроверенные не считаются.",
+                    "active": "Аккаунты, носившие его в чате за последние {days} дн."
+                },
+                "summary": "Носили в чате: {worn}. В инвентаре: {held}.",
+                "channel": "Канал",
+                "channelPlaceholder": "Ник или Twitch ID",
+                "user": "Пользователь",
+                "userPlaceholder": "Ник или Twitch ID",
+                "search": "Показать бейджи",
+                "refresh": "Обновить",
+                "filterSearch": "Искать бейджи…",
+                "peopleSearch": "Фильтр по логину…",
+                "empty": "Под эти фильтры не подходит ни один бейдж.",
+                "peopleEmpty": "В этом списке никого нет.",
+                "showing": "Показано {shown} из {total}",
                 "back": "Назад",
-                "next": "Дальше",
-                "again": "Другой человек",
-                "introKicker": "Susgee Wrapped",
-                "introBody": "Твой {year}. Всё, что Susgee от него сохранил.",
-                "messagesKicker": "Сообщения",
-                "messagesBody": "Столько раз ты писал в {year}. {channels|number} чатов, за {days|number} дней.",
-                "daysKicker": "Дни",
-                "daysBody": "В такой день набиралось в среднем {avg|number} сообщений.",
-                "channelKicker": "Твой чат",
-                "channelBody": "Здесь ты задерживался. {count|number} сообщений, {share} процентов всего года.",
-                "channelAlso": "Дальше {others}.",
-                "hourKicker": "Любимый час",
-                "hourTitle": "{hour}:00",
-                "hourBody": "В это время тебя было слышно больше всего. {count|number} сообщений.",
-                "monthKicker": "Твой месяц",
-                "monthBody": "Больше, чем в любом другом месяце. {count|number} сообщений.",
-                "nightKicker": "Ночная смена",
-                "nightBody": "Между полуночью и шестью ты всё ещё был здесь.",
-                "weekendKicker": "Выходные",
-                "weekendBody": "Суббота и воскресенье забрали свою долю.",
-                "emotesKicker": "Эмоуты",
-                "emotesBody": "Этот попадался чаще всего. В {count|number} сообщениях вообще был эмоут.",
-                "stvKicker": "7TV",
-                "stvBody": "Этот эмоут 7TV попадался чаще всего.",
-                "weekdayKicker": "Твой день недели",
-                "weekdayBody": "В {weekday} тебя было больше всего.",
-                "busiestKicker": "Твой день",
-                "busiestBody": "{day} ты забрал чат себе. {count|number} сообщений.",
-                "streakKicker": "Серия",
-                "streakBody": "Дни подряд, без перерыва.",
-                "badgeKicker": "Значок",
-                "badgeBody": "Он был надет на {count|number} сообщениях.",
-                "palKicker": "Подарено",
-                "palBody": "Botties для {login}, {count|number} раз.",
-                "biggestKicker": "Крупнейший выигрыш",
-                "biggestBody": "Столько botties за один раз.",
-                "dailiesKicker": "Дейли",
-                "dailiesBody": "{dailies|number} ежедневных бонусов и {treasures|number} сундуков.",
-                "sharedKicker": "Передано",
-                "sharedBody": "Отдал botties {given|number} раз, получил {received|number} раз.",
-                "prestigeKicker": "Престиж",
-                "prestigeBody": "Столько раз ты сделал престиж в {year}.",
-                "afkKicker": "AFK",
-                "afkBody": "Столько раз ты вернулся из AFK в {year}.",
-                "monthsKicker": "Месяцы саба",
-                "monthsBody": "Самая длинная серия саба, которую Susgee видел в {year}.",
-                "namesKicker": "Имена",
-                "namesOne": "В этом году ты был {name}.",
-                "namesMany": "От {first} к {last}.",
-                "bottiesKicker": "Botties",
-                "bottiesRate": "{wins|number} побед, {losses|number} поражений.",
-                "bottiesExtra": "{dailies|number} ежедневных бонусов, {treasures|number} сундуков, {given|number} подарено, {received|number} получено.",
-                "bottiesChannel": "Чаще всего в {channel}.",
-                "bottiesQuiet": "{dailies|number} ежедневных бонусов и {prestige|number} престижа.",
-                "hugsKicker": "Объятия",
-                "hugsBody": "Столько раз ты кого-то обнял. За всё время, не только за {year}.",
-                "remindersKicker": "Напоминания",
-                "remindersBody": "Напоминания, которые ты отправил в {year}.",
-                "commandsKicker": "Команды",
-                "commandsBody": "{count|number} раз. Ещё {others}.",
-                "commandsOnly": "{count|number} раз в {year}.",
-                "subsKicker": "Сабы",
-                "subsBody": "Сабы, которые Susgee видел у этого аккаунта в {year}.",
-                "giftsKicker": "Подарки",
-                "giftsBody": "Сабы, которые ты подарил в {year}.",
-                "timeoutsKicker": "Таймауты",
-                "timeoutsBody": "В {year} вместе {minutes|number} минут в таймауте.",
-                "timeoutsShort": "В {year} вместе меньше минуты в таймауте.",
-                "outroKicker": "Это был {year}",
-                "outroBody": "До следующего раза в чате.",
-                "emptyBody": "За {year} Susgee почти ничего не записал об этом аккаунте.",
-                "lastSeen": "В последний раз в {channel}."
+                "loading": "Загружаем индекс бейджей…",
+                "loadMore": "Загрузить ещё",
+                "untracked": "Это бейдж канала, например саба или битов. Мирового рейтинга для него нет. Числа относятся только к чату, из которого ты пришёл.",
+                "heldUnchecked": "Инвентарь ещё не проверялся. Бейджи, которые этот человек носил в чате, — в разделе «Носили».",
+                "checkedAt": "Проверено {date}",
+                "computedAt": "На {date}",
+                "window": "Последние {days} дн.",
+                "sections": {
+                    "worn": "Носили",
+                    "held": "В инвентаре"
+                },
+                "order": {
+                    "desc": "Сначала больше",
+                    "asc": "Сначала меньше"
+                },
+                "sort": {
+                    "held": "Владеют",
+                    "worn": "Носили",
+                    "active": "Активные ({days} дн.)"
+                },
+                "metrics": {
+                    "held": "в инвентаре",
+                    "worn": "носили в чате",
+                    "active": "активны",
+                    "messages": "Сообщения",
+                    "wearers": "Люди",
+                    "firstSeen": "Впервые замечен",
+                    "lastSeen": "Последний раз замечен"
+                },
+                "stats": {
+                    "tracked": "Бейджи",
+                    "trackedHint": "Каждая версия считается отдельно",
+                    "checked": "Проверено инвентарей",
+                    "checkedHint": "Число в инвентаре есть только у этих аккаунтов",
+                    "trackingSince": "Наблюдаем с",
+                    "liveSince": "Данные по дням с"
+                },
+                "people": {
+                    "owners": "Носили",
+                    "holders": "В инвентаре",
+                    "ownersHelp": "Эти аккаунты носили бейдж в чате.",
+                    "holdersHelp": "У этих аккаунтов он был в инвентаре.",
+                    "recent": "Недавно активные",
+                    "first": "Впервые замечены",
+                    "allVersions": "Все версии"
+                },
+                "chart": "Носили в эти дни",
+                "chartEmpty": "За этот период никто не носил этот бейдж.",
+                "errors": {
+                    "noQuery": "Введи ник или Twitch ID.",
+                    "notFound": "Канал, пользователь или бейдж не найден.",
+                    "rateLimit": "Упёрлись в rate limit — попробуй чуть позже.",
+                    "invalidLogin": "В фильтре по логину только буквы, цифры и подчёркивания.",
+                    "api": "Не удалось загрузить статистику бейджей."
+                }
+            },
+            "channelProfile": {
+                "title": "{name}",
+                "description": "Что Susgeebot делает на канале {name}: настройки, команды, уведомления и эмоуты.",
+                "private": "Этот канал выключил свой публичный профиль.",
+                "live": "В эфире",
+                "offline": "Оффлайн",
+                "partner": "Партнёр",
+                "affiliate": "Компаньон",
+                "openTwitch": "Twitch",
+                "wrappedKicker": "Susgee Wrapped {year}",
+                "wrappedTitle": "Год {name} в чате",
+                "wrappedCta": "Открыть",
+                "stats": {
+                    "commands": "Команды за 7 дней",
+                    "commandsSub": "чаттеров: {users}",
+                    "custom": "Свои команды",
+                    "builtins": "Встроенные команды",
+                    "builtinsSub": "активно из {total}",
+                    "since": "Susgeebot здесь с",
+                    "sinceSub": "{days} дн.",
+                    "hidden": "скрыто",
+                    "customSub": "публичные"
+                },
+                "settingsTitle": "Настройки",
+                "settings": {
+                    "prefix": "Префикс",
+                    "language": "Язык",
+                    "botMode": "Бот",
+                    "commandsWhenLive": "Команды во время стрима",
+                    "commandsWhenOffline": "Команды в оффлайне",
+                    "notificationsWhenLive": "Уведомления во время стрима",
+                    "birthdayGreetings": "Поздравления с днём рождения",
+                    "bottiesReminder": "Напоминание о botties",
+                    "logging": "Логирование чата"
+                },
+                "botModes": {
+                    "active": "активен",
+                    "stvOnly": "только 7TV",
+                    "off": "выкл"
+                },
+                "on": "вкл",
+                "off": "выкл",
+                "topCommands": "Популярные за 7 дней",
+                "topCommandsEmpty": "За последние 7 дней команды не использовались.",
+                "hiddenStats": "Скрыто: канал скрыт из поисков.",
+                "customCommands": "Свои команды",
+                "customAll": "Все свои команды",
+                "emotes": "Топ эмоутов",
+                "emotesEmpty": "Использование эмоутов пока не записано.",
+                "emotesMore": "Все эмоуты",
+                "notifications": "Уведомления",
+                "notificationsEmpty": "Нет глобальных уведомлений.",
+                "own": {
+                    "dashboard": "Дашборд",
+                    "private": "Твой публичный профиль выключен, эту подсказку видишь только ты. Включить его можно в дашборде в разделе «Приватность».",
+                    "wrappedTitle": "Твой год в чате",
+                    "since": "Susgeebot с тобой с",
+                    "settingsTitle": "Твои настройки",
+                    "settingsEdit": "Изменить в дашборде",
+                    "customEdit": "Редактировать в дашборде",
+                    "hiddenStats": "Скрыто, потому что твой канал скрыт из поисков.",
+                    "emotesEmpty": "В твоём чате использование эмоутов пока не записано.",
+                    "notificationsEmpty": "Ты пока не получаешь глобальных уведомлений.",
+                    "notificationsEdit": "Настроить уведомления"
+                }
+            },
+            "jiltv": {
+                "paintMetaTitle": "Краска JilTV \"{name}\"",
+                "fontMetaTitle": "Шрифт JilTV \"{name}\"",
+                "fontName": "Название шрифта:",
+                "fontNotFoundTitle": "Шрифт не найден",
+                "fontNotFoundMessage": "Запрошенный шрифт не существует"
             }
         },
         "common": {
@@ -2401,7 +2661,7 @@
             "chars": "{used} / {limit}",
             "id": "ID:",
             "new": "новое",
-            "showMore": "Show more ({shown} of {total})"
+            "showMore": "Показать ещё ({shown} из {total})"
         },
         "nav": {
             "commands": "Команды",
@@ -2419,7 +2679,7 @@
             "language": "Язык",
             "admin": "Админ",
             "suggestions": "Предложения",
-            "back": "Back"
+            "back": "Назад"
         },
         "errors": {
             "badRequest": {
@@ -2479,18 +2739,19 @@
             "bot": "Чат-бот"
         },
         "time": {
-            "days": "{count|plural(one|день,other|дней)}"
+            "days": "{count|plural(one|день,few|дня,many|дней,other|дня)}"
         },
         "notificationTypes": {
             "live": "Эфир и оффлайн",
             "title": "Смена названия и категории",
             "bans": "Баны и таймауты",
-            "emotes": "Изменения эмоутов 7TV",
+            "emotes": "изменения эмоутов",
             "subgift": "Сабгифты",
             "affiliate": "Статус компаньона",
             "7tv": "Косметика 7TV и глобальные эмоуты",
+            "jiltv": "косметика JilTV",
             "twitchglobals": "Глобальные эмоуты и бейджи Twitch",
-            "blog": "Twitch blog",
+            "blog": "Блог Twitch",
             "changelog": "Ченджлог Twitch",
             "susgeechangelog": "Ченджлог susgee"
         },
@@ -2520,11 +2781,33 @@
             "saveAlert": "Не удалось сохранить алерт.",
             "removeAlert": "Не удалось выключить алерт.",
             "loadAudit": "Историю загрузить не удалось.",
-            "lookupChannelEmoteUsage": "Failed to load channel emote usage.",
-            "lookupNetworkEmoteUsage": "Failed to load network emote usage.",
+            "lookupChannelEmoteUsage": "Не удалось загрузить использование эмоутов канала.",
+            "lookupNetworkEmoteUsage": "Не удалось загрузить использование эмоутов по сети.",
             "loadApiUsage": "Не удалось загрузить использование API.",
             "lookupPaint": "Не удалось загрузить paint",
-            "lookupSevenTvEmotes": "Не удалось найти эмоуты 7TV."
+            "lookupSevenTvEmotes": "Не удалось найти эмоуты 7TV.",
+            "searchCategories": "Не удалось найти категории.",
+            "previewImport": "Не удалось загрузить команды.",
+            "runImport": "Импорт не удался.",
+            "loadRewards": "Не удалось загрузить награды.",
+            "loadGiveaways": "Не удалось загрузить розыгрыши.",
+            "startGiveaway": "Не удалось запустить розыгрыш.",
+            "giveawayAction": "Не удалось обновить розыгрыш.",
+            "giveawayTicket": "Не удалось установить live-соединение.",
+            "saveModeration": "Не удалось сохранить модерацию.",
+            "addModerationPhrase": "Не удалось добавить фразу.",
+            "removeModerationPhrase": "Не удалось удалить фразу.",
+            "saveKeyword": "Не удалось сохранить ключевое слово.",
+            "deleteKeyword": "Не удалось удалить ключевое слово.",
+            "addModerationImmune": "Не удалось исключить пользователя.",
+            "removeModerationImmune": "Не удалось убрать пользователя.",
+            "testModeration": "Тест не удался.",
+            "loadModerationLog": "Не удалось загрузить лог.",
+            "loadBlockedTerms": "Не удалось загрузить запрещённые слова.",
+            "blockedTerms": "Не удалось изменить запрещённые слова.",
+            "loadModStats": "Не удалось загрузить статистику модов.",
+            "exportModStats": "Экспорт не сработал.",
+            "undoModAction": "Не удалось отменить."
         },
         "dashboard": {
             "title": "Дашборд",
@@ -2540,13 +2823,16 @@
                 "alerts": "События",
                 "notifications": "Уведомления",
                 "joinFirst": "Доступно, когда Susgeebot зайдёт на этот канал",
-                "audit": "История"
+                "audit": "История",
+                "moderation": "Модерация",
+                "modstats": "Статистика модов"
             },
             "selector": {
                 "label": "Канал",
                 "you": "(Ты)",
                 "adminAccess": "админ-доступ",
-                "suspended": "заблокирован"
+                "suspended": "заблокирован",
+                "mod": "(Мод)"
             },
             "join": {
                 "title": "Подключить Susgeebot",
@@ -2569,7 +2855,7 @@
                 "title": "Общее",
                 "prefix": "Префикс команд",
                 "prefixPlaceholder": "напр. !",
-                "prefixError": "Максимум 15 символов, не должен начинаться с . или /",
+                "prefixError": "Максимум 15 символов, без пробелов, не должен начинаться с . или /",
                 "language": "Язык канала",
                 "disabled": "Бот выключен",
                 "disabledHint": "Ничего не отвечает и ничего не постит. Остальные настройки остаются как есть.",
@@ -2593,34 +2879,51 @@
                 "title": "Приватность",
                 "logging": "Логировать сообщения в моём канале",
                 "hideFromLookups": "Скрыть мой канал из поисков",
-                "hideFromLookupsHint": "Канал больше не показывается в списках ?ac и в поиске банов. Команды внутри самого канала продолжают работать."
+                "hideFromLookupsHint": "Канал больше не показывается в списках ?ac и в поиске банов. Команды внутри самого канала продолжают работать.",
+                "publicProfile": "Публичная страница профиля",
+                "publicProfileHint": "Показывает команды, уведомления и эмоуты твоего канала на susgee.dev/c/{login}. Если выключено, видно только твоё имя."
             },
             "autoMessages": {
-                "title": "Автосообщения",
                 "birthdayGreetings": "Поздравления с днём рождения",
                 "bottiesReminder": "Напоминание Botties"
             },
             "alerts": {
                 "title": "События",
-                "description": "Susgeebot анонсирует сабы, гифты, бейджи Bits и рейды в твоём чате. Оставь сообщение пустым, чтобы использовать текст по умолчанию.",
-                "affiliateOnly": "События доступны каналам-компаньонам и партнёрам.",
+                "description": "Susgeebot анонсирует в твоём чате сабы, биты, рейды, фолловы, шаутауты, хайп-трейны, награды и рекламные паузы. Пустое сообщение — текст по умолчанию.",
+                "affiliateOnly": "Алерты на сабы, биты, рейды и прочее доступны только каналам-компаньонам и партнёрам. Розыгрыши можно проводить и так.",
                 "minValue": {
                     "raid": "От стольких зрителей",
-                    "bits": "От стольких битов"
+                    "bits": "От стольких битов",
+                    "shoutout": "От стольких зрителей",
+                    "charity": "От этой суммы"
                 },
                 "types": {
                     "sub": "Новые сабы",
                     "resub": "Ресабы",
                     "gift": "Подаренные сабы",
                     "raid": "Рейды",
-                    "bits": "Bits"
+                    "bits": "Bits",
+                    "follow": "Фолловы",
+                    "shoutout": "Шаутауты",
+                    "charity": "Пожертвования",
+                    "hypetrain": "Старт хайп-трейна",
+                    "hypetrainend": "Конец хайп-трейна",
+                    "redemption": "Награды",
+                    "adbreak": "Рекламные паузы"
                 },
                 "hints": {
                     "sub": "Кто-то подписывается впервые",
                     "resub": "Кто-то продлевает саб",
                     "gift": "Кто-то дарит один или несколько сабов",
                     "raid": "Другой канал рейдит твой",
-                    "bits": "Кто-то кидает биты"
+                    "bits": "Кто-то кидает биты",
+                    "follow": "Новые фолловеры, раз в 30 секунд одним сообщением",
+                    "shoutout": "Другой канал даёт тебе шаутаут",
+                    "charity": "Кто-то жертвует через Twitch Charity",
+                    "hypetrain": "Начинается хайп-трейн",
+                    "hypetrainend": "Хайп-трейн закончился",
+                    "redemption": "Кто-то активирует награду за баллы канала",
+                    "adbreak": "Начинается рекламная пауза"
                 },
                 "message": "Сообщение для {type}",
                 "variables": "Переменные",
@@ -2631,7 +2934,24 @@
                 "saveAndEnable": "Сохранить и включить",
                 "from": {
                     "raid": "от {value} зрителей",
-                    "bits": "от {value} битов"
+                    "bits": "от {value} битов",
+                    "shoutout": "зрителей: от {value}",
+                    "charity": "от {value}"
+                },
+                "requires": {
+                    "mod": "Susgeebot должен быть модом в твоём канале",
+                    "scope": "Нужно твоё согласие при входе"
+                },
+                "denied": {
+                    "mod": "Twitch отказал: сделай Susgeebot модом и снова включи алерт.",
+                    "scope": "Twitch отказал: войди заново и снова включи алерт."
+                },
+                "rewards": {
+                    "title": "Награды",
+                    "loading": "Загружаем награды …",
+                    "empty": "У тебя нет своих наград.",
+                    "all": "Ничего не выбрано: бот анонсирует все награды.",
+                    "selected": "Бот анонсирует только выбранные награды ({count})."
                 }
             },
             "ambassadors": {
@@ -2714,7 +3034,8 @@
                     "aliases": "Дополнительные триггеры той же команды, максимум {limit}",
                     "count": "Текущее значение $(count). Поставь любое число, чтобы сбросить",
                     "enabled": "Выключенная команда остаётся сохранённой, но не отвечает",
-                    "public": "Публичные команды показываются на публичной странице команд"
+                    "public": "Публичные команды показываются на публичной странице команд",
+                    "userCooldown": "Сколько ждать одному и тому же пользователю. 0 — без кулдауна на пользователя"
                 },
                 "count": "Счётчик",
                 "linked": "Запускает {name} из {channel}",
@@ -2740,7 +3061,16 @@
                     "date": "Текущая дата в часовом поясе IANA (по умолчанию UTC)",
                     "count": "Увеличивается на один при каждом использовании",
                     "customApi": "Забрать данные с внешнего URL (только хосты из белого списка). В URL можно любые переменные, включая аргументы вроде $(1) — каждое значение URL-кодируется",
-                    "allowlist": "Белый список Custom API (запросы вне него блокируются). Напиши нам, если нужно добавить хост"
+                    "allowlist": "Белый список Custom API (запросы вне него блокируются). Напиши нам, если нужно добавить хост",
+                    "counters": "Именованные счётчики, общие для нескольких команд. increment прибавляет один или указанное число",
+                    "if": "Условие с ==, !=, <, >, <=, >= или contains. Текст с запятыми бери в \"…\"",
+                    "math": "Вычисляет выражение",
+                    "uptime": "Сколько стрим идёт или сколько уже оффлайн",
+                    "followage": "Сколько отправитель или указанный пользователь фолловит",
+                    "accountage": "Возраст аккаунта отправителя или указанного пользователя",
+                    "randomChatter": "Случайный пользователь, который сейчас в чате",
+                    "urlencode": "Кодирует текст для URL. querystring кодирует все аргументы",
+                    "setStream": "Меняет название или категорию. Работает, только если команду использует мод"
                 },
                 "docsExamples": {
                     "channel": "Добро пожаловать на стрим $(channel)!",
@@ -2760,8 +3090,19 @@
                     "count": "$(channel) уже $(count) раз сказал что-то сомнительное",
                     "customApi1": "У $(channel) $(customapi https://decapi.me/twitch/followcount/$(channel)) фолловеров!",
                     "customApi2": "$(user) фолловит уже $(customapi https://decapi.me/twitch/followage/$(channel)/$(user))",
-                    "customApi3": "$(1) в эфире: $(customapi https://decapi.me/twitch/status/$(1))"
-                }
+                    "customApi3": "$(1) в эфире: $(customapi https://decapi.me/twitch/status/$(1))",
+                    "counters": "Смерти: $(count.increment deaths)",
+                    "if1": "$(if $(1) == привет, Привет $(sender)!, Пока $(sender))",
+                    "if2": "$(if $(count.get deaths) > 10, \"Ох, уже $(count.get deaths)\", Всё норм)",
+                    "math": "$(1) евро — это $(math $(1) * 1.08) долларов",
+                    "uptime": "$(channel) в эфире уже $(uptime)",
+                    "followage": "$(sender) фолловит уже $(followage)",
+                    "accountage": "Твоему аккаунту $(accountage)",
+                    "randomChatter": "$(sender) обнимает $(chatters.random)",
+                    "urlencode": "$(customapi https://decapi.me/youtube/latest_video?id=$(urlencode $(1)))",
+                    "setStream": "Новое название: $(settitle $(1:))"
+                },
+                "userCooldown": "Кулдаун на пользователя (секунды)"
             },
             "builtin": {
                 "title": "Встроенные команды",
@@ -2780,7 +3121,10 @@
                     "spam": "Спам",
                     "rude": "Грубые",
                     "botties": "Botties"
-                }
+                },
+                "uses": "Вызовов: {count}",
+                "usesHint": "Вызовы за последние 30 дней",
+                "sortByUse": "Сначала популярные"
             },
             "notifications": {
                 "announcements": "Анонсы канала",
@@ -2826,7 +3170,8 @@
                     "commands": "Команды",
                     "alerts": "События",
                     "notifications": "Уведомления",
-                    "settings": "Настройки"
+                    "settings": "Настройки",
+                    "moderation": "Модерация"
                 },
                 "persons": "Все",
                 "bot": "Susgeebot",
@@ -2845,13 +3190,18 @@
                     "reply": "Как реплай",
                     "action": "Как /me",
                     "liveState": "Отвечает",
-                    "hideFromLookups": "Hide channel from lookups",
-                    "logging": "Log messages",
-                    "commandsWhenLive": "Commands while live",
-                    "commandsWhenOffline": "Commands while offline"
+                    "hideFromLookups": "Скрыть канал из поисков",
+                    "logging": "Логировать сообщения",
+                    "commandsWhenLive": "Команды во время стрима",
+                    "commandsWhenOffline": "Команды в оффлайне",
+                    "messages": "Сообщения",
+                    "minutes": "Интервал",
+                    "minLines": "Минимум сообщений",
+                    "rewards": "Награды",
+                    "automod": "Проверять и AutoMod",
+                    "escalation": "Эскалация"
                 },
                 "values": {
-                    "on": "вкл",
                     "off": "выкл",
                     "empty": "пусто",
                     "defaultText": "текст по умолчанию",
@@ -2872,7 +3222,8 @@
                         "aliases": "Алиасы {name}: {aliases}",
                         "aliasesCleared": "Все алиасы {name} удалены",
                         "link": "Команда {name} привязана к {command} из {channel}",
-                        "copy": "Команда {name} скопирована из {channel}"
+                        "copy": "Команда {name} скопирована из {channel}",
+                        "import": "Команда {name} импортирована из {source}"
                     },
                     "builtin": {
                         "enable": "{name} включена",
@@ -2911,8 +3262,525 @@
                         "part": "Susgeebot вышел из канала",
                         "rejoin": "Susgeebot заново зашёл на канал",
                         "downgrade": "Susgeebot понижен до логирования: {reason}"
+                    },
+                    "timer": {
+                        "create": "Таймер {name} создан (каждые {minutes} мин)",
+                        "update": "Таймер {name} изменён: {changes}",
+                        "saved": "Таймер {name} сохранён",
+                        "delete": "Таймер {name} удалён"
+                    },
+                    "stream": {
+                        "title": "Название изменено с {before} на {after}",
+                        "game": "Категория изменена с {before} на {after}"
+                    },
+                    "giveaway": {
+                        "start": "Розыгрыш {keyword} запущен",
+                        "close": "Приём заявок на {keyword} закрыт (участников: {entries})",
+                        "draw": "Розыгрыш {keyword}, победители: {winners}",
+                        "reroll": "{keyword}: перевыбор вместо {replaced}: {winners}",
+                        "end": "Розыгрыш {keyword} завершён (участников: {entries})",
+                        "cancel": "Розыгрыш {keyword} отменён (участников: {entries})"
+                    },
+                    "moderation": {
+                        "settings": "Модерация изменена: {changes}",
+                        "settingsSaved": "Модерация сохранена",
+                        "settingsFilters": "фильтры {filters}",
+                        "settingsLinks": "разрешённые домены",
+                        "settingsProtection": "защита от ботов",
+                        "phrase": {
+                            "add": "Фраза {phrase} заблокирована",
+                            "remove": "Фраза {phrase} разблокирована"
+                        },
+                        "keyword": {
+                            "create": "Кейворд {name} создан",
+                            "update": "Кейворд {name} изменён",
+                            "delete": "Кейворд {name} удалён"
+                        },
+                        "immune": {
+                            "add": "{user} исключён из модерации",
+                            "remove": "{user} снова модерируется"
+                        },
+                        "blockedTerms": {
+                            "add": "Добавлено запрещённых слов Twitch: {count}",
+                            "copy": "Запрещённые слова Twitch скопированы во фразы: {count}",
+                            "replace": "Запрещённые слова Twitch заменены своими фразами: {count}",
+                            "remove": "Удалено запрещённых слов Twitch: {count}"
+                        }
+                    },
+                    "modstats": {
+                        "undo": {
+                            "ban": "{user} разбанен через мод-статистику",
+                            "timeout": "Таймаут {user} снят через мод-статистику"
+                        }
                     }
                 }
+            },
+            "timers": {
+                "title": "Таймеры",
+                "description": "Сообщения, которые бот регулярно пишет в чат, пока чат активен.",
+                "add": "Добавить таймер",
+                "empty": "Таймеров пока нет.",
+                "timer": "Таймер",
+                "schedule": "Интервал",
+                "every": "каждые {minutes} мин, от {lines} сообщений",
+                "moreMessages": "+{count} ещё сообщений",
+                "enable": "Включить {name}",
+                "edit": "Изменить {name}",
+                "delete": "Удалить {name}",
+                "editTitle": "Изменить {name}",
+                "name": "Название",
+                "namePlaceholder": "напр. discord",
+                "message": "Сообщение {number}",
+                "messagePlaceholder": "Что бот должен написать",
+                "removeMessage": "Убрать сообщение {number}",
+                "addMessage": "Ещё сообщение",
+                "minutes": "Интервал (минуты)",
+                "minLines": "Минимум сообщений",
+                "liveState": "Постить, когда стрим",
+                "hints": {
+                    "name": "Только для тебя, чтобы обращаться к таймеру в чате через ?timer",
+                    "messages": "Несколько сообщений чередуются по очереди, максимум {limit}",
+                    "personal": "Таймер никто не вызывает: $(sender), $(user) и аргументы остаются пустыми",
+                    "minutes": "От {min} до {max} минут",
+                    "minLines": "Сколько сообщений в чате должно прийти с последнего поста"
+                },
+                "footnote": "Бот постит максимум один таймер на канал в минуту. В чате можно и через ?timer."
+            },
+            "stream": {
+                "title": "Стрим",
+                "description": "Меняй название и категорию, не открывая дашборд Twitch.",
+                "locked": "Стример должен один раз заново войти в susgee, чтобы можно было менять название и категорию.",
+                "streamTitle": "Название",
+                "category": "Поиск категории",
+                "noCategory": "нет категории",
+                "current": "Сейчас: {game}",
+                "saved": "Сохранено.",
+                "pending": "Выбрано: {game}. Применится при сохранении."
+            },
+            "emotes": {
+                "title": "Эмоуты",
+                "platform": "Платформа по умолчанию для ?add",
+                "comingSoon": "(скоро)",
+                "editor": "Susgeebot — редактор",
+                "notEditor": "Susgeebot не редактор",
+                "addEditor": "Добавить Susgeebot в редакторы",
+                "unknown": "Статус неизвестен",
+                "flagsHint": "Флаги вроде -7tv, -bttv или from:bttv работают как раньше, какая бы платформа тут ни стояла.",
+                "connect": "Подключить {platform}",
+                "connected": "Подключено как {account}",
+                "disconnect": "Отключить",
+                "notConnected": "Не подключено",
+                "ownerOnly": "Подключить может только стример",
+                "openLink": "Открыть страницу снова",
+                "waiting": "Ждём подтверждения",
+                "denied": "Подключение отклонено.",
+                "expired": "Код истёк, попробуй ещё раз.",
+                "wrongAccount": "Этот аккаунт {platform} не принадлежит этому каналу.",
+                "compareCode": "Страница {url} открыта. Сверь там код и подтверди.",
+                "failed": "Подключение не удалось, попробуй ещё раз."
+            },
+            "import": {
+                "open": "Импорт",
+                "title": "Импорт команд",
+                "description": "Загружает публичные команды {channel} из другого бота. Существующие команды не меняются.",
+                "source": "Бот",
+                "prefix": "Префикс",
+                "load": "Загрузить",
+                "empty": "Команд там не найдено.",
+                "hint": "Переменные переводятся, где это возможно. Проверь команды с предупреждением после импорта.",
+                "run": "Импортировать: {count}",
+                "close": "Закрыть",
+                "done": "Импортировано: {imported}, пропущено: {skipped}.",
+                "sources": {
+                    "nightbot": "Nightbot",
+                    "streamelements": "StreamElements",
+                    "fossabot": "Fossabot",
+                    "moobot": "Moobot"
+                },
+                "warnings": {
+                    "name": "Некорректное имя",
+                    "exists": "Уже есть",
+                    "empty": "Пустой ответ",
+                    "tooLong": "Длиннее 500 символов",
+                    "reserved": "Начинается с / или .",
+                    "variables": "Неизвестные переменные: {variables}",
+                    "permission": "Права не переносятся, доступно всем"
+                }
+            },
+            "giveaways": {
+                "title": "Розыгрыши",
+                "description": "Кто напишет кейворд в чат, участвует. Новые участники появляются здесь в реальном времени.",
+                "live": "Live",
+                "offline": "Не подключено",
+                "keyword": "Кейворд",
+                "duration": "Длительность (минуты)",
+                "winnerCount": "Победители",
+                "claim": "Время на получение (секунды)",
+                "followage": "Срок фоллова (дни)",
+                "accountage": "Возраст аккаунта (дни)",
+                "luck": "Билеты по ролям",
+                "roles": {
+                    "sub": "Сабы",
+                    "vip": "VIP",
+                    "mod": "Моды"
+                },
+                "subOnly": "Только сабы",
+                "hints": {
+                    "keyword": "Одно слово, напр. !join",
+                    "duration": "Пусто — открыт, пока ты его не закроешь",
+                    "winners": "Максимум {max}",
+                    "claim": "Пусто — получать не нужно. Иначе от {min} до {max} секунд",
+                    "followage": "Пусто — без ограничений, 0 — нужен фоллов",
+                    "accountage": "Пусто — без ограничений",
+                    "luck": "У кого несколько ролей, получает наибольшее значение. Максимум {max} билетов"
+                },
+                "start": "Запустить розыгрыш",
+                "status": {
+                    "open": "Открыт",
+                    "closed": "Закрыт",
+                    "ended": "Завершён",
+                    "cancelled": "Отменён"
+                },
+                "endsIn": "Закроется через {time}",
+                "entries": "Участники",
+                "tickets": "Билеты",
+                "winners": "Победители",
+                "winnerStatus": {
+                    "pending": "Должен забрать",
+                    "claimed": "Забрал",
+                    "won": "Выиграл",
+                    "expired": "Не забрал",
+                    "rerolled": "Перевыбран"
+                },
+                "recent": "Новые участники",
+                "reroll": "Перевыбрать",
+                "close": "Закрыть приём",
+                "end": "Завершить",
+                "cancel": "Отменить",
+                "draw": "Выбрать победителя",
+                "history": "Прошлые розыгрыши",
+                "historyEntries": "Участников: {count}",
+                "advanced": "Дополнительно"
+            },
+            "metaModeration": "Модерация {name}",
+            "moderation": {
+                "title": "Модерация",
+                "description": "Susgeebot удаляет сообщения, выдаёт предупреждения, таймауты или баны по твоим правилам. Моды, стример, амбассадоры и исключённые пользователи под это не попадают.",
+                "enabled": "Модерация включена",
+                "enabledHint": "Выкл — фильтры, фразы, кейворды и защита от ботов отдыхают. Нюки и команды всё равно работают.",
+                "escalation": "Эскалация",
+                "escalationOff": "Выкл",
+                "escalationFactor": "×{factor} за повтор",
+                "automod": "Проверять и AutoMod",
+                "denied": "Twitch отказал. У Susgeebot не хватает для этого прав.",
+                "immune": "Исключённые пользователи",
+                "immuneLogin": "Ник",
+                "removeImmune": "Убрать {login}",
+                "action": "Действие",
+                "duration": "Длительность (секунды)",
+                "level": "Уровень",
+                "audience": "Для кого",
+                "reason": "Причина",
+                "reasonPlaceholder": "Пусто — причина по умолчанию",
+                "hints": {
+                    "escalation": "Кто снова нарушит то же правило в течение 24 часов, получит таймаут дольше.",
+                    "automod": "Сообщения, задержанные AutoMod, тоже проходят через твои правила. Если какое-то срабатывает, Susgeebot отклоняет сообщение.",
+                    "immune": "Этих пользователей Susgeebot никогда не модерирует. В чате это делается через immune add."
+                },
+                "actions": {
+                    "none": "Только ответить",
+                    "delete": "Удалить",
+                    "timeout": "Таймаут",
+                    "ban": "Бан",
+                    "warn": "Предупредить"
+                },
+                "levels": {
+                    "loose": "Мягкий",
+                    "normal": "Обычный",
+                    "strict": "Строгий"
+                },
+                "audiences": {
+                    "viewers": "Зрители",
+                    "subs": "Зрители и сабы",
+                    "vips": "Зрители, сабы и VIP",
+                    "everyone": "Все"
+                },
+                "tiers": {
+                    "viewer": "Зритель",
+                    "sub": "Саб",
+                    "vip": "VIP",
+                    "mod": "Мод"
+                },
+                "filters": {
+                    "title": "Фильтры",
+                    "description": "Спам-фильтры с тремя уровнями. У каждого фильтра своё действие и своя аудитория.",
+                    "edit": "Изменить {name}",
+                    "summary": "{level}, {action}, {audience}",
+                    "allow": "Разрешённые домены",
+                    "allowHint": "Ссылки на эти домены и их поддомены разрешены всегда.",
+                    "footnote": "Через permit пользователь может ненадолго обойти фильтры.",
+                    "names": {
+                        "caps": "Капс",
+                        "symbols": "Символы",
+                        "links": "Ссылки",
+                        "repetition": "Повторы",
+                        "mentions": "Массовые упоминания",
+                        "ascii": "ASCII-арт",
+                        "zalgo": "Zalgo",
+                        "longwords": "Длинные слова",
+                        "length": "Длинные сообщения",
+                        "copypasta": "Копипаста",
+                        "selfpromo": "Самопиар"
+                    },
+                    "hints": {
+                        "caps": "Сообщения почти целиком из заглавных букв.",
+                        "symbols": "Сообщения в основном из спецсимволов.",
+                        "links": "Ссылки, кроме разрешённых доменов. Строгий ловит и «site dot com».",
+                        "repetition": "Одно и то же слово или символ много раз подряд.",
+                        "mentions": "Много @упоминаний в одном сообщении.",
+                        "ascii": "Картинки из брайля и блочных символов.",
+                        "zalgo": "Текст с наложенными диакритиками.",
+                        "longwords": "Отдельные очень длинные слова без пробелов.",
+                        "length": "Очень длинные сообщения.",
+                        "copypasta": "Одно и то же сообщение несколько раз за час.",
+                        "selfpromo": "Фразы вроде «follow my channel» или «f4f»."
+                    }
+                },
+                "phrases": {
+                    "title": "Запрещённые фразы",
+                    "description": "Слова и фразы, которых не должно быть в чате. Похожие символы, фэнси-шрифты и невидимые символы убираются заранее.",
+                    "phrase": "Фраза",
+                    "type": "Тип",
+                    "types": {
+                        "word": "Слово",
+                        "exact": "Всё сообщение",
+                        "regex": "Regex"
+                    },
+                    "hints": {
+                        "word": "Ловит и растянутые и разреженные написания вроде «n i i c e».",
+                        "exact": "Только если всё сообщение ровно такое.",
+                        "regex": "Без слешей. Регистр не важен."
+                    },
+                    "expiry": "Истекает",
+                    "expiries": {
+                        "never": "Никогда",
+                        "hour": "Через 1 час",
+                        "day": "Через 1 день",
+                        "week": "Через 7 дней",
+                        "month": "Через 30 дней"
+                    },
+                    "add": "Добавить фразу",
+                    "duplicate": "Такая фраза уже есть.",
+                    "empty": "Запрещённых фраз пока нет.",
+                    "until": "до {date}",
+                    "remove": "Убрать {phrase}",
+                    "footnote": "Фразы действуют на всех, кроме модов и исключённых пользователей.",
+                    "search": "Поиск по фразам"
+                },
+                "blockedTerms": {
+                    "title": "Запрещённые слова Twitch",
+                    "description": "Список, который фильтрует сам Twitch. Можно скопировать его в свои фразы или заменить своими фразами.",
+                    "empty": "У Twitch нет запрещённых слов для этого канала.",
+                    "remove": "Убрать {term}",
+                    "term": "Слово",
+                    "copy": "Скопировать в мои фразы",
+                    "replace": "Заменить моими фразами",
+                    "clear": "Удалить все",
+                    "done": {
+                        "copy": "Добавлено как фразы: {added}.",
+                        "replace": "Удалено: {removed}, добавлено: {added}.",
+                        "clear": "Удалено слов: {removed}."
+                    }
+                },
+                "keywords": {
+                    "title": "Кейворды",
+                    "description": "Когда все фразы кейворда есть в сообщении, Susgeebot отвечает, действует или и то и другое.",
+                    "add": "Добавить кейворд",
+                    "empty": "Кейвордов пока нет.",
+                    "enable": "Включить {name}",
+                    "edit": "Изменить {name}",
+                    "delete": "Удалить {name}",
+                    "editTitle": "Изменить {name}",
+                    "name": "Название",
+                    "phrase": "Фраза {number}",
+                    "removePhrase": "Убрать фразу",
+                    "addPhrase": "Ещё фраза",
+                    "response": "Ответ",
+                    "cooldown": "Кулдаун (секунды)",
+                    "replies": "отвечает",
+                    "hints": {
+                        "phrases": "Должны встретиться все фразы.",
+                        "response": "Пусто — без ответа. {user} — имя пользователя.",
+                        "cooldown": "Столько времени Susgeebot не отвечает повторно."
+                    }
+                },
+                "protection": {
+                    "title": "Защита от ботов",
+                    "description": "Распознаёт спам-ботов по первому сообщению и свежим фолловам.",
+                    "enabled": "Защита от ботов включена",
+                    "obvious": "Банить явных спам-ботов",
+                    "followBan": "Банить фоллов-ботов",
+                    "suspicious": "Наказывать подозрительных",
+                    "score": "Баллы для подозрительных",
+                    "threshold": "Действовать от",
+                    "hints": {
+                        "obvious": "Типичные спам-тексты вроде «cheap viewers on …». Аккаунты младше 30 дней банятся, у старых только удаляется сообщение.",
+                        "followBan": "Кто фолловит с аккаунтом младше 15 минут, получает бан.",
+                        "suspicious": "Даёт баллы за типичные признаки ботов. Оценивается только первое сообщение аккаунтов младше 30 дней.",
+                        "threshold": "Проверяется первое сообщение зрителей без саба и VIP."
+                    },
+                    "points": {
+                        "young": "Аккаунт младше 30 дней",
+                        "noFollow": "Не фолловит",
+                        "first": "Первое сообщение в канале",
+                        "avatar": "Стандартная аватарка",
+                        "bio": "Нет описания",
+                        "color": "Нет цвета в чате",
+                        "name": "Ник выглядит сгенерированным",
+                        "count": "{count} б."
+                    }
+                },
+                "tester": {
+                    "title": "Тестер",
+                    "description": "Проверяет сообщение по всем правилам, ничего не делая. В чате это делается через cft.",
+                    "message": "Сообщение",
+                    "run": "Проверить",
+                    "nothing": "ничего",
+                    "disabled": "Модерация выключена, сейчас в чате ничего бы не произошло.",
+                    "replies": "отвечает с {names}",
+                    "obvious": "Похоже на спам-бота. С защитой от ботов аккаунт младше 30 дней получит бан, у старых удалится сообщение."
+                },
+                "log": {
+                    "title": "Лог",
+                    "description": "Что Susgeebot делал недавно.",
+                    "empty": "Записей пока нет.",
+                    "failed": "не удалось",
+                    "more": "Загрузить старше",
+                    "retention": "Записи хранятся 30 дней.",
+                    "sources": {
+                        "filter": "Фильтр",
+                        "phrase": "Запрещённая фраза",
+                        "keyword": "Кейворд",
+                        "nuke": "Нюк",
+                        "protection": "Защита от ботов",
+                        "automod": "AutoMod"
+                    },
+                    "protection": {
+                        "obvious": "Спам-бот",
+                        "score": "Подозрительный",
+                        "follow": "Фоллов-бот"
+                    }
+                },
+                "readOnly": "Как мод ты видишь здесь всё, менять может только стример или амбассадор. Тестером пользоваться можно.",
+                "tabs": {
+                    "general": "Общее",
+                    "rules": "Правила",
+                    "log": "Тест и лог",
+                    "stats": "Статистика"
+                },
+                "off": "Модерация выключена. Правила можно подготовить заранее, они заработают, когда включишь её в «Общем»."
+            },
+            "metaModStats": "Мод-статистика {name}",
+            "modstats": {
+                "denied": "Susgeebot не видит мод-действий в этом канале. Ему нужны права модератора, после этого страница заполнится сама.",
+                "range": "За {days|plural(one|день, few|дня, many|дней, other|дня)}",
+                "empty": "За этот период мод-действий пока нет.",
+                "retention": "Мод-действия хранятся {days} дн., текст удалённых сообщений — {messages} дн. Пользователи, отключившие логи, здесь не показываются.",
+                "overview": {
+                    "title": "Обзор",
+                    "description": "Что модерировалось в чате, модами и Susgeebot.",
+                    "total": "Действия",
+                    "bans": "Баны",
+                    "timeouts": "Таймауты",
+                    "deletes": "Удалено",
+                    "warns": "Предупреждения",
+                    "bucket": "{date}: {total|plural(one|действие, few|действия, many|действий, other|действия)}, {bans|plural(one|бан, few|бана, many|банов, other|бана)}, {timeouts|plural(one|таймаут, few|таймаута, many|таймаутов, other|таймаута)}, удалено: {deletes}"
+                },
+                "leaderboard": {
+                    "title": "Рейтинг",
+                    "description": "Кто сколько модерировал. Клик фильтрует лог по этому моду.",
+                    "split": "{bans|plural(one|бан, few|бана, many|банов, other|бана)} · {timeouts|plural(one|таймаут, few|таймаута, many|таймаутов, other|таймаута)} · удалено: {deletes} · {warns|plural(one|предупреждение, few|предупреждения, many|предупреждений, other|предупреждения)}"
+                },
+                "log": {
+                    "title": "Лог",
+                    "description": "Все мод-действия за выбранный период. Удалённые сообщения хранятся с текстом {days} дн.",
+                    "search": "Поиск по пользователю, моду или причине",
+                    "group": "Тип",
+                    "apply": "Искать",
+                    "export": "Экспорт CSV",
+                    "more": "Загрузить старше",
+                    "by": "от {moderator}",
+                    "onlyMod": "только этот мод",
+                    "moderatorFilter": "Мод: {moderator} ×",
+                    "unban": "Разбанить",
+                    "untimeout": "Снять таймаут",
+                    "undone": "Снято"
+                },
+                "groups": {
+                    "all": "Все",
+                    "bans": "Баны",
+                    "timeouts": "Таймауты",
+                    "deletes": "Удалённые сообщения",
+                    "warns": "Предупреждения",
+                    "roles": "Моды и VIP",
+                    "chat": "Режимы чата",
+                    "terms": "Слова",
+                    "other": "Другое"
+                },
+                "streams": {
+                    "title": "По стримам",
+                    "description": "Последние стримы с их мод-действиями. Разверни, чтобы увидеть, что было.",
+                    "empty": "Стримов пока нет. Они появятся здесь со следующего стрима.",
+                    "live": "сейчас в эфире",
+                    "hours": "{hours} ч",
+                    "summary": "{total|plural(one|действие, few|действия, many|действий, other|действия)} · {bans|plural(one|бан, few|бана, many|банов, other|бана)} · {timeouts|plural(one|таймаут, few|таймаута, many|таймаутов, other|таймаута)} · удалено: {deletes}",
+                    "topMod": "Больше всех модерировал {login}.",
+                    "quiet": "Спокойный стрим, без мод-действий.",
+                    "truncated": "Есть ещё, полный лог выше."
+                },
+                "rules": {
+                    "phrase": "Запрещённая фраза",
+                    "keyword": "Кейворд",
+                    "automod": "AutoMod",
+                    "command": "через команду {command}"
+                },
+                "actions": {
+                    "ban": "Бан",
+                    "unban": "Разбан",
+                    "timeout": "Таймаут",
+                    "untimeout": "Таймаут снят",
+                    "delete": "Сообщение удалено",
+                    "clear": "Чат очищен",
+                    "warn": "Предупреждение",
+                    "mod": "Выдан мод",
+                    "unmod": "Снят мод",
+                    "vip": "Выдан VIP",
+                    "unvip": "Снят VIP",
+                    "raid": "Рейд",
+                    "unraid": "Рейд отменён",
+                    "emoteonly": "Только эмоуты вкл",
+                    "emoteonlyoff": "Только эмоуты выкл",
+                    "followers": "Только фолловеры вкл",
+                    "followersoff": "Только фолловеры выкл",
+                    "slow": "Медленный режим вкл",
+                    "slowoff": "Медленный режим выкл",
+                    "subscribers": "Только сабы вкл",
+                    "subscribersoff": "Только сабы выкл",
+                    "uniquechat": "Уникальный чат вкл",
+                    "uniquechatoff": "Уникальный чат выкл",
+                    "add_blocked_term": "Слово заблокировано",
+                    "add_permitted_term": "Слово разрешено",
+                    "remove_blocked_term": "Слово разблокировано",
+                    "remove_permitted_term": "Разрешение снято",
+                    "approve_unban_request": "Запрос на разбан одобрен",
+                    "deny_unban_request": "Запрос на разбан отклонён"
+                }
+            },
+            "usage": {
+                "title": "Использование",
+                "description": "Встроенные и свои команды за последние {days} дн. Свои команды считаются только с недавних пор.",
+                "calls": "Вызовы",
+                "users": "Пользователи"
             }
         },
         "settings": {
@@ -2933,12 +3801,24 @@
                 "title": "Приватность",
                 "logging": "Сохранять мои сообщения в чате",
                 "loggingHint": "Нужно для команд, которые ищут твои сообщения, вроде lastline. Выключи — и Susgeebot перестанет их сохранять.",
+                "wrapped": "Разрешить мой Wrapped",
+                "wrappedHint": "Твои итоги года на susgee.dev. Работает, даже если Susgeebot не сохраняет твои сообщения. В чужих Wrapped ты всё равно не появишься.",
                 "location": "Локация погоды",
                 "locationPlaceholder": "напр. Berlin",
                 "locationHint": "Используется, когда ты запускаешь погоду без города. Здесь её видишь только ты, бот никогда не показывает её в чате.",
                 "optOut": "Отписаться от команд",
                 "optOutPlaceholder": "Выбери команды…",
-                "optOutHint": "Никто не сможет использовать эти команды на тебе."
+                "optOutHint": "Никто не сможет использовать эти команды на тебе. Исключения добавь ниже.",
+                "people": "Отдельные люди",
+                "peopleHint": "Для команды, от которой ты отписался, люди из списка всё равно могут использовать её на тебе. Для любой другой команды заблокированы только люди из списка. ?block в чате добавляет людей сюда для remind.",
+                "peopleEmpty": "Никого нет.",
+                "peopleCommand": "Команда",
+                "peoplePlaceholder": "Ник…",
+                "peopleAllow": "Можно",
+                "peopleDeny": "Заблокирован",
+                "peopleAddAllow": "Разрешить",
+                "peopleAddDeny": "Заблокировать",
+                "peopleRemove": "Убрать {name}"
             },
             "pings": {
                 "title": "Уведомления",
@@ -2957,14 +3837,6 @@
                 "atInChannel": "{name} в #{channel}, {date}",
                 "delete": "Удалить напоминание {id}",
                 "empty": "Активных напоминаний нет."
-            },
-            "blocks": {
-                "title": "Заблокированные",
-                "description": "Эти пользователи не могут целиться в тебя командами вроде ?remind или ?hug. То же самое, что ?block в чате.",
-                "empty": "Ты никого не блокировал.",
-                "add": "Заблокировать",
-                "placeholder": "Ник…",
-                "remove": "Разблокировать {name}"
             }
         },
         "guide": {
@@ -2973,7 +3845,7 @@
             "description": "Как получать уведомления, когда что-то происходит на Twitch или 7TV.",
             "howItWorks": {
                 "title": "Как это работает",
-                "lead": "Мы можем писать в твой чат, когда стример выходит в эфир, когда кто-то меняет эмоуты 7TV или когда Twitch публикует что-то новое.",
+                "lead": "Мы можем писать в твой чат, когда стример выходит в эфир, когда кто-то меняет эмоуты или когда Twitch публикует что-то новое.",
                 "body": "<data>?notify</data> и <data>?unnotify</data> настраивают уведомление на весь канал, <data>?pingme</data> только для тебя, а <data>?notifications</data> показывает, что сейчас включено."
             },
             "list": {
@@ -3002,7 +3874,7 @@
             },
             "types": {
                 "title": "Типы",
-                "lead": "Одиннадцать типов. Одни следят за конкретным каналом, остальные глобальные.",
+                "lead": "Двенадцать типов. Одни следят за конкретным каналом, остальные глобальные.",
                 "headers": {
                     "type": "Тип",
                     "fires": "Срабатывает когда",
@@ -3022,10 +3894,11 @@
                     "live": "Стример выходит в эфир и снова уходит в оффлайн.",
                     "title": "Стример меняет название или категорию.",
                     "bans": "Кого-то перманентно банят в канале, за которым ты следишь.",
-                    "emotes": "Стример добавляет, удаляет или переименовывает эмоуты в своём наборе 7TV.",
+                    "emotes": "Стример добавляет, удаляет или переименовывает эмоуты в своём наборе 7TV, BTTV, FFZ или JilTV.",
                     "subgift": "Тебе дарят сабгифт где угодно на Twitch.",
                     "affiliate": "Канал становится компаньоном Twitch.",
                     "7tv": "7TV меняет глобальные эмоуты, краски или бейджи.",
+                    "jiltv": "JilTV добавляет, переименовывает или удаляет пейнты, бейджи, декорации или шрифты.",
                     "twitchglobals": "Twitch меняет глобальные эмоуты или бейджи.",
                     "blog": "Twitch публикует новую статью в блоге.",
                     "changelog": "Обновляется ченджлог для разрабов Twitch.",
@@ -3096,6 +3969,9 @@
                 },
                 "cooldown": {
                     "invalid": "Кулдаун должен быть целым числом секунд от 0 до 86400."
+                },
+                "userCooldown": {
+                    "invalid": "Кулдаун на пользователя должен быть целым числом секунд от 0 до 86400."
                 }
             },
             "field": {
@@ -3122,7 +3998,12 @@
                     "tooLong": "Сообщение может быть максимум {limit} символов.",
                     "unknownVariable": "Неизвестная переменная {variable}. Доступны: {variables}"
                 },
-                "affiliateOnly": "Алерты доступны только каналам-компаньонам и партнёрам."
+                "affiliateOnly": "Алерты доступны только каналам-компаньонам и партнёрам.",
+                "rewards": {
+                    "invalid": "Некорректный выбор наград (максимум {limit}).",
+                    "noToken": "Войди снова, чтобы загрузить свои награды.",
+                    "failed": "Не удалось загрузить награды."
+                }
             },
             "ping": {
                 "affiliateChatOnly": "Пинги компаньона можно настроить только командой в чате.",
@@ -3159,6 +4040,9 @@
                 },
                 "audience": {
                     "invalid": "Допустимо: {audiences}."
+                },
+                "emotePlatform": {
+                    "invalid": "Платформа должна быть одной из: {platforms}."
                 }
             },
             "autoPresence": {
@@ -3179,13 +4063,6 @@
                 "idInvalid": "ID bible должен быть положительным числом.",
                 "notFound": "Записи bible с ID {id} нет."
             },
-            "block": {
-                "loginMissing": "Ник не указан.",
-                "userNotFound": "Пользователь \"{login}\" не найден.",
-                "self": "Себя блокировать нельзя.",
-                "exists": "\"{login}\" уже заблокирован.",
-                "notFound": "Этот пользователь не заблокирован."
-            },
             "birthday": {
                 "loginMissing": "Ник не указан.",
                 "dateInvalid": "Такой даты не существует.",
@@ -3195,9 +4072,9 @@
             "suggestion": {
                 "actionInvalid": "Неизвестное действие.",
                 "notFound": "Этого предложения больше нет.",
-                "tooShort": "A suggestion needs at least {min} characters.",
-                "tooLong": "A suggestion can be at most {max} characters long.",
-                "dailyLimit": "You already sent {limit} suggestions today, try again tomorrow."
+                "tooShort": "В предложении должно быть минимум {min} символов.",
+                "tooLong": "Предложение может быть максимум {max} символов.",
+                "dailyLimit": "Ты уже отправил {limit} предложений сегодня, попробуй завтра."
             },
             "error": {
                 "notFound": "Этой ошибки больше нет."
@@ -3214,13 +4091,13 @@
             "translateUnknownKey": "Неизвестный ключ перевода.",
             "translateEmpty": "Введи перевод.",
             "translation": {
-                "langInvalid": "Invalid language code.",
-                "statusInvalid": "Invalid status.",
-                "keyMissing": "No key given.",
-                "empty": "The text cannot be empty.",
-                "tooLong": "The text is too long.",
-                "langExists": "{code} has already been proposed.",
-                "notFound": "This entry no longer exists."
+                "langInvalid": "Некорректный код языка.",
+                "statusInvalid": "Некорректный статус.",
+                "keyMissing": "Ключ не указан.",
+                "empty": "Текст не может быть пустым.",
+                "tooLong": "Текст слишком длинный.",
+                "langExists": "{code} уже предложен.",
+                "notFound": "Этой записи больше нет."
             },
             "changelogInvalidDate": "Введите корректную дату.",
             "changelogItemsRequired": "Добавьте хотя бы одну запись с заголовком.",
@@ -3228,7 +4105,167 @@
             "changelogItemTooLong": "Заголовок или описание слишком длинные.",
             "changelogTooManyItems": "Слишком много записей в этом релизе.",
             "changelogInvalidEmote": "Этот эмоут нельзя использовать как реакцию.",
-            "changelogTooManyReactions": "Можно добавить не больше {max} реакций на релиз."
+            "changelogTooManyReactions": "Можно добавить не больше {max} реакций на релиз.",
+            "timer": {
+                "exists": "Таймер \"{name}\" уже есть.",
+                "notFound": "Таймера \"{name}\" нет.",
+                "tooMany": "У канала может быть максимум {max} таймеров.",
+                "name": {
+                    "invalid": "Имя может содержать только буквы, цифры, - и _ (максимум {max} символов)."
+                },
+                "messages": {
+                    "empty": "Введи хотя бы одно сообщение.",
+                    "tooMany": "У таймера может быть максимум {max} сообщений.",
+                    "tooLong": "Сообщение может быть максимум {max} символов.",
+                    "reserved": "Сообщение не может начинаться с зарезервированного символа."
+                },
+                "minutes": {
+                    "invalid": "Интервал должен быть от {min} до {max} минут."
+                },
+                "lines": {
+                    "invalid": "Минимум сообщений должен быть от 0 до {max}."
+                },
+                "liveState": {
+                    "invalid": "Некорректный лайв-статус."
+                },
+                "enabled": {
+                    "invalid": "Поле «включено» должно быть вкл или выкл."
+                }
+            },
+            "stream": {
+                "noToken": "Стример должен один раз заново войти, чтобы susgee мог менять название и категорию.",
+                "failed": "Twitch отклонил изменение.",
+                "empty": "Название не может быть пустым.",
+                "tooLong": "Название может быть максимум {max} символов.",
+                "notFound": "Категория \"{query}\" не найдена.",
+                "game": "Выбери категорию из списка."
+            },
+            "import": {
+                "source": {
+                    "invalid": "Неизвестный источник."
+                },
+                "notFound": "Для {channel} на {source} команд не найдено.",
+                "names": {
+                    "missing": "Выбери хотя бы одну команду."
+                }
+            },
+            "giveaway": {
+                "keyword": {
+                    "invalid": "Кейворд должен быть одним словом длиной максимум {max} символов."
+                },
+                "duration": {
+                    "invalid": "Длительность должна быть от {min} секунд до {max} часов."
+                },
+                "claim": {
+                    "invalid": "Время на получение должно быть от {min} до {max} секунд."
+                },
+                "followage": {
+                    "invalid": "Некорректный срок фоллова."
+                },
+                "accountage": {
+                    "invalid": "Некорректный возраст аккаунта."
+                },
+                "winners": {
+                    "invalid": "Победителей должно быть от 1 до {max}."
+                },
+                "luck": {
+                    "invalid": "Билеты по ролям: от 1 до {max}."
+                },
+                "action": {
+                    "invalid": "Неизвестное действие."
+                },
+                "running": "Розыгрыш уже идёт ({keyword}).",
+                "none": "Сейчас розыгрыша нет.",
+                "notOpen": "Приём заявок уже закрыт.",
+                "noEntries": "Нет участников, из которых можно выбрать.",
+                "noWinner": "Такого победителя нет.",
+                "busy": "Идёт выбор победителя, подожди немного."
+            },
+            "moderation": {
+                "escalation": {
+                    "invalid": "Некорректный коэффициент эскалации."
+                },
+                "links": {
+                    "invalid": "Один из разрешённых доменов некорректен, или их слишком много."
+                },
+                "filter": {
+                    "unknown": "Неизвестный фильтр {name}.",
+                    "level": "Некорректный уровень для {name}.",
+                    "audience": "Некорректная аудитория для {name}."
+                },
+                "action": {
+                    "invalid": "Некорректное действие."
+                },
+                "duration": {
+                    "invalid": "Некорректная длительность, максимум 14 дней."
+                },
+                "reason": {
+                    "invalid": "Причина слишком длинная."
+                },
+                "protection": {
+                    "threshold": "Порог должен быть от 2 до 7 баллов."
+                },
+                "phrase": {
+                    "type": "Неизвестный тип фразы.",
+                    "invalid": "Фраза пустая или слишком длинная.",
+                    "regex": "Некорректный regex.",
+                    "expiry": "Некорректный срок действия.",
+                    "limit": "Максимум {limit} фраз на канал.",
+                    "ids": "Некорректный выбор."
+                },
+                "keyword": {
+                    "name": "Название не указано или слишком длинное.",
+                    "phrases": "Кейворду нужно от 1 до 10 фраз.",
+                    "response": "Ответ слишком длинный.",
+                    "empty": "Кейворду нужен ответ или действие.",
+                    "cooldown": "Некорректный кулдаун, максимум 24 часа.",
+                    "audience": "Некорректная аудитория.",
+                    "notFound": "Этого кейворда больше нет.",
+                    "limit": "Максимум {limit} кейвордов на канал."
+                },
+                "immune": {
+                    "login": "Введи ник.",
+                    "notFound": "Пользователя Twitch «{login}» нет."
+                },
+                "test": {
+                    "text": "Сообщение должно быть от 1 до 500 символов."
+                },
+                "log": {
+                    "cursor": "Некорректная страница."
+                },
+                "blockedTerms": {
+                    "failed": "Twitch не отдал запрещённые слова. Может, у Susgeebot не хватает прав?",
+                    "invalid": "Слово должно быть от 2 до 500 символов.",
+                    "empty": "У тебя пока нет фраз, которые Susgeebot мог бы отправить в Twitch.",
+                    "action": "Неизвестное действие.",
+                    "ids": "Некорректный выбор."
+                }
+            },
+            "modstats": {
+                "days": "Такого периода нет.",
+                "group": "Такого типа действий нет.",
+                "query": "Поиск слишком длинный.",
+                "range": "Некорректный период.",
+                "undo": {
+                    "user": "У этого действия нет пользователя.",
+                    "action": "Отменить можно только баны и таймауты.",
+                    "notActive": "Пользователь сейчас не в бане и не в таймауте.",
+                    "denied": "Susgeebot не может этого в этом канале, ему нужны права модератора.",
+                    "failed": "Twitch это не принял. Попробуй позже."
+                }
+            },
+            "optOut": {
+                "self": "Себя добавить нельзя.",
+                "exists": "\"{login}\" уже в списке.",
+                "tooMany": "На одну команду можно добавить максимум {max} человек.",
+                "notFound": "Этого пользователя нет в списке.",
+                "loginMissing": "Ник не указан.",
+                "userNotFound": "Пользователь \"{login}\" не найден."
+            },
+            "emotePlatform": {
+                "notConnectable": "Эту платформу нельзя подключить",
+                "connectFailed": "Не удалось начать подключение, попробуй чуть позже"
+            }
         },
         "admin": {
             "metaTitle": "Админ",
@@ -3249,15 +4286,15 @@
                 "approve": "Одобрить",
                 "finish": "Завершить",
                 "delete": "Удалить предложение {id}",
-                "confirmTitle": "Delete suggestion?",
-                "confirmBody": "Suggestion #{id} will be deleted without notifying anyone.",
-                "confirmDelete": "Delete"
+                "confirmTitle": "Удалить предложение?",
+                "confirmBody": "Предложение #{id} будет удалено без уведомления.",
+                "confirmDelete": "Удалить"
             },
             "errors": {
                 "title": "Ошибки",
                 "empty": "Ошибок нет.",
                 "delete": "Удалить ошибку {id}",
-                "search": "Search errors…",
+                "search": "Поиск по ошибкам…",
                 "allTypes": "All"
             },
             "channels": {
@@ -3294,19 +4331,19 @@
                 "reject": "Отклонить"
             },
             "tabs": {
-                "overview": "Overview",
-                "channels": "Channels",
-                "suggestions": "Suggestions",
-                "translations": "Translations",
-                "errors": "Errors",
+                "overview": "Обзор",
+                "channels": "Каналы",
+                "suggestions": "Предложения",
+                "translations": "Переводы",
+                "errors": "Ошибки",
                 "api": "API",
                 "botties": "Botties",
                 "seventv": "7TV",
                 "changelog": "Changelog",
-                "badges": "Badges"
+                "badges": "Бейджи"
             },
             "seventv": {
-                "search": "Search channels…"
+                "search": "Поиск каналов…"
             },
             "changelog": {
                 "title": "Changelog",
@@ -3325,7 +4362,7 @@
                 "save": "Сохранить",
                 "cancel": "Отмена",
                 "empty": "Пока нет записей в changelog.",
-                "itemCount": "{count|plural(one|запись, other|записей)}",
+                "itemCount": "{count|plural(one|запись, few|записи, many|записей, other|записи)}",
                 "delete": "Удалить релиз",
                 "formatCode": "Код",
                 "formatLink": "Ссылка",
@@ -3345,47 +4382,466 @@
             "api": {
                 "title": "Использование API",
                 "empty": "За этот период запросов нет.",
-                "range": "{days|plural(one|день, other|дней)}",
-                "bucket": "{date}: {requests|plural(one|запрос, other|запросов)} от {clients|plural(one|клиента, other|клиентов)}",
-                "source": {
-                    "external": "Только внешние",
-                    "all": "Вместе с дашбордом"
-                },
+                "range": "{days|plural(one|день, few|дня, many|дней, other|дня)}",
+                "bucket": "{date}: {requests|plural(one|запрос, few|запроса, many|запросов, other|запроса)} от {clients|plural(one|клиента, few|клиентов, many|клиентов, other|клиента)}",
                 "totals": {
                     "requests": "Запросы",
+                    "sources": "Источники",
                     "clients": "Клиенты",
                     "rateLimited": "Ограничено",
-                    "errors": "Ошибки сервера",
-                    "p95": "Задержка p95"
+                    "errors": "Ошибки сервера"
                 },
                 "clients": {
                     "title": "Топ клиентов",
-                    "hint": "Клиенты сгруппированы по хешу IP. User-Agent, origin и пользователь Twitch берутся из последнего запроса.",
+                    "hint": "Клиенты сгруппированы по хешу IP. User-Agent, источник и пользователь Twitch берутся из последнего запроса.",
                     "noAgent": "(без User-Agent)",
                     "rateLimited": "ограничено: {count}",
-                    "meta": "{routes|plural(one|маршрут, other|маршрутов)}, чаще всего {route} · был {delta|time(largest|1)} назад"
+                    "meta": "{routes|plural(one|маршрут, few|маршрута, many|маршрутов, other|маршрута)}, чаще всего {route} · был {delta|time(largest|1)} назад"
                 },
                 "routes": {
                     "title": "Топ маршрутов",
-                    "meta": "{clients|plural(one|клиент, other|клиентов)} · ошибок: {failed} · p95 {p95} ms"
+                    "meta": "{clients|plural(one|клиент, few|клиента, many|клиентов, other|клиента)} · ошибок: {failed} · p95 {p95} ms"
+                },
+                "sources": {
+                    "title": "Откуда приходят запросы",
+                    "hint": "Сайты распознаются по origin, всё остальное — по User-Agent. Новые — впервые замечены за последние 24 часа.",
+                    "meta": "{clients|plural(one|клиент, few|клиента, many|клиентов, other|клиента)}, чаще всего {route} · был {delta|time(largest|1)} назад",
+                    "kind": {
+                        "site": "Сайт",
+                        "bot": "Бот",
+                        "browser": "Открыто в браузере",
+                        "script": "Скрипт",
+                        "unknown": "Без User-Agent"
+                    }
                 }
             },
             "badges": {
-                "title": "Badges",
+                "title": "Бейджи",
                 "manualTitle": "Назначенные бейджи",
                 "manualDescription": "Выдавайте VIP или Translator. Owner и Dev берутся из прав бота.",
-                "derivedTitle": "Owner & Dev",
+                "derivedTitle": "Владелец и дев",
                 "derivedDescription": "Определяются автоматически из прав бота. Здесь не редактируются.",
                 "derivedHint": "Из прав",
                 "derivedEmpty": "Права owner или dev не найдены.",
                 "empty": "VIP или Translator ещё не назначены.",
                 "placeholder": "Имя пользователя…",
-                "badge": "Badge",
+                "badge": "Бейдж",
                 "grant": "Выдать",
                 "revoke": "Снять у {name}",
                 "kinds": {
                     "vip": "VIP",
-                    "translator": "Translator"
+                    "translator": "Переводчик"
+                }
+            }
+        },
+        "wrapped": {
+            "meta": {
+                "title": "Wrapped {year}",
+                "description": "Твой год в Twitch-чате, посчитанный Susgee.",
+                "userTitle": "{login} · Wrapped {year}",
+                "userDescription": "Чем {login} занимался в чате в {year}.",
+                "channelTitle": "Чат {login} · Wrapped {year}",
+                "channelDescription": "Что происходило в чате {login} в {year}."
+            },
+            "landing": {
+                "kicker": "Susgee Wrapped",
+                "body": "Твой год в чате.",
+                "input": "Ник на Twitch",
+                "placeholder": "ник",
+                "go": "Погнали",
+                "modes": {
+                    "user": "Человек",
+                    "chat": "Канал"
+                },
+                "placeholderChat": "канал"
+            },
+            "queue": {
+                "done": "Wrapped создано"
+            },
+            "countdown": {
+                "days": "дн.",
+                "hours": "ч",
+                "minutes": "мин",
+                "seconds": "сек",
+                "body": "С {date}."
+            },
+            "wait": {
+                "queuedKicker": "Ты в очереди",
+                "runningKicker": "Твоя очередь",
+                "joining": "Секунду, ставим тебя в очередь…",
+                "next": "Ты следующий.",
+                "ahead": "Перед тобой ещё {formatted}.",
+                "eta": "Займёт примерно {time}",
+                "running": "Susgee перечитывает весь твой год.",
+                "lines": {
+                    "0": "Считаем сообщения. Их много.",
+                    "1": "Из уважения пропускаем твои сообщения в 3 часа ночи…",
+                    "2": "Считаем, сколько раз ты написал xD…",
+                    "3": "Ищем твой любимый эмоут…",
+                    "4": "Проверяем, в каком чате ты на самом деле живёшь…",
+                    "5": "Перебираем твои таймауты. Ох.",
+                    "6": "Проверяем, куда делись твои Botties…",
+                    "7": "Разбираем твои старые ники…",
+                    "8": "Просим у Rustlog твои логи. Rustlog не торопится.",
+                    "9": "Почти готово, честно."
+                }
+            },
+            "problem": {
+                "back": "Другой Wrapped",
+                "optedOut": {
+                    "title": "Тут пусто",
+                    "body": "Этот аккаунт не включил свой Wrapped. Если он твой, включи его в настройках в разделе «Конфиденциальность»."
+                },
+                "notFound": {
+                    "title": "Это кто?",
+                    "body": "Susgee не знает никого с таким ником. Может, опечатка?"
+                },
+                "failed": {
+                    "title": "Не получилось",
+                    "body": "Что-то пошло не так при подсчёте. Попробуй ещё раз через пару минут."
+                },
+                "queueFull": {
+                    "title": "Сейчас слишком много народу",
+                    "body": "Очередь заполнена. Загляни через пару минут."
+                },
+                "notJoined": {
+                    "title": "Susgee там нет",
+                    "body": "Wrapped для чатов есть только там, где сидит Susgee и где ему можно логировать."
+                }
+            },
+            "intro": {
+                "kicker": "Susgee Wrapped {year}",
+                "bot": "Секунду, {name}, собираю твои логи…",
+                "title": "Твой {year} в чате."
+            },
+            "messages": {
+                "kicker": "Давай сразу к делу.",
+                "body": "сообщений ты написал в {year}.",
+                "perDay": "В обычный день в чате их было {count}.",
+                "perMessage": "В среднем {count} слов на сообщение.",
+                "top": "Это больше, чем у {share}% людей в чате."
+            },
+            "calendar": {
+                "kicker": "Вот как часто ты появлялся.",
+                "body": "Ты что-то писал {days|plural(one|день, few|дня, many|дней, other|дня)}.",
+                "streak": "Самая длинная серия — дней подряд: {days}, с {from} по {to}.",
+                "break": "Самый длинный перерыв — дней: {days}. Не будем спрашивать.",
+                "breakOngoing": "Тишина с {date}, уже дней: {days}. Не будем спрашивать."
+            },
+            "busiest": {
+                "kicker": "А потом был тот самый день.",
+                "body": "Сообщений за один день: {count}.",
+                "wild": "Это в {times} раз больше, чем в обычный день. Что-то явно происходило.",
+                "calm": "У тебя всё было довольно спокойно.",
+                "normal": "обычный день"
+            },
+            "clock": {
+                "kicker": "Больше всего ты был активен в",
+                "night": "Посреди ночи. Сон переоценён.",
+                "morning": "Утром. Сначала чат, потом кофе.",
+                "day": "Посреди дня. Ты там ещё и работаешь параллельно?",
+                "evening": "Вечером, как нормальные люди.",
+                "late": "Прямо перед полуночью. Прайм-тайм для кринж-тейков.",
+                "nightShare": "{share}% твоих сообщений пришлись на время с полуночи до 6 утра."
+            },
+            "rhythm": {
+                "kicker": "А когда в году?",
+                "month": "— твой самый громкий месяц.",
+                "monthChannel": "— самый громкий месяц чата.",
+                "quiet": "Тише всего было в: {month}.",
+                "silentFrom": "С {month} — тишина.",
+                "empty": "{month} прошёл в полной тишине."
+            },
+            "channels": {
+                "kicker": "Вот где ты зависал.",
+                "home": "{share}% всего, что ты написал, ушло в {channel}.",
+                "total": "Всего чатов, где ты был: {count}",
+                "others": "{count} из них остаются анонимными (сообщений: {messages})"
+            },
+            "bestie": {
+                "kicker": "Человек, которого ты тегал чаще всех.",
+                "body": "Упомянут {count} раз. Рано или поздно это замечают."
+            },
+            "first": {
+                "kicker": "В самом начале.",
+                "title": "Твоё первое сообщение в {year}",
+                "reply": {
+                    "a": "Хорошее начало.",
+                    "c": "Ну, с Новым годом тогда."
+                },
+                "latest": "И последнее"
+            },
+            "emotes": {
+                "kicker": "Твой эмоут года.",
+                "count": "отправлен {count} раз",
+                "body": "Ни один другой эмоут ты не использовал чаще.",
+                "share": "{share}% твоих сообщений были с Twitch-эмоутом"
+            },
+            "words": {
+                "kicker": "Эти слова возвращались снова и снова.",
+                "body": "«{word}» — аж {count} раз."
+            },
+            "badge": {
+                "kicker": "Бейдж, который ты носил чаще всего.",
+                "body": "В {count} твоих сообщениях."
+            },
+            "names": {
+                "kicker": "Новый ник?",
+                "one": "В этом году ты сменил ник один раз.",
+                "many": "Сменил ник {count} раз. Ты вообще кто?",
+                "now": "сейчас"
+            },
+            "botties": {
+                "kicker": "Твой счёт в Botties.",
+                "up": "1 января у тебя было {start}. Сейчас на {change} больше.",
+                "down": "1 января у тебя было {start}. Сейчас на {change} меньше.",
+                "day": "{date}: {count} Botties",
+                "peak": "Максимум: {count} — {date}.",
+                "collects": "{count}× ?botties",
+                "dailies": "дейликов: {count}",
+                "treasures": "сундуков: {count}",
+                "prestige": "{count}× престиж",
+                "pal": "Ты дарил {login} что-то {count} раз, всего {amount} Botties.",
+                "fromZero": "1 января у тебя не было ни одного.",
+                "even": "Ровно столько же, сколько 1 января.",
+                "roundtrip": "С нуля до {peak} и обратно в ноль."
+            },
+            "commands": {
+                "kicker": "Ты и Susgee.",
+                "body": "команд ты отправил Susgee, разных — {distinct}."
+            },
+            "timeouts": {
+                "kicker": "Перейдём к таймаутам.",
+                "body": "таймаутов. Мы просто считаем, не осуждаем.",
+                "short": "таймаутов, в сумме меньше минуты. Почти не считается.",
+                "total": "тишины в сумме",
+                "average": "за таймаут",
+                "banLabel": "банов сверху"
+            },
+            "facts": {
+                "kicker": "Ещё немного цифр.",
+                "questions": "вопросов задано",
+                "caps": "сообщений капсом",
+                "laughs": "смешков (xD, lol, haha)",
+                "links": "ссылок отправлено",
+                "longest": "символов в твоём самом длинном сообщении"
+            },
+            "ranks": {
+                "kicker": "По сравнению со всеми остальными.",
+                "title": "Ты довольно высоко.",
+                "channel": "в {channel}",
+                "channelOf": "из {total} людей в чате",
+                "commands": "по командам Susgee",
+                "commandsOf": "из {total} человек",
+                "botties": "по Botties, с +{net}",
+                "bottiesOf": "из {total} игравших"
+            },
+            "persona": {
+                "kicker": "Если всё сложить, ты",
+                "types": {
+                    "owl": {
+                        "title": "Ночная сова",
+                        "body": "Чат спит, а ты нет."
+                    },
+                    "bird": {
+                        "title": "Ранняя пташка",
+                        "body": "Ты в чате раньше, чем большинство проснулось."
+                    },
+                    "regular": {
+                        "title": "Завсегдатай",
+                        "body": "Почти каждый день тут. Без тебя чат был бы не тот."
+                    },
+                    "local": {
+                        "title": "Верный",
+                        "body": "Один чат — и этого достаточно."
+                    },
+                    "nomad": {
+                        "title": "Вечно в пути",
+                        "body": "Сегодня здесь, завтра там. Ты знаешь всех."
+                    },
+                    "spammer": {
+                        "title": "Фанат эмоутов",
+                        "body": "Слова для тебя необязательны."
+                    },
+                    "poet": {
+                        "title": "Есть что сказать",
+                        "body": "Твои сообщения длиннее почти чем у всех."
+                    },
+                    "gambler": {
+                        "title": "Олл-ин",
+                        "body": "Botties у тебя надолго не задерживаются."
+                    },
+                    "weekend": {
+                        "title": "Человек выходных",
+                        "body": "В будни тихо, в субботу не остановить."
+                    },
+                    "lurker": {
+                        "title": "Тихий наблюдатель",
+                        "body": "Много читал, мало писал."
+                    }
+                }
+            },
+            "summary": {
+                "kicker": "Wrapped {year}",
+                "messages": "Сообщения",
+                "days": "Дней в чате",
+                "channel": "Любимый чат",
+                "hour": "Любимое время",
+                "emote": "Любимый эмоут",
+                "type": "Тип",
+                "copy": "Скопировать ссылку",
+                "copied": "Скопировано",
+                "image": "Сохранить картинку",
+                "again": "Посмотреть снова"
+            },
+            "card": {
+                "messages": "сообщений в чате в {year}",
+                "teaser": "Каким был твой {year} в чате?",
+                "channelMessages": "сообщений в этом чате в {year}"
+            },
+            "chart": {
+                "day": "{date}: {count|plural(one|сообщение, few|сообщения, many|сообщений, other|сообщения)}",
+                "hour": "{hour}:00: {count|plural(one|сообщение, few|сообщения, many|сообщений, other|сообщения)}",
+                "average": "среднее за месяц"
+            },
+            "gamba": {
+                "kicker": "Теперь про гэмбу.",
+                "body": "Ставок: {count}.",
+                "lucky": "Монетка тебя любила.",
+                "unlucky": "Монетка тебя не любила.",
+                "fair": "Примерно пятьдесят на пятьдесят, как и положено.",
+                "wins": "выиграно",
+                "losses": "проиграно",
+                "biggestWin": "крупнейший выигрыш",
+                "biggestLoss": "крупнейший проигрыш",
+                "winStreak": "побед подряд",
+                "lossStreak": "поражений подряд",
+                "wagered": "Botties поставлено всего",
+                "allIns": "Олл-ин {count} раз, сработало {wins} раз"
+            },
+            "channel": {
+                "intro": {
+                    "kicker": "Susgee Wrapped {year}",
+                    "title": "Год в чате {name}."
+                },
+                "messages": {
+                    "kicker": "Вот сколько тут написали.",
+                    "body": "сообщений от разных людей: {count}.",
+                    "broadcaster": "Из них {count} написал {name}."
+                },
+                "days": {
+                    "kicker": "Самый громкий день —",
+                    "busiest": "Сообщений за один день: {count}.",
+                    "crowded": "Больше всего людей пришло {date} — {count}.",
+                    "active": "Кто-то что-то писал {count|plural(one|день, few|дня, many|дней, other|дня)}."
+                },
+                "clock": {
+                    "kicker": "Больше всего в чате движа в",
+                    "weekday": "А больше всего — в {weekday}."
+                },
+                "chatters": {
+                    "kicker": "Самые громкие люди в чате.",
+                    "title": "{name} на первом месте, сообщений: {count}."
+                },
+                "regulars": {
+                    "kicker": "Эти люди были всегда.",
+                    "title": "{name} заходил {days} из {total} дней.",
+                    "days": "дней: {count}"
+                },
+                "emotes": {
+                    "kicker": "Эмоут чата.",
+                    "share": "{share}% сообщений были с Twitch-эмоутом"
+                },
+                "cleanup": {
+                    "kicker": "Таймауты тоже были.",
+                    "body": "Примерно {hours} ч тишины в сумме.",
+                    "mods": "Самые занятые моды",
+                    "bans": "Плюс банов: {count}."
+                },
+                "support": {
+                    "kicker": "Спасибо всем, кто поддерживал.",
+                    "subs": "сабов и ресабов",
+                    "gifts": "подаренных сабов",
+                    "raids": "рейдов",
+                    "bits": "битов",
+                    "bomb": "подарил {count} сабов разом",
+                    "raid": "зашёл с {count} людьми"
+                },
+                "susgee": {
+                    "kicker": "Susgee тут тоже был занят.",
+                    "body": "команд от {count|plural(one|человека, few|человек, many|человек, other|человека)}."
+                },
+                "botties": {
+                    "kicker": "Чат гэмблил.",
+                    "up": "Ставок: {bets}, игроков: {players}. В итоге чат в плюсе.",
+                    "down": "Ставок: {bets}, игроков: {players}. В итоге всё ушло.",
+                    "gambler": "ставил {count} раз",
+                    "winner": "выиграл {count} Botties",
+                    "loser": "проиграл {count} Botties",
+                    "lucky": "выиграл {count} одной ставкой"
+                },
+                "first": {
+                    "kicker": "Первое сообщение года.",
+                    "title": "Написал {name}"
+                },
+                "summary": {
+                    "kicker": "Chat Wrapped {year}",
+                    "messages": "Сообщения",
+                    "chatters": "Людей в чате",
+                    "loudest": "Самый громкий"
+                }
+            },
+            "bot": {
+                "intro": {
+                    "kicker": "Susgee Wrapped {year}",
+                    "title": "Вот мой {year}."
+                },
+                "commands": {
+                    "kicker": "Меня много звали.",
+                    "body": "команд от {users} людей в {channels} чатах.",
+                    "busiest": "Мой самый загруженный день — {date}, {count} команд за день.",
+                    "months": "— мой самый загруженный месяц."
+                },
+                "top": {
+                    "kicker": "Моя самая популярная команда.",
+                    "body": "Вызвана {count} раз от {users|plural(one|человека, few|человек, many|человек, other|человека)}."
+                },
+                "people": {
+                    "kicker": "Никто не звал меня чаще, чем",
+                    "count": "команд: {count}",
+                    "body": "Спасибо, {name}. Наверное."
+                },
+                "channels": {
+                    "body": "{added} из них добавились в {year}.",
+                    "homes": "Где меня использовали больше всего"
+                },
+                "clock": {
+                    "night": "Посреди ночи. Я всё равно не сплю.",
+                    "day": "И так каждый божий день."
+                },
+                "botties": {
+                    "kicker": "Botties — казино у меня в подвале.",
+                    "body": "Ставки от {players} людей, всего {wagered} Botties.",
+                    "up": "В итоге у вас стало на {count} больше.",
+                    "down": "В итоге у вас стало на {count} меньше.",
+                    "gambler": "ставил {count} раз, больше всех",
+                    "richest": "выиграл {count} в сумме",
+                    "poorest": "проиграл {count} в сумме",
+                    "lucky": "выиграл {count} одной ставкой"
+                },
+                "misc": {
+                    "kicker": "Что я ещё делал.",
+                    "messages": "сообщений написал сам",
+                    "reminders": "напоминаний поставлено",
+                    "names": "смен ника замечено",
+                    "collects": "раз раздал ?botties",
+                    "wrappeds": "Wrapped посчитано, может, и твой тоже"
+                },
+                "summary": {
+                    "commands": "Команды",
+                    "users": "Люди",
+                    "channels": "Чаты",
+                    "top": "Любимая команда"
                 }
             }
         }
@@ -3405,5 +4861,360 @@
     "autopresence": {
         "disabled": "susgeeOK авто-присутствие выключено",
         "enabled": "susgeeOK авто-присутствие включено"
+    },
+    "flags": {
+        "invalid": "{flag}: \"{value}\" — недопустимое значение, ожидается {type}",
+        "types": {
+            "string": "текст",
+            "number": "число",
+            "boolean": "true или false",
+            "channel": "название канала",
+            "users": "список ников через запятую",
+            "platform": "7tv, bttv, ffz или jiltv",
+            "source": "платформа или название канала"
+        }
+    },
+    "stream": {
+        "title": {
+            "current": "текущее название: {title}",
+            "done": "susgeeOK название изменено: {title}"
+        },
+        "game": {
+            "current": "текущая категория: {game}",
+            "done": "susgeeOK категория изменена: {game}"
+        },
+        "errors": {
+            "noToken": "susgeeDank {channel} должен один раз войти на susgee.dev, чтобы я мог менять название и категорию",
+            "failed": "susgeeDank Twitch отклонил изменение",
+            "empty": "susgeeDank дай мне название или категорию",
+            "tooLong": "susgeeDank название может быть не длиннее {max} символов",
+            "notFound": "susgeeDank категория по запросу {query} не найдена"
+        }
+    },
+    "timers": {
+        "empty": "susgeeDank в этом канале нет таймеров",
+        "list": "таймеры: {timers} susgeePoint {link}",
+        "added": "susgeeOK таймер {name} создан: каждые {minutes} мин, если в чате было минимум {lines} сообщений",
+        "edited": "susgeeOK таймер {name} изменён",
+        "enabled": "susgeeOK таймер {name} включён",
+        "disabled": "susgeeOK таймер {name} выключен",
+        "removed": "susgeeOK таймер {name} удалён",
+        "messages": "сообщений: {count}",
+        "errors": {
+            "exists": "susgeeDank таймер {name} уже существует",
+            "tooMany": "susgeeDank в канале может быть максимум {max} таймеров",
+            "notFound": "susgeeDank таймера {name} нет",
+            "inactive": "susgeeDank бот сейчас не активен в этом канале",
+            "failed": "susgeeDank не удалось отправить сообщение",
+            "name": {
+                "invalid": "susgeeDank имя может содержать только буквы, цифры, - и _ (максимум {max} символов)"
+            },
+            "messages": {
+                "empty": "susgeeDank укажи хотя бы одно сообщение",
+                "tooMany": "susgeeDank у таймера может быть максимум {max} сообщений",
+                "tooLong": "susgeeDank сообщение может быть не длиннее {max} символов",
+                "reserved": "susgeeDank сообщение не может начинаться с зарезервированного символа"
+            },
+            "minutes": {
+                "invalid": "susgeeDank интервал должен быть от {min} до {max} минут"
+            },
+            "lines": {
+                "invalid": "susgeeDank минимум сообщений должен быть от 0 до {max}"
+            },
+            "liveState": {
+                "invalid": "susgeeDank live должен быть always, online или offline"
+            },
+            "enabled": {
+                "invalid": "susgeeDank enabled должен быть true или false"
+            }
+        }
+    },
+    "giveaways": {
+        "started": "Розыгрыш начался! Напиши {keyword} в чат, чтобы участвовать. Победителей: {winners}.",
+        "startedTimed": "Розыгрыш начался! Напиши {keyword} в чат, чтобы участвовать. У тебя {duration}, победителей: {winners}.",
+        "closed": "Приём на {keyword} закрыт, участников: {count}. Скоро розыгрыш!",
+        "noEntries": "Не осталось подходящих участников для розыгрыша.",
+        "winner": "{users} выиграл розыгрыш! (участников: {count})",
+        "winners": "Победители: {users}! (участников: {count})",
+        "claimHint": "Напиши что-нибудь в чат в течение {seconds} сек, иначе выберем нового победителя.",
+        "claimed": "{user} забрал приз susgeeOK",
+        "expired": "{user} не объявился, разыгрываем заново.",
+        "ended": "Розыгрыш {keyword} завершён.",
+        "cancelled": "Розыгрыш {keyword} отменён.",
+        "conditions": {
+            "subOnly": "только сабы",
+            "follow": "только фолловеры",
+            "followage": "фолловит минимум {age}",
+            "accountage": "аккаунт старше {age}",
+            "luck": "больше билетов для {luck}"
+        },
+        "info": {
+            "none": "Розыгрыша сейчас нет. Его можно запустить и в дашборде: {link}",
+            "open": "Розыгрыш {keyword}: открыт, участников: {count}, осталось {remaining}",
+            "closed": "Розыгрыш {keyword}: закрыт, участников: {count}, победители: {winners}"
+        },
+        "errors": {
+            "keyword": {
+                "invalid": "Ключевое слово должно быть одним словом длиной до {max} символов."
+            },
+            "duration": {
+                "invalid": "Длительность должна быть от {min} секунд до {max} часов, напр. 5m или 1h."
+            },
+            "claim": {
+                "invalid": "Время на получение должно быть от {min} до {max} секунд."
+            },
+            "followage": {
+                "invalid": "Неверный срок фоллова, напр. 7d. При 0 участникам нужно просто фолловить."
+            },
+            "accountage": {
+                "invalid": "Неверный возраст аккаунта, напр. 30d."
+            },
+            "winners": {
+                "invalid": "Победителей должно быть от 1 до {max}."
+            },
+            "luck": {
+                "invalid": "Билетов на роль: от 1 до {max}."
+            },
+            "action": {
+                "invalid": "Неизвестное действие."
+            },
+            "running": "Розыгрыш уже идёт ({keyword}). Сначала закрой или заверши его.",
+            "none": "Розыгрыша сейчас нет.",
+            "notOpen": "Приём участников уже закрыт.",
+            "noEntries": "Нет участников для розыгрыша.",
+            "noWinner": "Такого победителя нет.",
+            "busy": "Идёт розыгрыш, подожди немного."
+        }
+    },
+    "moderation": {
+        "inactive": "Это работает, только когда Susgeebot — мод в этом канале.",
+        "permit": {
+            "done": "{user} может постить ссылки и прочее {seconds} сек."
+        },
+        "immune": {
+            "added": "{user} теперь освобождён от модерации.",
+            "removed": "{user} снова модерируется.",
+            "list": "Освобождены: {users}",
+            "none": "Никто не освобождён."
+        },
+        "escalation": {
+            "reset": "Эскалация сброшена для {user} (правил: {count})."
+        },
+        "nuke": {
+            "done": "Nuke #{id}: пользователей: {users}, сообщений: {messages}.",
+            "running": "Nuke #{id}: пользователей: {users}, сообщений: {messages}. Работает ещё {repeat} сек, останови через clearnuke.",
+            "undone": "Nuke #{id} отменён: освобождено {lifted} из {users} пользователей.",
+            "cleared": "Остановлено: {ids}",
+            "noneRunning": "Сейчас нет активного nuke.",
+            "lookback": "Можно смотреть назад максимум на {max} сек.",
+            "repeat": "-r может работать максимум {max} сек."
+        },
+        "errors": {
+            "phrase": {
+                "type": "Неизвестный тип фразы.",
+                "invalid": "Фраза пустая или слишком длинная.",
+                "regex": "Некорректный regex."
+            },
+            "nuke": {
+                "notFound": "Nuke #{id} не существует или старше 24 часов.",
+                "deleteOnly": "Nuke #{id} только удалял сообщения, это не отменить."
+            }
+        },
+        "test": {
+            "disabled": "Модерация выключена",
+            "obvious": "похоже на спам-бота"
+        },
+        "tiers": {
+            "viewer": "Зритель",
+            "sub": "Саб",
+            "vip": "VIP",
+            "mod": "Мод"
+        },
+        "actions": {
+            "none": "ничего",
+            "delete": "удалить",
+            "timeout": "таймаут",
+            "ban": "бан",
+            "warn": "предупреждение"
+        },
+        "filters": {
+            "caps": "Капс",
+            "symbols": "Символы",
+            "links": "Ссылки",
+            "repetition": "Повторы",
+            "mentions": "Массовые упоминания",
+            "ascii": "ASCII-арт",
+            "zalgo": "Zalgo",
+            "longwords": "Длинные слова",
+            "length": "Длинные сообщения",
+            "copypasta": "Копипаста",
+            "selfpromo": "Самопиар"
+        },
+        "reasons": {
+            "caps": "Слишком много заглавных букв",
+            "symbols": "Слишком много символов",
+            "links": "Ссылки здесь запрещены",
+            "repetition": "Слишком много повторов",
+            "mentions": "Слишком много упоминаний",
+            "ascii": "ASCII-арт",
+            "zalgo": "Zalgo-текст",
+            "longwords": "Слишком длинные слова",
+            "length": "Слишком длинное сообщение",
+            "copypasta": "Одно и то же сообщение слишком часто",
+            "selfpromo": "Самопиар",
+            "phrase": "Запрещённая фраза",
+            "keyword": "Ключевое слово",
+            "nuke": "Nuke",
+            "protection": "Защита от ботов",
+            "automod": "AutoMod",
+            "obvious": "Спам-бот",
+            "score": "Подозрение на спам-бота ({total} очк.: {points})",
+            "follow": "Фоллоу-бот"
+        },
+        "points": {
+            "young": "новый аккаунт",
+            "noFollow": "не фолловит",
+            "first": "первое сообщение",
+            "avatar": "стандартная аватарка",
+            "bio": "нет био",
+            "color": "нет цвета в чате",
+            "name": "сгенерированный ник"
+        }
+    },
+    "modstats": {
+        "summary": "{user}: {total|plural(one|мод-действие, few|мод-действия, many|мод-действий, other|мод-действия)} за последние {days} дн.: {bans|plural(one|бан, few|бана, many|банов, other|бана)}, {timeouts|plural(one|таймаут, few|таймаута, many|таймаутов, other|таймаута)}, {deletes|plural(one|удалённое сообщение, few|удалённых сообщения, many|удалённых сообщений, other|удалённого сообщения)}, {warns|plural(one|предупреждение, few|предупреждения, many|предупреждений, other|предупреждения)}",
+        "none": "{user} не делал мод-действий за последние {days} дн."
+    },
+    "emoteEditor": {
+        "added": "susgeeOK ({platform}) Добавлен эмоут {emote}",
+        "addedMany": "susgeeOK ({platform}) Добавлены: {emotes}",
+        "nothingAdded": "susgeeDank ({platform}) Ничего не добавлено",
+        "removed": "susgeeOK ({platform}) Удалён эмоут {emote}",
+        "removedMany": "susgeeOK ({platform}) Удалены: {emotes}",
+        "renamed": "susgeeOK ({platform}) {oldName} переименован в {newName}",
+        "replaced": "susgeeOK ({platform}) {oldEmote} заменён на {newEmote}",
+        "replacedAs": "susgeeOK ({platform}) {oldEmote} заменён на {newEmote} как {name}",
+        "replaceFailed": "susgeeDank ({platform}) Не удалось добавить {emote}, {old} возвращён: {reason}",
+        "slots": "({count|number}/{capacity|number})",
+        "exists": "susgeeDank ({platform}) {emote} уже есть",
+        "existsAs": "susgeeDank ({platform}) {emote} уже есть как {name}",
+        "nameTaken": "susgeeDank ({platform}) Имя {name} уже занято",
+        "full": "susgeeDank ({platform}) Набор эмоутов полный ({count|number}/{capacity|number})",
+        "private": "susgeeDank ({platform}) {emote} приватный, его нельзя добавить",
+        "notInSet": "susgeeDank ({platform}) {emote} нет в этом канале",
+        "noneFound": "susgeeDank ({platform}) Ничего из этого нет в канале: {emotes}",
+        "sameName": "susgeeDank ({platform}) у {emote} уже это имя",
+        "renameUnsupported": "susgeeDank ({platform}) не умеет переименовывать эмоуты",
+        "whoAdded": "susgeeNoted ({platform}) эмоут {emote} добавил {actor|antiPing} {delta|time} назад",
+        "whoAddedUnknown": "susgeeDank ({platform}) {emote} добавлен не через Susgeebot, ({platform}) не показывает кем",
+        "botNotEditor": "susgeeDank Susgeebot не редактор ({platform}) в этом канале. Добавь меня тут: {url}",
+        "comingSoon": "susgeeDank ({platform}) скоро будет, пока работают только {available}",
+        "asSingle": "susgeeDank as: работает только с одним эмоутом",
+        "lists": {
+            "notFound": "Не найдены: {emotes}",
+            "notInSet": "Нет в наборе: {emotes}",
+            "exists": "Уже есть: {emotes}",
+            "taken": "Имя занято: {emotes}",
+            "private": "Приватные: {emotes}",
+            "full": "Нет места: {emotes}",
+            "failed": "Ошибка: {emotes}",
+            "undoRemoved": "Удалены: {emotes}",
+            "undoAdded": "Возвращены: {emotes}",
+            "undoRenamed": "Имя возвращено: {emotes}",
+            "undoSkipped": "Невозможно: {emotes}"
+        },
+        "noRights": "У тебя нет прав редактора ({platform}) в этом канале. @{streamer} может добавить тебя командой {prefix}7tveditor {user} susgeeOK",
+        "notConnected": "susgeeDank ({platform}) не подключён в этом канале. Стример может сделать это в дашборде: {url}",
+        "inAdminOnly": "susgeeDank in: только для админов",
+        "noSource": "susgeeDank ({platform}) у канала {channel|antiPing} нет набора эмоутов",
+        "notInSource": "susgeeDank ({platform}) {emote} нет в наборе {channel|antiPing}",
+        "undo": {
+            "ownOnly": "susgeeDank Отменять можно только свои действия",
+            "nothing": "susgeeDank Нечего отменять за последние {hours} ч",
+            "failed": "susgeeDank ({platform}) Это действие уже нельзя отменить",
+            "done": "susgeeOK ({platform}) Отменено"
+        }
+    },
+    "jiltv": {
+        "error": {
+            "notFound": "susgeeDank (JilTV) Эмоут {emote} не найден",
+            "forbidden": "susgeeDank Подключённый аккаунт (JilTV) не может ничего менять в этом наборе",
+            "rateLimit": "susgeeDank лимит запросов (JilTV) исчерпан, попробуй чуть позже",
+            "invalidName": "susgeeDank (JilTV) не разрешает такое имя",
+            "notConnected": "susgeeDank (JilTV) больше не подключён в этом канале, стример может переподключить его в дашборде",
+            "noSet": "susgeeDank У этого канала нет активного набора эмоутов на (JilTV)",
+            "api": "susgeeDank у (JilTV) ошибка, попробуй чуть позже"
+        }
+    },
+    "cosmetics": {
+        "kind": {
+            "paint": "paint",
+            "badge": "бейдж",
+            "decoration": "декорация",
+            "font": "шрифт"
+        },
+        "count": {
+            "paint": "{count|plural(one|paint, few|paint, many|paint, other|paint)}",
+            "badge": "{count|plural(one|бейдж, few|бейджа, many|бейджей, other|бейджа)}",
+            "decoration": "{count|plural(one|декорация, few|декорации, many|декораций, other|декорации)}",
+            "font": "{count|plural(one|шрифт, few|шрифта, many|шрифтов, other|шрифта)}"
+        },
+        "rarities": {
+            "COMMON": "Обычный",
+            "UNCOMMON": "Необычный",
+            "RARE": "Редкий",
+            "EPIC": "Эпический",
+            "LEGENDARY": "Легендарный",
+            "MYTHIC": "Мифический"
+        },
+        "name": "{kind|include}: {name}",
+        "rarity": "редкость: {rarity|include}",
+        "owned": "{owned|plural(one|владелец, few|владельца, many|владельцев, other|владельца)} ({percent|number}%)",
+        "rank": "#{rank} по числу владельцев",
+        "active": "{active|plural(one|пользователь носит, few|пользователя носят, many|пользователей носят, other|пользователя носят)}",
+        "exclusive": "эксклюзив",
+        "tradeLocked": "нельзя обменять",
+        "tenure": "за {months|plural(one|месяц, few|месяца, many|месяцев, other|месяца)} поддержки",
+        "designers": "автор: {designers}",
+        "none": "нет активных: {kind|include}",
+        "notFound": "susgeeDank {kind|include} или пользователь не найден",
+        "inventory": {
+            "empty": "нет косметики",
+            "rarest": "самое редкое: {kind|include} \"{name}\" ({owned|plural(one|владелец, few|владельца, many|владельцев, other|владельца)})"
+        },
+        "rarest": {
+            "text": "Топ-10 самой редкой косметики (JilTV) susgeePoint {leaderboard}",
+            "entry": "{kind|include} \"{name}\": {owned|number}",
+            "none": "(JilTV) пока нет косметики с владельцами"
+        },
+        "rewards": {
+            "text": "{platform} текущие награды susgeePoint {rewards}",
+            "entry": "{kind|include} \"{name}\" (до {date|date})",
+            "none": "сейчас нет доступных наград"
+        },
+        "stats": {
+            "users": "{count|plural(one|пользователь, few|пользователя, many|пользователей, other|пользователя)}",
+            "emotes": "{count|plural(one|эмоут, few|эмоута, many|эмоутов, other|эмоута)}",
+            "channels": "{count|plural(one|канал, few|канала, many|каналов, other|канала)}"
+        },
+        "sub": {
+            "since": "поддерживает {months|plural(one|месяц, few|месяца, many|месяцев, other|месяца)}",
+            "past": "раньше поддерживал {months|plural(one|месяц, few|месяца, many|месяцев, other|месяца)}",
+            "never": "никогда не поддерживал (JilTV)",
+            "gifted": "подарено"
+        },
+        "user": {
+            "owned": "владеет {count|plural(one|предметом косметики, few|предметами косметики, many|предметами косметики, other|предмета косметики)}",
+            "personalSet": "личный набор: {count|number} / {capacity|number}",
+            "followers": "{count|plural(one|фолловер, few|фолловера, many|фолловеров, other|фолловера)}"
+        },
+        "twitch": {
+            "held": "в инвентаре у {held|number} из {checked|number} проверенных пользователей",
+            "worn": "носят в чате: {worn|plural(one|пользователь, few|пользователя, many|пользователей, other|пользователя)}",
+            "active": "{active|number} активных за последние {days} дн.",
+            "seen": "замечен с {count|plural(one|бейджем, few|бейджами, many|бейджами, other|бейджа)}",
+            "recent": "последние: {badges}",
+            "unseen": "пока не замечен с бейджем"
+        }
     }
 }
