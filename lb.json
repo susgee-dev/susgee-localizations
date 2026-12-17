@@ -838,7 +838,14 @@
         "other": "ech erënneren {user|antiPing}",
         "pastDate": "susgeeDank du kanns keng reminder fir d'vergaangenheet setzen",
         "self": "ech erënneren dech",
-        "tooFarAway": "susgeeDank du kanns kee reminder méi wäit wéi 2 joer an der zukunft maachen"
+        "tooFarAway": "susgeeDank du kanns kee reminder méi wäit wéi 2 joer an der zukunft maachen",
+        "unrecognized": "susgeeDank zäit net erkannt, z.B. 10m, an 2h, um 18:00, muer 9:00, Freideg um 18:00 oder den 24.12. 18:00",
+        "tooSoon": "susgeeDank reminder mussen op d'mannst 15 sekonnen an der zukunft leien",
+        "afterNeedsTime": "susgeeDank -after brauch eng zäit, z.B. -after an 2h",
+        "tooManyUsers": "susgeeDank héchstens {max} notzer pro reminder",
+        "noneValid": "susgeeDank kee gëltege notzer: {users}",
+        "skipped": "(iwwersprongen: {users})",
+        "others": "ech erënneren {users}"
     },
     "reminder": {
         "tooLong": "@{receiver} deng reminder sinn ze laang fir de chat susgeePoint {paste}",
@@ -1603,10 +1610,13 @@
             "description": "mécht e regex fir chatterino"
         },
         "remind": {
-            "usage": "<notzer> <text> (in 6 days 49 minutes) oder (on 14.02.2023 15:38)",
+            "usage": "<notzer>(,<notzer>…) <text> (10m | an 2h30m | um 18:00 | muer 9:00 | Freideg um 18:00 | den 24.12. 18:00)",
             "description": "mécht e reminder fir en notzer oder dech selwer. reminder kënnen och op eng zäit gesat ginn",
             "usages": {
-                "me": "<text> (in 49 minutes 15 seconds) oder (on 14.02.2023 15:38)"
+                "me": "<text> (10m | an 2h30m | um 18:00 | muer 9:00 | Freideg um 18:00 | den 24.12. 18:00)"
+            },
+            "flags": {
+                "after": "erënnert eréischt beim nächste schreiwen no der zäit"
             }
         },
         "say": {

@@ -838,7 +838,14 @@
         "other": "le recordaré a {user|antiPing}",
         "pastDate": "susgeeDank no puedes poner recordatorios en el pasado",
         "self": "te lo recordaré",
-        "tooFarAway": "susgeeDank no puedes crear un recordatorio a más de 2 años en el futuro"
+        "tooFarAway": "susgeeDank no puedes crear un recordatorio a más de 2 años en el futuro",
+        "unrecognized": "susgeeDank no entendí la hora, prueba 10m, en 2h, a las 18:00, mañana 9:00, el viernes 18:00 o el 24.12. 18:00",
+        "tooSoon": "susgeeDank los recordatorios deben ser al menos 15 segundos en el futuro",
+        "afterNeedsTime": "susgeeDank -after necesita una hora, p. ej. -after en 2h",
+        "tooManyUsers": "susgeeDank como máximo {max} usuarios por recordatorio",
+        "noneValid": "susgeeDank ningún usuario válido: {users}",
+        "skipped": "(omitidos: {users})",
+        "others": "recordaré a {users}"
     },
     "reminder": {
         "tooLong": "@{receiver} tus recordatorios son demasiado largos para el chat susgeePoint {paste}",
@@ -1603,10 +1610,13 @@
             "description": "crea una regex para chatterino"
         },
         "remind": {
-            "usage": "<usuario> <texto> (in 6 days 49 minutes) o (on 14.02.2023 15:38)",
+            "usage": "<usuario>(,<usuario>…) <texto> (10m | en 2h30m | a las 18:00 | mañana 9:00 | el viernes 18:00 | el 24.12. 18:00)",
             "description": "crea un recordatorio para un usuario o para ti. los recordatorios también se pueden poner para una hora dada",
             "usages": {
-                "me": "<texto> (in 49 minutes 15 seconds) o (on 14.02.2023 15:38)"
+                "me": "<texto> (10m | en 2h30m | a las 18:00 | mañana 9:00 | el viernes 18:00 | el 24.12. 18:00)"
+            },
+            "flags": {
+                "after": "solo recuerda con el siguiente mensaje después de la hora"
             }
         },
         "say": {
