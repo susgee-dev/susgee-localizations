@@ -58,7 +58,7 @@
             "state": "{type|include} is currently {state|include}"
         },
         "names": {
-            "7tv": "(7TV) emote updates",
+            "emotes": "emote updates",
             "banMsg": "ban updates",
             "command": "command {command}",
             "updateMsg": "title/category updates"
@@ -196,7 +196,8 @@
             "actor": "editor {actor|antiPing}",
             "emote": {
                 "added": "added emote {emote}",
-                "removed": "removed emote {emote}"
+                "removed": "removed emote {emote}",
+                "many": "changed {count} emotes"
             },
             "emoteSet": {
                 "changed": "changed active emote-set from {old} to {new}",
@@ -2790,7 +2791,7 @@
             "live": "Live & offline",
             "title": "Title & category changes",
             "bans": "Bans & timeouts",
-            "emotes": "7TV emote changes",
+            "emotes": "emote changes",
             "subgift": "Subgifts",
             "affiliate": "Affiliate status",
             "7tv": "7TV cosmetics & global emotes",
@@ -3893,7 +3894,7 @@
             "description": "How to get notified when something happens on Twitch or 7TV.",
             "howItWorks": {
                 "title": "How it works",
-                "lead": "We can post in your chat when a streamer goes live, when someone changes their 7TV emotes, or when Twitch publishes something new.",
+                "lead": "We can post in your chat when a streamer goes live, when someone changes their emotes, or when Twitch publishes something new.",
                 "body": "<data>?notify</data> and <data>?unnotify</data> set up a notification for the whole channel, <data>?pingme</data> only for you, and <data>?notifications</data> shows what is currently set."
             },
             "list": {
@@ -3942,7 +3943,7 @@
                     "live": "A streamer goes live, and goes offline again.",
                     "title": "A streamer changes their title or their category.",
                     "bans": "Someone gets permanently banned in the channel you are watching.",
-                    "emotes": "A streamer adds, removes or renames emotes in their 7TV set.",
+                    "emotes": "A streamer adds, removes or renames emotes in their 7TV, BTTV, FFZ or JilTV set.",
                     "subgift": "You receive a subgift, anywhere on Twitch.",
                     "affiliate": "A channel becomes a Twitch affiliate.",
                     "7tv": "7TV changes its global emotes, paints or badges.",
