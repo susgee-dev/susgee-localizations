@@ -1017,10 +1017,10 @@
         },
         "7tvEditor": {
             "usage": "<user>",
-            "description": "setzt en editor fir (7TV) emotes dobäi"
+            "description": "setzt en editor fir emotes dobäi"
         },
         "7tvEditorList": {
-            "description": "weist notzer mat (7TV) bot-editor-rechter"
+            "description": "weist notzer mat bot-editor-rechter fir emotes"
         },
         "7tvMsg": {
             "usage": "<channel>",
@@ -1035,7 +1035,7 @@
             "description": "sicht no engem notzer op 7TV"
         },
         "7tvlog": {
-            "description": "weist déi lëscht 7TV emote-ännerungen am kanal"
+            "description": "weist déi lëscht emote-ännerungen am kanal"
         },
         "8ball": {
             "usage": "<message>",

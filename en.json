@@ -1074,10 +1074,10 @@
         },
         "7tvEditor": {
             "usage": "<user>",
-            "description": "adds an editor for (7TV) emotes"
+            "description": "adds an editor for emotes"
         },
         "7tvEditorList": {
-            "description": "shows users with (7TV) bot editor permissions"
+            "description": "shows users with bot editor permissions for emotes"
         },
         "7tvMsg": {
             "usage": "<channel>",
@@ -1092,7 +1092,7 @@
             "description": "searches for a user on 7TV"
         },
         "7tvlog": {
-            "description": "shows recent 7TV emote changes in the channel"
+            "description": "shows recent emote changes in the channel"
         },
         "8ball": {
             "usage": "<message>",
