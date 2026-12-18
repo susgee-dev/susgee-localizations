@@ -696,7 +696,9 @@
         "noEntries": "susgeeDank you have no pending reminder",
         "message": "message triggered reminder: \n{reminder}",
         "timed": "time triggered reminder: \n{reminder}",
-        "timedMessage": "timed message triggered: \n{reminder}"
+        "timedMessage": "timed message triggered: \n{reminder}",
+        "date": "remind date: {date}",
+        "channel": "channel {channel}"
     },
     "nameChanges": {
         "noEntries": "user {user|antiPing} has never changed their username",

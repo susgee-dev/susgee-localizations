@@ -696,7 +696,9 @@
         "noEntries": "susgeeDank Du hast keine offenen Reminder",
         "message": "Nachrichten-Reminder: \n{reminder}",
         "timed": "Zeit-Reminder: \n{reminder}",
-        "timedMessage": "Zeitgesteuerte Nachricht: \n{reminder}"
+        "timedMessage": "Zeitgesteuerte Nachricht: \n{reminder}",
+        "date": "Remind-Datum: {date}",
+        "channel": "Channel {channel}"
     },
     "nameChanges": {
         "noEntries": "User {user|antiPing} hat den Namen noch nicht geändert",

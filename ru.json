@@ -696,7 +696,9 @@
         "noEntries": "susgeeDank у тебя нет активных напоминаний",
         "message": "напоминание по сообщению: \n{reminder}",
         "timed": "напоминание по времени: \n{reminder}",
-        "timedMessage": "сработало по времени: \n{reminder}"
+        "timedMessage": "сработало по времени: \n{reminder}",
+        "date": "дата напоминания: {date}",
+        "channel": "канал {channel}"
     },
     "nameChanges": {
         "noEntries": "пользователь {user|antiPing} никогда не менял ник",

@@ -696,7 +696,9 @@
         "noEntries": "susgeeDank du hues keng oppe reminder",
         "message": "noriicht-reminder: \n{reminder}",
         "timed": "zäit-reminder: \n{reminder}",
-        "timedMessage": "zäitgesteiert noriicht: \n{reminder}"
+        "timedMessage": "zäitgesteiert noriicht: \n{reminder}",
+        "date": "remind-datum: {date}",
+        "channel": "kanal {channel}"
     },
     "nameChanges": {
         "noEntries": "notzer {user|antiPing} huet säin numm nach ni geännert",

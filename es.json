@@ -696,7 +696,9 @@
         "noEntries": "susgeeDank no tienes ningún recordatorio pendiente",
         "message": "recordatorio disparado por mensaje: \n{reminder}",
         "timed": "recordatorio disparado por tiempo: \n{reminder}",
-        "timedMessage": "mensaje programado disparado: \n{reminder}"
+        "timedMessage": "mensaje programado disparado: \n{reminder}",
+        "date": "fecha del recordatorio: {date}",
+        "channel": "canal {channel}"
     },
     "nameChanges": {
         "noEntries": "el usuario {user|antiPing} nunca ha cambiado su nombre",
