@@ -473,7 +473,8 @@
             "live": "{channel} ass grad live",
             "unknown": "onbekannt",
             "notFollowing": "{user} follegt {channel} net",
-            "noPermission": "(nëmme mods)"
+            "noPermission": "(nëmme mods)",
+            "noSubscriptions": "(streamer muss sech op susgee.dev aloggen)"
         }
     },
     "deleteSuggest": {
@@ -713,6 +714,7 @@
     "notifications": {
         "blog": "neien Twitch blog-artikel: {title} susgeePoint {url}",
         "changelog": "Twitch developer changelogs goufen aktualiséiert! susgeePoint {url}",
+        "cs2": "neien Counter-Strike 2 update susgeePoint {url}",
         "susgeechangelog": "neie Susgee changelog: {summary} susgeePoint {url}",
         "types": {
             "7tv": "7TV cosmetics / global emote-ännerungen",
@@ -720,6 +722,7 @@
             "twitch": "Twitch global emote / badge-ännerungen",
             "blog": "Twitch blog-updates",
             "changelog": "Twitch changelog-updates",
+            "cs2": "Counter-Strike 2 updates",
             "susgeechangelog": "Susgee changelog"
         }
     },
@@ -2763,6 +2766,7 @@
             "twitchglobals": "Twitch global Emotes & Badges",
             "blog": "Twitch-blog",
             "changelog": "Twitch-changelog",
+            "cs2": "Counter-Strike 2",
             "susgeechangelog": "susgee changelog"
         },
         "actions": {
@@ -3065,6 +3069,7 @@
                     "streamTitle": "kanaltitel (fällt zeréck op '(no title)' wann eidel)",
                     "game": "aktuellt spill oder kategorie (fällt zeréck op '(no game)' wann eidel)",
                     "followers": "follower-zuel",
+                    "subs": "sub-zuel a sub-punkten. geet nëmmen, wann de streamer sech op susgee.dev ageloggt huet",
                     "randomNumber": "zoufälleg ganz zuel. standard 1 bis 100",
                     "randomPick": "zoufällegen atrag aus enger komma-getrennt lëscht",
                     "time": "aktuell auerzäit an enger IANA-zäitzon (standard UTC)",
@@ -3094,6 +3099,7 @@
                     "streamTitle": "Elo live: $(title)",
                     "game": "Spillt: $(game)",
                     "followers": "$(channel) huet $(followers) Follower",
+                    "subs": "$(channel) huet $(subs) Subs a $(subpoints) Sub-Punkten",
                     "randomNumber": "Du hues eng $(random.number 1 6) geworfelt",
                     "randomPick": "$(sender) ass $(random.pick based, cringe, built different)",
                     "time": "Hei ass et $(time Europe/Zurich)",
@@ -3884,7 +3890,7 @@
             },
             "types": {
                 "title": "Typen",
-                "lead": "zwielef typen. e puer kucken op ee bestëmmte kanal, de rest ass global.",
+                "lead": "dräizéng typen. e puer kucken op ee bestëmmte kanal, de rest ass global.",
                 "headers": {
                     "type": "Typ",
                     "fires": "léist aus, wann",
@@ -3912,6 +3918,7 @@
                     "twitchglobals": "Twitch ännert seng global emotes oder badges.",
                     "blog": "Twitch publizéiert en neie blog-artikel.",
                     "changelog": "den Twitch-entwéckler-changelog gëtt aktualiséiert.",
+                    "cs2": "Valve publizéiert patch notes fir Counter-Strike 2.",
                     "susgeechangelog": "en neie susgee changelog gëtt publizéiert."
                 },
                 "note": "<data>nëmmen</data> an der ?pingme-spalt heescht: et gëtt keng kanal-wäit variant vun deem typ, e existéiert nëmme als perséinlech umeldung."

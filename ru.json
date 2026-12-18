@@ -473,7 +473,8 @@
             "live": "{channel} сейчас в эфире",
             "unknown": "неизвестно",
             "notFollowing": "{user} не фолловит {channel}",
-            "noPermission": "(только для модов)"
+            "noPermission": "(только для модов)",
+            "noSubscriptions": "(стримеру нужно войти на susgee.dev)"
         }
     },
     "deleteSuggest": {
@@ -713,6 +714,7 @@
     "notifications": {
         "blog": "Новый пост в Twitch Blog: {title} susgeePoint {url}",
         "changelog": "Ченджлог Twitch для разрабов обновился! susgeePoint {url}",
+        "cs2": "Новое обновление Counter-Strike 2 susgeePoint {url}",
         "susgeechangelog": "Новый changelog Susgee: {summary} susgeePoint {url}",
         "types": {
             "7tv": "косметика 7TV / глобальные эмоуты",
@@ -720,6 +722,7 @@
             "twitch": "глобальные эмоуты / бейджи Twitch",
             "blog": "обновления Twitch blog",
             "changelog": "обновления ченджлога Twitch",
+            "cs2": "обновления Counter-Strike 2",
             "susgeechangelog": "changelog Susgee"
         }
     },
@@ -2763,6 +2766,7 @@
             "twitchglobals": "Глобальные эмоуты и бейджи Twitch",
             "blog": "Блог Twitch",
             "changelog": "Ченджлог Twitch",
+            "cs2": "Counter-Strike 2",
             "susgeechangelog": "Ченджлог susgee"
         },
         "actions": {
@@ -3065,6 +3069,7 @@
                     "streamTitle": "Название канала (если пусто, будет '(no title)')",
                     "game": "Текущая игра или категория (если пусто, будет '(no game)')",
                     "followers": "Число фолловеров",
+                    "subs": "Число сабов и саб-поинтов. Работает, только если стример вошёл на susgee.dev",
                     "randomNumber": "Случайное целое число. По умолчанию от 1 до 100",
                     "randomPick": "Случайный элемент из списка через запятую",
                     "time": "Текущее время в часовом поясе IANA (по умолчанию UTC)",
@@ -3094,6 +3099,7 @@
                     "streamTitle": "Сейчас в эфире: $(title)",
                     "game": "Играет в: $(game)",
                     "followers": "У $(channel) $(followers) фолловеров",
+                    "subs": "У $(channel) $(subs) сабов и $(subpoints) саб-поинтов",
                     "randomNumber": "Тебе выпало $(random.number 1 6)",
                     "randomPick": "$(sender) — это $(random.pick based, cringe, built different)",
                     "time": "Сейчас $(time Europe/Zurich)",
@@ -3884,7 +3890,7 @@
             },
             "types": {
                 "title": "Типы",
-                "lead": "Двенадцать типов. Одни следят за конкретным каналом, остальные глобальные.",
+                "lead": "Тринадцать типов. Одни следят за конкретным каналом, остальные глобальные.",
                 "headers": {
                     "type": "Тип",
                     "fires": "Срабатывает когда",
@@ -3912,6 +3918,7 @@
                     "twitchglobals": "Twitch меняет глобальные эмоуты или бейджи.",
                     "blog": "Twitch публикует новую статью в блоге.",
                     "changelog": "Обновляется ченджлог для разрабов Twitch.",
+                    "cs2": "Valve публикует патчноут Counter-Strike 2.",
                     "susgeechangelog": "Выходит новый changelog susgee."
                 },
                 "note": "<data>только</data> в колонке ?pingme значит, что канальной версии этого типа нет, он существует только как личная подписка."

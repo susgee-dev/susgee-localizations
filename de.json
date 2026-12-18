@@ -473,7 +473,8 @@
             "live": "{channel} ist gerade live",
             "unknown": "unbekannt",
             "notFollowing": "{user} folgt {channel} nicht",
-            "noPermission": "(nur Mods dürfen das)"
+            "noPermission": "(nur Mods dürfen das)",
+            "noSubscriptions": "(Streamer muss sich auf susgee.dev einloggen)"
         }
     },
     "deleteSuggest": {
@@ -713,6 +714,7 @@
     "notifications": {
         "blog": "Neuer Twitch-Blog-Artikel: {title} susgeePoint {url}",
         "changelog": "Twitch Developer Changelogs wurden aktualisiert susgeePoint {url}",
+        "cs2": "Neues Counter-Strike 2 Update susgeePoint {url}",
         "susgeechangelog": "Neuer Susgee Changelog: {summary} susgeePoint {url}",
         "types": {
             "7tv": "7TV-Cosmetics / Global-Emote-Änderungen",
@@ -720,6 +722,7 @@
             "twitch": "Änderungen an Twitch Global Emotes / Badges",
             "blog": "Neue Twitch-Blog-Beiträge",
             "changelog": "Twitch-Changelog-Änderungen",
+            "cs2": "Counter-Strike 2 Updates",
             "susgeechangelog": "Susgee Changelog"
         }
     },
@@ -2763,6 +2766,7 @@
             "twitchglobals": "Twitch Global-Emotes & Badges",
             "blog": "Twitch-Blog",
             "changelog": "Twitch-Changelog",
+            "cs2": "Counter-Strike 2",
             "susgeechangelog": "susgee Changelog"
         },
         "actions": {
@@ -3065,6 +3069,7 @@
                     "streamTitle": "Stream-Titel (ohne Titel: '(no title)')",
                     "game": "Aktuelles Spiel oder Kategorie (ohne Kategorie: '(no game)')",
                     "followers": "Anzahl der Follower",
+                    "subs": "Anzahl der Subs und Sub-Punkte. Wirkt nur, wenn sich der Streamer auf susgee.dev eingeloggt hat",
                     "randomNumber": "Zufällige ganze Zahl. Ohne Angabe zwischen 1 und 100",
                     "randomPick": "Zufälliger Eintrag aus einer durch Komma getrennten Liste",
                     "time": "Aktuelle Uhrzeit in einer IANA-Zeitzone (ohne Angabe UTC)",
@@ -3094,6 +3099,7 @@
                     "streamTitle": "Jetzt live: $(title)",
                     "game": "Spielt: $(game)",
                     "followers": "$(channel) hat $(followers) Follower",
+                    "subs": "$(channel) hat $(subs) Subs und $(subpoints) Sub-Punkte",
                     "randomNumber": "Du hast eine $(random.number 1 6) gewürfelt",
                     "randomPick": "$(sender) is $(random.pick based, cringe, built different)",
                     "time": "Hier ist es $(time Europe/Zurich)",
@@ -3884,7 +3890,7 @@
             },
             "types": {
                 "title": "Typen",
-                "lead": "Zwölf Typen. Manche beobachten einen bestimmten Channel, der Rest ist global.",
+                "lead": "Dreizehn Typen. Manche beobachten einen bestimmten Channel, der Rest ist global.",
                 "headers": {
                     "type": "Typ",
                     "fires": "Löst aus, wenn",
@@ -3912,6 +3918,7 @@
                     "twitchglobals": "Twitch ändert seine globalen Emotes oder Badges.",
                     "blog": "Twitch veröffentlicht einen neuen Blog-Artikel.",
                     "changelog": "Der Twitch-Entwickler-Changelog wird aktualisiert.",
+                    "cs2": "Valve veröffentlicht Patch Notes für Counter-Strike 2.",
                     "susgeechangelog": "Ein neuer susgee Changelog wird veröffentlicht."
                 },
                 "note": "<data>nur</data> in der ?pingme-Spalte heisst: Es gibt keine Channel-weite Variante dieses Typs, er existiert nur als persönliche Anmeldung."

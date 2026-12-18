@@ -473,7 +473,8 @@
             "live": "{channel} is live right now",
             "unknown": "unknown",
             "notFollowing": "{user} doesn't follow {channel}",
-            "noPermission": "(mods only)"
+            "noPermission": "(mods only)",
+            "noSubscriptions": "(streamer has to log in on susgee.dev)"
         }
     },
     "deleteSuggest": {
@@ -713,6 +714,7 @@
     "notifications": {
         "blog": "New Twitch Blog post: {title} susgeePoint {url}",
         "changelog": "Twitch developer change logs just updated! susgeePoint {url}",
+        "cs2": "New Counter-Strike 2 update susgeePoint {url}",
         "susgeechangelog": "New Susgee changelog: {summary} susgeePoint {url}",
         "types": {
             "7tv": "7TV cosmetics / global emote changes",
@@ -720,6 +722,7 @@
             "twitch": "Twitch global emote / badge changes",
             "blog": "Twitch blog updates",
             "changelog": "Twitch changelog updates",
+            "cs2": "Counter-Strike 2 updates",
             "susgeechangelog": "Susgee changelog"
         }
     },
@@ -2763,6 +2766,7 @@
             "twitchglobals": "Twitch global emotes & badges",
             "blog": "Twitch blog",
             "changelog": "Twitch changelog",
+            "cs2": "Counter-Strike 2",
             "susgeechangelog": "susgee changelog"
         },
         "actions": {
@@ -3065,6 +3069,7 @@
                     "streamTitle": "Channel title (falls back to '(no title)' if unset)",
                     "game": "Current game or category (falls back to '(no game)' if unset)",
                     "followers": "Follower count",
+                    "subs": "Subscriber count and sub points. Only works when the streamer has logged in on susgee.dev",
                     "randomNumber": "Random whole number. Defaults to 1 to 100",
                     "randomPick": "Random entry from a comma separated list",
                     "time": "Current time in an IANA timezone (defaults to UTC)",
@@ -3094,6 +3099,7 @@
                     "streamTitle": "Now live: $(title)",
                     "game": "Playing: $(game)",
                     "followers": "$(channel) has $(followers) followers",
+                    "subs": "$(channel) has $(subs) subs and $(subpoints) sub points",
                     "randomNumber": "You rolled a $(random.number 1 6)",
                     "randomPick": "$(sender) is $(random.pick based, cringe, built different)",
                     "time": "It is $(time Europe/Zurich) here",
@@ -3884,7 +3890,7 @@
             },
             "types": {
                 "title": "Types",
-                "lead": "Twelve types. Some watch one specific channel, the rest are global.",
+                "lead": "Thirteen types. Some watch one specific channel, the rest are global.",
                 "headers": {
                     "type": "Type",
                     "fires": "Fires when",
@@ -3912,6 +3918,7 @@
                     "twitchglobals": "Twitch changes its global emotes or badges.",
                     "blog": "Twitch publishes a new blog article.",
                     "changelog": "The Twitch developer changelog gets updated.",
+                    "cs2": "Valve publishes patch notes for Counter-Strike 2.",
                     "susgeechangelog": "A new susgee changelog is published."
                 },
                 "note": "<data>only</data> in the ?pingme column means there is no channel-wide version of that type, it exists purely as a personal signup."

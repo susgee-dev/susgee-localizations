@@ -473,7 +473,8 @@
             "live": "{channel} está en directo ahora mismo",
             "unknown": "desconocido",
             "notFollowing": "{user} no sigue a {channel}",
-            "noPermission": "(solo mods)"
+            "noPermission": "(solo mods)",
+            "noSubscriptions": "(el streamer tiene que iniciar sesión en susgee.dev)"
         }
     },
     "deleteSuggest": {
@@ -713,6 +714,7 @@
     "notifications": {
         "blog": "Nuevo post del blog de Twitch: {title} susgeePoint {url}",
         "changelog": "¡Se acaba de actualizar el changelog de desarrolladores de Twitch! susgeePoint {url}",
+        "cs2": "Nueva actualización de Counter-Strike 2 susgeePoint {url}",
         "susgeechangelog": "Nuevo changelog de Susgee: {summary} susgeePoint {url}",
         "types": {
             "7tv": "cambios de cosmetics / emotes globales de 7TV",
@@ -720,6 +722,7 @@
             "twitch": "cambios de emotes / badges globales de Twitch",
             "blog": "actualizaciones del blog de Twitch",
             "changelog": "actualizaciones del changelog de Twitch",
+            "cs2": "actualizaciones de Counter-Strike 2",
             "susgeechangelog": "changelog de Susgee"
         }
     },
@@ -2763,6 +2766,7 @@
             "twitchglobals": "Emotes y badges globales de Twitch",
             "blog": "Blog de Twitch",
             "changelog": "Changelog de Twitch",
+            "cs2": "Counter-Strike 2",
             "susgeechangelog": "Changelog de susgee"
         },
         "actions": {
@@ -3065,6 +3069,7 @@
                     "streamTitle": "Título del canal (cae a '(no title)' si no hay)",
                     "game": "Juego o categoría actual (cae a '(no game)' si no hay)",
                     "followers": "Número de seguidores",
+                    "subs": "Número de subs y puntos de sub. Solo funciona si el streamer ha iniciado sesión en susgee.dev",
                     "randomNumber": "Número entero aleatorio. Por defecto de 1 a 100",
                     "randomPick": "Entrada aleatoria de una lista separada por comas",
                     "time": "Hora actual en una zona horaria IANA (por defecto UTC)",
@@ -3094,6 +3099,7 @@
                     "streamTitle": "Ahora en directo: $(title)",
                     "game": "Jugando: $(game)",
                     "followers": "$(channel) tiene $(followers) seguidores",
+                    "subs": "$(channel) tiene $(subs) subs y $(subpoints) puntos de sub",
                     "randomNumber": "Has sacado un $(random.number 1 6)",
                     "randomPick": "$(sender) es $(random.pick based, cringe, built different)",
                     "time": "Aquí son las $(time Europe/Zurich)",
@@ -3884,7 +3890,7 @@
             },
             "types": {
                 "title": "Tipos",
-                "lead": "Doce tipos. Algunos vigilan un canal concreto, el resto son globales.",
+                "lead": "Trece tipos. Algunos vigilan un canal concreto, el resto son globales.",
                 "headers": {
                     "type": "Tipo",
                     "fires": "Salta cuando",
@@ -3912,6 +3918,7 @@
                     "twitchglobals": "Twitch cambia sus emotes o badges globales.",
                     "blog": "Twitch publica un artículo nuevo del blog.",
                     "changelog": "Se actualiza el changelog de desarrolladores de Twitch.",
+                    "cs2": "Valve publica las notas del parche de Counter-Strike 2.",
                     "susgeechangelog": "Se publica un changelog nuevo de susgee."
                 },
                 "note": "<data>solo</data> en la columna de ?pingme significa que no hay versión para todo el canal de ese tipo, existe solo como apunte personal."
