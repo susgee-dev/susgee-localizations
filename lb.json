@@ -1072,10 +1072,6 @@
         "7tvEditorList": {
             "description": "weist notzer mat bot-editor-rechter fir emotes"
         },
-        "7tvMsg": {
-            "usage": "<kanal>",
-            "description": "mécht (7TV) benoriichtegungen am chat un/aus"
-        },
         "7tvSa": {
             "usage": "<notzer>",
             "description": "weist de substatus vun engem notzer op (7TV)"
@@ -1104,10 +1100,6 @@
         },
         "addBot": {
             "description": "infoen, wéi s du de bot dobäisetz"
-        },
-        "affiliatePing": {
-            "usage": "<notzer>",
-            "description": "seet der Bescheed, wann e kanal affiliate gëtt"
         },
         "afk": {
             "usage": "<afk text>",
@@ -1147,10 +1139,6 @@
         "banList": {
             "usage": "<raw user list url> [<grond>]",
             "description": "bant eng lëscht vun notzer"
-        },
-        "banMsg": {
-            "usage": "<kanal>",
-            "description": "mécht ban-noriichten un/aus"
         },
         "bans": {
             "usage": "[alltime | today | yesterday | month | lastmonth | year | lastyear] <kanal>",
@@ -1205,9 +1193,6 @@
         "channelStats": {
             "usage": "<kanal>",
             "description": "weist d'chat-statistike vun engem kanal"
-        },
-        "channelSettings": {
-            "description": "weist op d'dashboard vum kanal, wou d'astellunge stinn"
         },
         "chat": {
             "usage": "<notzer>",
@@ -1381,9 +1366,6 @@
         "global": {
             "description": "weist all global emotes vun 7TV/BTTV/FFZ/TWITCH"
         },
-        "globalEmoteAnnounce": {
-            "description": "schéckt eng noriicht, wann e globalt badge/emote op Twitch, 7TV oder BTTV aktualiséiert gëtt"
-        },
         "gpt": {
             "usage": "<text>",
             "description": "freet ChatGPT eppes"
@@ -1444,9 +1426,6 @@
         "liveMsg": {
             "usage": "<kanal>",
             "description": "mécht live-noriichte fir e streamer un/aus"
-        },
-        "liveMsgs": {
-            "description": "weist all ugemaachte live-noriichten an dësem kanal"
         },
         "livePing": {
             "usage": "<kanal>",
@@ -1672,10 +1651,6 @@
             "usage": "<notzer> <kanal>",
             "description": "weist de substatus vun engem notzer an engem kanal"
         },
-        "subGiftPing": {
-            "usage": "(whisper) wann subgifts per whisper gemellt solle ginn",
-            "description": "mécht benoriichtegungen un/aus, wann e subgift fir en notzer erkannt gëtt"
-        },
         "subGifts": {
             "usage": "[alltime | today | yesterday | month] <notzer> <kanal>",
             "description": "weist wéi vill subs e notzer an engem kanal verschenkt huet"
@@ -1745,13 +1720,6 @@
             "usage": "<id | last | notzer>",
             "description": "läscht e reminder per id, däi lëschten oder däi lëschte fir en notzer"
         },
-        "updateMsg": {
-            "usage": "<kanal>",
-            "description": "mécht titel- a kategorie-updates fir e kanal un/aus"
-        },
-        "updateMsgs": {
-            "description": "weist all ugemaachten titel- a kategorie-updates an dësem kanal"
-        },
         "user": {
             "usage": "<notzer | user-ID>",
             "description": "weist informatiounen iwwer en twitch-notzer"
@@ -1808,16 +1776,6 @@
         },
         "tldr": {
             "description": "mécht eng zesummefaassung vum aktuellen chat-verlaf."
-        },
-        "block": {
-            "description": "blockéiert en notzer, sou datt e der keng reminder méi setze kann. d'selwecht wéi ?optout remind <notzer>.",
-            "usage": "<notzer>"
-        },
-        "unblock": {
-            "description": "léisst en notzer der erëm reminder setzen. d'selwecht wéi ?optin remind <notzer>.",
-            "usage": "<notzer>",
-            "notBlocked": "susgeeDank {user|antiPing} ass net blockéiert.",
-            "success": "susgeeOK du hues d'blockéierung vun {user|antiPing} opgehuewen"
         },
         "stablediffusion": {
             "description": "generéiert e bild mat StableDiffusion",
@@ -4871,11 +4829,6 @@
         "not_enough_activity": "de chat ass grade ze roueg fir eng zesummefaassung.",
         "system": "du bass en humorousen, frächen Twitch-bot am kanal vun {channel}. deng aufgab ass et, déi aktuell stëmmung an d'thema vum chat an 1-2 kuerzen, knackegen sätz op Basis vun de lëschte noriichten zesummenzefaassen. sief ënnerhalend, benotz gären Twitch/7TV global emotes, mä sief net beleidegend. wann s du emotes benotz, solle se eleng stoen, ouni punkt oder komma virdrun oder duerno.",
         "chat_context": "hei sinn déi neist noriichten: {chatContext}"
-    },
-    "block": {
-        "self": "susgeeDank du kanns dech net selwer blockéieren.",
-        "alreadyBlocked": "susgeeDank {user|antiPing} ass schonn blockéiert.",
-        "success": "susgeeOK du hues {user|antiPing} erfollegräich blockéiert"
     },
     "autopresence": {
         "disabled": "susgeeOK auto presence ausgemaach",

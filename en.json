@@ -1072,10 +1072,6 @@
         "7tvEditorList": {
             "description": "shows users with bot editor permissions for emotes"
         },
-        "7tvMsg": {
-            "usage": "<channel>",
-            "description": "enables/disables (7TV) notifications in chat"
-        },
         "7tvSa": {
             "usage": "<user>",
             "description": "Shows a user's sub status on (7TV)"
@@ -1104,10 +1100,6 @@
         },
         "addBot": {
             "description": "information on how to add the bot"
-        },
-        "affiliatePing": {
-            "usage": "<user>",
-            "description": "notifies you when a channel becomes affiliate"
         },
         "afk": {
             "usage": "<afk text>",
@@ -1147,10 +1139,6 @@
         "banList": {
             "usage": "<raw user list url> [<Reason>]",
             "description": "bans a list of users"
-        },
-        "banMsg": {
-            "usage": "<channel>",
-            "description": "enables/disables ban-messages"
         },
         "bans": {
             "usage": "[alltime | today | yesterday | month | lastmonth | year | lastyear] <channel>",
@@ -1205,9 +1193,6 @@
         "channelStats": {
             "usage": "<channel>",
             "description": "displays the chat stats of a channel"
-        },
-        "channelSettings": {
-            "description": "points to the channel dashboard, where the settings live"
         },
         "chat": {
             "usage": "<user>",
@@ -1381,9 +1366,6 @@
         "global": {
             "description": "displays all global emotes from 7TV/BTTV/FFZ/TWITCH"
         },
-        "globalEmoteAnnounce": {
-            "description": "sends a notification when a global badge/emote has been updated on Twitch, 7TV or BTTV"
-        },
         "gpt": {
             "usage": "<text>",
             "description": "asks ChatGPT something"
@@ -1444,9 +1426,6 @@
         "liveMsg": {
             "usage": "<channel>",
             "description": "enables/disables live-messages for a streamer"
-        },
-        "liveMsgs": {
-            "description": "displays all enabled live-messages in this channel"
         },
         "livePing": {
             "usage": "<channel>",
@@ -1672,10 +1651,6 @@
             "usage": "<user> <channel>",
             "description": "display the subscription-state of a user of a channel"
         },
-        "subGiftPing": {
-            "usage": "(whisper) when subgifts should be announced via whisper",
-            "description": "enables/disables notifications when a subgift for a user is detected"
-        },
         "subGifts": {
             "usage": "[alltime | today | yesterday | month] <user> <channel>",
             "description": "shows how many subs a user has gifted in a channel"
@@ -1745,13 +1720,6 @@
             "usage": "<id | last | user>",
             "description": "deletes a reminder by id, your latest one or your latest one for a user"
         },
-        "updateMsg": {
-            "usage": "<channel>",
-            "description": "enables/disables title and category updates for a channel"
-        },
-        "updateMsgs": {
-            "description": "displays all enabled title and category updates in this channel"
-        },
         "user": {
             "usage": "<User | UserId>",
             "description": "shows information about a twitch user"
@@ -1808,16 +1776,6 @@
         },
         "tldr": {
             "description": "Generates a summary of the current chat history."
-        },
-        "block": {
-            "description": "Blocks a user from setting reminders for you. Same as ?optout remind <user>.",
-            "usage": "<User>"
-        },
-        "unblock": {
-            "description": "Lets a user set reminders for you again. Same as ?optin remind <user>.",
-            "usage": "<User>",
-            "notBlocked": "susgeeDank {user|antiPing} is not blocked.",
-            "success": "susgeeOK You have successfully unblocked {user|antiPing}"
         },
         "stablediffusion": {
             "description": "Generates an image using StableDiffusion",
@@ -4871,11 +4829,6 @@
         "not_enough_activity": "The chat is too quiet at the moment for a summary.",
         "system": "You are a humorous, cheeky Twitch bot in the channel of {channel}. Your job is to summarize the current vibe and topic of the chat in 1-2 short, snappy sentences based on the latest chat messages. Be entertaining, feel free to use Twitch/7TV Global Emotes, but don't be offensive. When you use emotes, make sure they stand alone, with no period or comma before or after them.",
         "chat_context": "Here are the latest messages: {chatContext}"
-    },
-    "block": {
-        "self": "susgeeDank You cannot block yourself.",
-        "alreadyBlocked": "susgeeDank {user|antiPing} is already blocked.",
-        "success": "susgeeOK You have successfully blocked {user|antiPing}"
     },
     "autopresence": {
         "disabled": "susgeeOK Auto presence disabled",

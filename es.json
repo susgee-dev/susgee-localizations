@@ -1072,10 +1072,6 @@
         "7tvEditorList": {
             "description": "muestra los usuarios con permisos de editor de emotes del bot"
         },
-        "7tvMsg": {
-            "usage": "<canal>",
-            "description": "activa/desactiva las notificaciones de (7TV) en el chat"
-        },
         "7tvSa": {
             "usage": "<usuario>",
             "description": "Muestra el estado de sub de un usuario en (7TV)"
@@ -1104,10 +1100,6 @@
         },
         "addBot": {
             "description": "información sobre cómo añadir el bot"
-        },
-        "affiliatePing": {
-            "usage": "<usuario>",
-            "description": "te avisa cuando un canal se hace affiliate"
         },
         "afk": {
             "usage": "<texto afk>",
@@ -1147,10 +1139,6 @@
         "banList": {
             "usage": "<url de lista raw de usuarios> [<Motivo>]",
             "description": "banea una lista de usuarios"
-        },
-        "banMsg": {
-            "usage": "<canal>",
-            "description": "activa/desactiva los mensajes de ban"
         },
         "bans": {
             "usage": "[alltime | today | yesterday | month | lastmonth | year | lastyear] <canal>",
@@ -1205,9 +1193,6 @@
         "channelStats": {
             "usage": "<canal>",
             "description": "muestra las stats de chat de un canal"
-        },
-        "channelSettings": {
-            "description": "apunta al dashboard del canal, donde están los ajustes"
         },
         "chat": {
             "usage": "<usuario>",
@@ -1381,9 +1366,6 @@
         "global": {
             "description": "muestra todos los emotes globales de 7TV/BTTV/FFZ/TWITCH"
         },
-        "globalEmoteAnnounce": {
-            "description": "envía una notificación cuando se actualiza un badge/emote global en Twitch, 7TV o BTTV"
-        },
         "gpt": {
             "usage": "<texto>",
             "description": "le pregunta algo a ChatGPT"
@@ -1444,9 +1426,6 @@
         "liveMsg": {
             "usage": "<canal>",
             "description": "activa/desactiva los mensajes en directo de un streamer"
-        },
-        "liveMsgs": {
-            "description": "muestra todos los mensajes en directo activados en este canal"
         },
         "livePing": {
             "usage": "<canal>",
@@ -1672,10 +1651,6 @@
             "usage": "<usuario> <canal>",
             "description": "muestra el estado de suscripción de un usuario de un canal"
         },
-        "subGiftPing": {
-            "usage": "(whisper) si los subgifts se deben anunciar por whisper",
-            "description": "activa/desactiva las notificaciones cuando se detecta un subgift para un usuario"
-        },
         "subGifts": {
             "usage": "[alltime | today | yesterday | month] <usuario> <canal>",
             "description": "muestra cuántos subs ha regalado un usuario en un canal"
@@ -1745,13 +1720,6 @@
             "usage": "<id | last | usuario>",
             "description": "elimina un recordatorio por id, el último tuyo o el último tuyo para un usuario"
         },
-        "updateMsg": {
-            "usage": "<canal>",
-            "description": "activa/desactiva las actualizaciones de título y categoría de un canal"
-        },
-        "updateMsgs": {
-            "description": "muestra todas las actualizaciones de título y categoría activadas en este canal"
-        },
         "user": {
             "usage": "<Usuario | ID de usuario>",
             "description": "muestra información sobre un usuario de twitch"
@@ -1808,16 +1776,6 @@
         },
         "tldr": {
             "description": "Genera un resumen del historial actual del chat."
-        },
-        "block": {
-            "description": "Bloquea a un usuario para que no pueda ponerte recordatorios. Igual que ?optout remind <user>.",
-            "usage": "<Usuario>"
-        },
-        "unblock": {
-            "description": "Deja que un usuario vuelva a ponerte recordatorios. Igual que ?optin remind <user>.",
-            "usage": "<Usuario>",
-            "notBlocked": "susgeeDank {user|antiPing} no está bloqueado.",
-            "success": "susgeeOK Has desbloqueado a {user|antiPing}"
         },
         "stablediffusion": {
             "description": "Genera una imagen con StableDiffusion",
@@ -4871,11 +4829,6 @@
         "not_enough_activity": "El chat está demasiado callado ahora mismo para un resumen.",
         "system": "Eres un bot de Twitch humorístico y con morro en el canal de {channel}. Tu trabajo es resumir el vibe y el tema actual del chat en 1-2 frases cortas y con punch a partir de los últimos mensajes. Sé entretenido, puedes usar emotes globales de Twitch/7TV, pero no seas ofensivo. Cuando uses emotes, que vayan solos, sin punto ni coma antes ni después.",
         "chat_context": "Aquí van los últimos mensajes: {chatContext}"
-    },
-    "block": {
-        "self": "susgeeDank No puedes bloquearte a ti mismo.",
-        "alreadyBlocked": "susgeeDank {user|antiPing} ya está bloqueado.",
-        "success": "susgeeOK Has bloqueado a {user|antiPing}"
     },
     "autopresence": {
         "disabled": "susgeeOK presencia automática desactivada",
