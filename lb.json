@@ -2136,7 +2136,7 @@
             "vodTime": {
                 "metaTitle": "VOD-zäit",
                 "title": "VOD-zäitfinder",
-                "description": "sprang op de geneeë moment an enger stream-ophuelung, iwwer zäit oder clip.",
+                "description": "Spréng op de genaue Moment an enger Stream-Opnam, per Zäitangab, Clip oder engem frieme VOD.",
                 "channel": "Kanal",
                 "channelPlaceholder": "wien säi VOD wëlls du duerchsichen?",
                 "howLongAgo": "wéi laang hier?",
@@ -2150,8 +2150,8 @@
                 "specificTime": "bestëmmten datum & auerzäit",
                 "specificTimeHint": "…oder e bestëmmte moment wielen (béid felder bleiwen synchron)",
                 "exactTime": "genee zäit",
-                "clip": "e clip als referenz benotzen",
-                "clipPlaceholder": "clip-link asetzen, mir fannen de moment am VOD vum gewielte kanal",
+                "clip": "E Clip oder e VOD als Referenz notzen",
+                "clipPlaceholder": "Clip- oder VOD-Link afügen (VOD am beschte mat ?t=), mir fannen de Moment am VOD vum gewielte Channel",
                 "searching": "sich…",
                 "jump": "op de moment sprangen",
                 "errors": {
@@ -2162,6 +2162,8 @@
                 },
                 "timestamp": "zäitstempel:",
                 "basedOnClip": "op Basis vun engem clip vun",
+                "basedOnVod": "Baséierend op engem VOD vun",
+                "fromVodStart": "(de Link huet keng Zäitangab, dofir vum Ufank vum VOD un)",
                 "approximate": "(de VOD vum clip ass ewech, stattdeem zielt d'erstallungszäit vum clip, manner genee)",
                 "openVod": "VOD um zäitstempel opmaachen",
                 "player": "Twitch-VOD-player",
@@ -2269,11 +2271,13 @@
                 "filters": {
                     "all": "Alle",
                     "pending": "Offen",
-                    "approved": "Angenommen"
+                    "approved": "Angenommen",
+                    "finished": "Erleedegt"
                 },
                 "status": {
                     "pending": "Offen",
-                    "approved": "Angenommen"
+                    "approved": "Angenommen",
+                    "finished": "Erleedegt"
                 },
                 "empty": {
                     "title": "Keine Vorschläge gefunden",
@@ -2694,6 +2698,7 @@
             "deleteCommand": "de command konnt net geläscht ginn.",
             "invalidClip": "ongëlteg clip-URL.",
             "clipNotFound": "clip konnt net fonnt ginn.",
+            "vodNotFound": "VOD net fonnt. Vläicht geläscht oder net ëffentlech.",
             "subscribe": "d'benoriichtegung konnt net ugemaach ginn.",
             "unsubscribe": "d'benoriichtegung konnt net ausgemaach ginn.",
             "addPing": "de ping konnt net dobäigesat ginn.",

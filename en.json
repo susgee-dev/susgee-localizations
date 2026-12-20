@@ -2136,7 +2136,7 @@
             "vodTime": {
                 "metaTitle": "VOD time",
                 "title": "VOD time finder",
-                "description": "Jump to the exact moment in a stream recording, by time or via a clip.",
+                "description": "Jump to the exact moment in a stream recording, by time, via a clip or someone else's VOD.",
                 "channel": "Channel",
                 "channelPlaceholder": "Whose VOD do you want to search?",
                 "howLongAgo": "How long ago?",
@@ -2150,8 +2150,8 @@
                 "specificTime": "Specific date & time",
                 "specificTimeHint": "…or pick a specific moment (both fields stay in sync)",
                 "exactTime": "Exact time",
-                "clip": "Use a clip as reference",
-                "clipPlaceholder": "Paste a clip link and we find that moment in the selected channel's VOD",
+                "clip": "Use a clip or a VOD as reference",
+                "clipPlaceholder": "Paste a clip or VOD link (VOD ideally with ?t=) and we find that moment in the selected channel's VOD",
                 "searching": "Searching…",
                 "jump": "Jump to moment",
                 "errors": {
@@ -2162,6 +2162,8 @@
                 },
                 "timestamp": "Timestamp:",
                 "basedOnClip": "Based on a clip from",
+                "basedOnVod": "Based on a VOD from",
+                "fromVodStart": "(the link has no timestamp, so from the start of the VOD)",
                 "approximate": "(the clip's VOD is gone, using the clip creation time instead, less accurate)",
                 "openVod": "Open VOD at timestamp",
                 "player": "Twitch VOD player",
@@ -2269,11 +2271,13 @@
                 "filters": {
                     "all": "All",
                     "pending": "Pending",
-                    "approved": "Approved"
+                    "approved": "Approved",
+                    "finished": "Done"
                 },
                 "status": {
                     "pending": "Pending",
-                    "approved": "Approved"
+                    "approved": "Approved",
+                    "finished": "Done"
                 },
                 "empty": {
                     "title": "No suggestions found",
@@ -2694,6 +2698,7 @@
             "deleteCommand": "Failed to delete the command.",
             "invalidClip": "Invalid clip URL.",
             "clipNotFound": "Clip not found.",
+            "vodNotFound": "VOD not found. It may be deleted or not public.",
             "subscribe": "Failed to enable the notification.",
             "unsubscribe": "Failed to disable the notification.",
             "addPing": "Failed to add the ping.",

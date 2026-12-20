@@ -2136,7 +2136,7 @@
             "vodTime": {
                 "metaTitle": "VOD-Zeit",
                 "title": "VOD-Zeitfinder",
-                "description": "Spring zum exakten Moment in einer Stream-Aufzeichnung, per Zeitangabe oder Clip.",
+                "description": "Spring zum exakten Moment in einer Stream-Aufzeichnung, per Zeitangabe, Clip oder fremdem VOD.",
                 "channel": "Channel",
                 "channelPlaceholder": "Wessen VOD willst du durchsuchen?",
                 "howLongAgo": "Wie lange her?",
@@ -2150,8 +2150,8 @@
                 "specificTime": "Bestimmtes Datum & Uhrzeit",
                 "specificTimeHint": "…oder einen bestimmten Moment wählen (beide Felder bleiben synchron)",
                 "exactTime": "Genaue Zeit",
-                "clip": "Einen Clip als Referenz nutzen",
-                "clipPlaceholder": "Clip-Link einfügen, wir finden den Moment im VOD des gewählten Channels",
+                "clip": "Einen Clip oder ein VOD als Referenz nutzen",
+                "clipPlaceholder": "Clip- oder VOD-Link einfügen (VOD gern mit ?t=), wir finden den Moment im VOD des gewählten Channels",
                 "searching": "Suche…",
                 "jump": "Zum Moment springen",
                 "errors": {
@@ -2162,6 +2162,8 @@
                 },
                 "timestamp": "Zeitstempel:",
                 "basedOnClip": "Basierend auf einem Clip von",
+                "basedOnVod": "Basierend auf einem VOD von",
+                "fromVodStart": "(der Link hat keine Zeitangabe, deshalb ab Beginn des VODs)",
                 "approximate": "(das VOD des Clips ist weg, stattdessen zählt die Erstellungszeit des Clips, weniger genau)",
                 "openVod": "VOD beim Zeitstempel öffnen",
                 "player": "Twitch-VOD-Player",
@@ -2269,11 +2271,13 @@
                 "filters": {
                     "all": "Alle",
                     "pending": "Offen",
-                    "approved": "Angenommen"
+                    "approved": "Angenommen",
+                    "finished": "Erledigt"
                 },
                 "status": {
                     "pending": "Offen",
-                    "approved": "Angenommen"
+                    "approved": "Angenommen",
+                    "finished": "Erledigt"
                 },
                 "empty": {
                     "title": "Keine Vorschläge gefunden",
@@ -2694,6 +2698,7 @@
             "deleteCommand": "Der Command konnte nicht gelöscht werden.",
             "invalidClip": "Ungültige Clip-URL.",
             "clipNotFound": "Clip nicht gefunden.",
+            "vodNotFound": "VOD nicht gefunden. Vielleicht gelöscht oder nicht öffentlich.",
             "subscribe": "Die Benachrichtigung konnte nicht eingeschaltet werden.",
             "unsubscribe": "Die Benachrichtigung konnte nicht ausgeschaltet werden.",
             "addPing": "Der Ping konnte nicht hinzugefügt werden.",
