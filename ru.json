@@ -385,11 +385,6 @@
         "prestigeAvailable": "У тебя хватает Botties на следующий престиж. Престиж {prestige} стоит {cost|number} Botties",
         "treasureChest": "🎁 Ты нашёл сундук! Получаешь {bonus} Botties!"
     },
-    "bottiesBan": {
-        "admin": "susgeeDank нельзя банить админа в Botties",
-        "ban": "susgeeOK {user|antiPing} забанен в Botties",
-        "unban": "susgeeOK {user|antiPing} больше не забанен в Botties"
-    },
     "channel": {
         "joined": "susgeeOK канал {channel} подключён",
         "parted": "канал {channel} отключён",
@@ -477,25 +472,15 @@
             "noSubscriptions": "(стримеру нужно войти на susgee.dev)"
         }
     },
-    "deleteSuggest": {
-        "botInfo": "предложение с id {id} (текст: {text}) удалил {user|antiPing}",
-        "entryDeleted": "предложение с id {id} от {user|antiPing} удалено",
-        "entryNotFound": "предложения с id {id} в базе нет",
-        "error": "у тебя нет прав удалить предложение с id {id}"
-    },
     "discord": {
         "link": "susgeeBot загляни к нам в discord susgeePoint {link}"
     },
     "eCount": {
-        "entry": "{emote} использовали {count|plural(one|раз, few|раза, many|раз, other|раза)} в канале {channel|antiPing}",
+        "channel": "{emote} использовали {count|plural(one|раз, few|раза, many|раз, other|раза)} в канале {channel|antiPing}",
+        "channelToday": "эмоут {emote} сегодня использовали {count|plural(one|раз, few|раза, many|раз, other|раза)} в канале {channel|antiPing}",
+        "user": "{user|antiPing} использовал эмоут {emote} {count|plural(one|раз, few|раза, many|раз, other|раза)} в канале {channel|antiPing}",
+        "userToday": "{user|antiPing} сегодня использовал эмоут {emote} {count|plural(one|раз, few|раза, many|раз, other|раза)} в канале {channel|antiPing}",
         "noEntries": "susgeeDank в базе ничего нет"
-    },
-    "eCountToday": {
-        "entry": "эмоут {emote} сегодня использовали {count|plural(one|раз, few|раза, many|раз, other|раза)} в канале {channel|antiPing}",
-        "noEntries": "susgeeDank за сегодня в базе ничего нет"
-    },
-    "eCountUser": {
-        "entry": "{user|antiPing} использовал эмоут {emote} {entries|plural(one|раз, few|раза, many|раз, other|раза)} в канале {channel|antiPing}"
     },
     "eLast": {
         "entry": "эмоут {emote} последний раз использовали {date} в канале {channel|antiPing} ({delta|time} назад)",
@@ -673,10 +658,6 @@
         "success": "{user|antiPing} {type|include} в {count|plural(one|отслеживаемом канале, few|отслеживаемых каналах, many|отслеживаемых каналах, other|отслеживаемого канала)} susgeePoint {link}",
         "vip": "vip"
     },
-    "maersuggest": {
-        "error": "susgeeDank Сообщение не отправлено",
-        "success": "BabyRage"
-    },
     "mass": {
         "noChatter": "susgeeDank не удалось получить чаттеров {channel|antiPing}"
     },
@@ -684,13 +665,9 @@
         "noEntries": "susgeeDank {user|antiPing} никогда не писал в {channel|antiPing}",
         "success": "самое частое сообщение {user|antiPing} в канале {channel|antiPing}",
         "message": "Сообщение: {message}",
-        "count": "{count|plural(one|раз, few|раза, many|раз, other|раза)}"
-    },
-    "mostSentChannel": {
-        "noEntries": "susgeeDank в {channel|antiPing} не нашлось сообщений {delta|include}",
-        "success": "самое частое сообщение {delta|include} в {channel|antiPing}",
-        "message": "сообщение: {message}",
-        "count": "{count|plural(one|раз, few|раза, many|раз, other|раза)}"
+        "count": "{count|plural(one|раз, few|раза, many|раз, other|раза)}",
+        "noChannelEntries": "susgeeDank в {channel|antiPing} не нашлось сообщений {delta|include}",
+        "channelSuccess": "самое частое сообщение {delta|include} в {channel|antiPing}"
     },
     "myReminder": {
         "noEntries": "susgeeDank у тебя нет активных напоминаний",
@@ -950,10 +927,7 @@
             "implemented": "внедрено"
         },
         "maxEntries": "susgeeDank нельзя отправлять больше 5 предложений в день",
-        "noEntries": "susgeeDank в базе нет предложений",
-        "notFound": "susgeeDank предложения с id {id} нет",
         "notification": "susgeeOK предложение \"{text}\" {action|include}",
-        "response": "susgeeOK предложение {id} от {user|antiPing} {action|include}",
         "success": "susgeeOK твоё предложение/запрос сохранён и будет обработан вручную (id: {id})"
     },
     "topBans": {
@@ -1167,7 +1141,8 @@
             "description": "ведёт в дашборд канала, где настраиваются поздравления с днём рождения"
         },
         "birthdays": {
-            "description": "возвращает все сохранённые дни рождения в текущем канале"
+            "description": "возвращает все сохранённые дни рождения в текущем канале, с next — ближайшие",
+            "usage": "(next)"
         },
         "blow": {
             "description": "💨 🎈"
@@ -1181,10 +1156,6 @@
         },
         "botties": {
             "description": "мини-игра botties"
-        },
-        "bottiesBan": {
-            "usage": "<Пользователь>",
-            "description": "банит пользователя в botties"
         },
         "channel": {
             "usage": "[join | rejoin | part] <канал>",
@@ -1260,10 +1231,6 @@
                 "disabled": "Создать команду выключенной"
             }
         },
-        "deleteSuggest": {
-            "usage": "<id>",
-            "description": "удаляет предложение"
-        },
         "discord": {
             "description": "отправляет ссылку на наш discord-сервер"
         },
@@ -1280,15 +1247,11 @@
         },
         "eCount": {
             "usage": "<эмоут> <канал>",
-            "description": "показывает, сколько раз эмоут использовали в канале"
-        },
-        "eCountToday": {
-            "usage": "<эмоут> <канал>",
-            "description": "показывает, сколько раз эмоут использовали в канале сегодня"
-        },
-        "eCountUser": {
-            "usage": "<эмоут> <пользователь> <канал>",
-            "description": "показывает, сколько раз пользователь использовал эмоут в канале"
+            "description": "показывает, сколько раз эмоут использовали в канале",
+            "flags": {
+                "user": "Только сообщения этого пользователя",
+                "today": "Только за сегодня"
+            }
         },
         "eLast": {
             "usage": "<эмоут> <канал>",
@@ -1304,11 +1267,10 @@
         },
         "emoteSet": {
             "usage": "<канал>",
-            "description": "показывает информацию о текущем наборе эмоутов (7TV)"
-        },
-        "emoteSets": {
-            "usage": "<канал>",
-            "description": "показывает информацию обо всех наборах эмоутов (7TV) канала"
+            "description": "показывает информацию о текущем наборе эмоутов (7TV)",
+            "flags": {
+                "all": "Все наборы эмоутов канала"
+            }
         },
         "eSearch": {
             "usage": "[bttv | ffz | seventv | jiltv] <эмоут>",
@@ -1413,7 +1375,8 @@
             "description": "возвращает последний залогированный таймаут пользователя в канале"
         },
         "leaderboard": {
-            "description": "показывает таблицу лидеров мини-игры botties"
+            "description": "показывает таблицу лидеров мини-игры botties",
+            "usage": "(prestige | treasure | losers)"
         },
         "lines": {
             "usage": "[today | yesterday | month | year | alltime] <канал>",
@@ -1443,13 +1406,6 @@
             "usage": "<пользователь> <канал>",
             "description": "отправляет ссылку на логи пользователя в канале"
         },
-        "loserboard": {
-            "description": "показывает таблицу лузеров мини-игры botties"
-        },
-        "maersuggest": {
-            "usage": "<текст>",
-            "description": "BabyRage marceeeeel"
-        },
         "mass": {
             "usage": "<Текст>",
             "description": "Пингует всех в канале"
@@ -1475,11 +1431,10 @@
         },
         "mostSent": {
             "usage": "<пользователь> <канал>",
-            "description": "возвращает самое частое сообщение пользователя в канале"
-        },
-        "mostSentChannel": {
-            "usage": "[alltime | today | yesterday | month] <канал>",
-            "description": "возвращает самое частое сообщение в канале"
+            "description": "возвращает самое частое сообщение пользователя в канале",
+            "flags": {
+                "channel": "Самое частое сообщение во всём канале, по желанию с периодом: today, yesterday, month, alltime"
+            }
         },
         "myBible": {
             "description": "показывает все твои тексты в базе bible"
@@ -1517,9 +1472,6 @@
             "flags": {
                 "in": "Меняет уведомления другого канала, где ты мод"
             }
-        },
-        "nextBirthday": {
-            "description": "показывает ближайшие дни рождения"
         },
         "optOut": {
             "description": "отписывает тебя от одной команды или от всех",
@@ -1663,10 +1615,6 @@
             "usage": "<Текст>",
             "description": "предлагает фичу или репортит баг"
         },
-        "suggestion": {
-            "usage": "[approve | finish | deletesilent] <id> или list",
-            "description": "управляет предложениями"
-        },
         "copySet": {
             "usage": "<канал / id набора эмоутов>",
             "description": "копирует набор эмоутов в новый набор и активирует его"
@@ -1784,10 +1732,6 @@
         "autopresence": {
             "description": "Автоматически обновляет твою косметику 7TV."
         },
-        "error": {
-            "usage": "[finish | delete] <ID> или список",
-            "description": "управление сохраненными ошибками"
-        },
         "setTitle": {
             "usage": "[новое название]",
             "description": "Показывает или меняет название стрима"
@@ -1887,7 +1831,8 @@
                 "ffz": "На FFZ",
                 "jiltv": "На JilTV",
                 "source": "Платформа (7tv, bttv, ffz, jiltv) или канал, откуда эмоут",
-                "in": "Выполняет действие в других каналах, несколько через запятую (только админы)"
+                "in": "Выполняет действие в других каналах, несколько через запятую (только админы)",
+                "for": "Удаляет эмоут через это время, например 1d"
             }
         },
         "decoration": {
@@ -4843,7 +4788,8 @@
             "channel": "название канала",
             "users": "список ников через запятую",
             "platform": "7tv, bttv, ffz или jiltv",
-            "source": "платформа или название канала"
+            "source": "платформа или название канала",
+            "duration": "длительность от 5m до 30d, например 30m, 2h, 1d или 1w"
         }
     },
     "stream": {
@@ -5093,7 +5039,8 @@
             "undoRemoved": "Удалены: {emotes}",
             "undoAdded": "Возвращены: {emotes}",
             "undoRenamed": "Имя возвращено: {emotes}",
-            "undoSkipped": "Невозможно: {emotes}"
+            "undoSkipped": "Невозможно: {emotes}",
+            "permanent": "Теперь навсегда: {emotes}"
         },
         "noRights": "У тебя нет прав редактора ({platform}) в этом канале. @{streamer} может добавить тебя командой {prefix}7tveditor {user} susgeeOK",
         "notConnected": "susgeeDank ({platform}) не подключён в этом канале. Стример может сделать это в дашборде: {url}",
@@ -5105,7 +5052,11 @@
             "nothing": "susgeeDank Нечего отменять за последние {hours} ч",
             "failed": "susgeeDank ({platform}) Это действие уже нельзя отменить",
             "done": "susgeeOK ({platform}) Отменено"
-        }
+        },
+        "addedTemporary": "susgeeOK ({platform}) Добавлен эмоут {emote} на {delta|time}",
+        "addedManyTemporary": "susgeeOK ({platform}) Добавлены на {delta|time}: {emotes}",
+        "permanent": "susgeeOK ({platform}) {emote} теперь остаётся навсегда",
+        "expired": "susgeeNoted ({platform}) Временные эмоуты удалены: {emotes}"
     },
     "jiltv": {
         "error": {

@@ -385,11 +385,6 @@
         "prestigeAvailable": "Tienes suficientes Botties para el siguiente Prestige. El Prestige {prestige} cuesta {cost|number} Botties",
         "treasureChest": "🎁 ¡Has encontrado un cofre del tesoro! ¡Recibes {bonus} Botties!"
     },
-    "bottiesBan": {
-        "admin": "susgeeDank No puedes banear a un admin de Botties",
-        "ban": "susgeeOK {user|antiPing} ha sido baneado de Botties",
-        "unban": "susgeeOK {user|antiPing} ya no está baneado de Botties"
-    },
     "channel": {
         "joined": "susgeeOK canal {channel} unido",
         "parted": "canal {channel} abandonado",
@@ -477,25 +472,15 @@
             "noSubscriptions": "(el streamer tiene que iniciar sesión en susgee.dev)"
         }
     },
-    "deleteSuggest": {
-        "botInfo": "la sugerencia con id {id} (texto: {text}) ha sido eliminada por {user|antiPing}",
-        "entryDeleted": "la sugerencia con el id {id} de {user|antiPing} ha sido eliminada",
-        "entryNotFound": "no hay ninguna sugerencia con el id {id} en la base de datos",
-        "error": "no tienes permiso para eliminar la sugerencia con el id {id}"
-    },
     "discord": {
         "link": "susgeeBot échale un ojo a nuestro discord susgeePoint {link}"
     },
     "eCount": {
-        "entry": "{emote} se ha usado {count|plural(one|vez, other|veces)} en el canal {channel|antiPing}",
+        "channel": "{emote} se ha usado {count|plural(one|vez, other|veces)} en el canal {channel|antiPing}",
+        "channelToday": "el emote {emote} se ha usado {count|plural(one|vez, other|veces)} hoy en el canal {channel|antiPing}",
+        "user": "{user|antiPing} usó el emote {emote} {count|plural(one|vez, other|veces)} en el canal {channel|antiPing}",
+        "userToday": "{user|antiPing} usó el emote {emote} {count|plural(one|vez, other|veces)} hoy en el canal {channel|antiPing}",
         "noEntries": "susgeeDank no se encontraron entradas en la base de datos"
-    },
-    "eCountToday": {
-        "entry": "el emote {emote} se ha usado {count|plural(one|vez, other|veces)} hoy en el canal {channel|antiPing}",
-        "noEntries": "susgeeDank no se encontraron entradas de hoy en la base de datos"
-    },
-    "eCountUser": {
-        "entry": "{user|antiPing} usó el emote {emote} {entries|plural(one|vez, other|veces)} en el canal {channel|antiPing}"
     },
     "eLast": {
         "entry": "el emote {emote} se usó por última vez el {date} en el canal {channel|antiPing} (hace {delta|time})",
@@ -673,10 +658,6 @@
         "success": "{user|antiPing} es {type|include} en {count|plural(one|canal rastreado, other|canales rastreados)} susgeePoint {link}",
         "vip": "vip"
     },
-    "maersuggest": {
-        "error": "susgeeDank mensaje no enviado",
-        "success": "BabyRage"
-    },
     "mass": {
         "noChatter": "susgeeDank no se pudieron obtener los chatters de {channel|antiPing}"
     },
@@ -684,13 +665,9 @@
         "noEntries": "susgeeDank {user|antiPing} nunca ha chateado en {channel|antiPing}",
         "success": "mensaje más enviado de {user|antiPing} en el canal {channel|antiPing}",
         "message": "mensaje: {message}",
-        "count": "{count|plural(one|vez, other|veces)}"
-    },
-    "mostSentChannel": {
-        "noEntries": "susgeeDank no se ha encontrado ningún mensaje en {channel|antiPing} para {delta|include}",
-        "success": "mensaje más enviado {delta|include} en {channel|antiPing}",
-        "message": "mensaje: {message}",
-        "count": "{count|plural(one|vez, other|veces)}"
+        "count": "{count|plural(one|vez, other|veces)}",
+        "noChannelEntries": "susgeeDank no se ha encontrado ningún mensaje en {channel|antiPing} para {delta|include}",
+        "channelSuccess": "mensaje más enviado {delta|include} en {channel|antiPing}"
     },
     "myReminder": {
         "noEntries": "susgeeDank no tienes ningún recordatorio pendiente",
@@ -950,10 +927,7 @@
             "implemented": "implementada"
         },
         "maxEntries": "susgeeDank no puedes enviar más de 5 sugerencias al día",
-        "noEntries": "susgeeDank no se encontraron sugerencias en la base de datos",
-        "notFound": "susgeeDank no se encontró ninguna sugerencia con el id {id}",
         "notification": "susgeeOK la sugerencia \"{text}\" ha sido {action|include}",
-        "response": "susgeeOK la sugerencia {id} de {user|antiPing} ha sido {action|include}",
         "success": "susgeeOK tu sugerencia/petición se ha guardado y se procesará a mano (id: {id})"
     },
     "topBans": {
@@ -1167,7 +1141,8 @@
             "description": "apunta al dashboard del canal, donde se configuran los mensajes de cumpleaños"
         },
         "birthdays": {
-            "description": "devuelve todos los cumpleaños guardados en el canal actual"
+            "description": "devuelve todos los cumpleaños guardados en el canal actual, o los próximos con next",
+            "usage": "(next)"
         },
         "blow": {
             "description": "💨 🎈"
@@ -1181,10 +1156,6 @@
         },
         "botties": {
             "description": "minijuego de botties"
-        },
-        "bottiesBan": {
-            "usage": "<usuario>",
-            "description": "banea a un usuario de usar botties"
         },
         "channel": {
             "usage": "[join | rejoin | part] <canal>",
@@ -1260,10 +1231,6 @@
                 "disabled": "Crea el comando desactivado"
             }
         },
-        "deleteSuggest": {
-            "usage": "<id>",
-            "description": "elimina una sugerencia"
-        },
         "discord": {
             "description": "envía el enlace a nuestro servidor de discord"
         },
@@ -1280,15 +1247,11 @@
         },
         "eCount": {
             "usage": "<emote> <canal>",
-            "description": "muestra cuántas veces se ha usado un emote en un canal"
-        },
-        "eCountToday": {
-            "usage": "<emote> <canal>",
-            "description": "muestra cuántas veces se ha usado un emote en un canal hoy"
-        },
-        "eCountUser": {
-            "usage": "<emote> <usuario> <canal>",
-            "description": "muestra cuántas veces un usuario ha usado un emote en un canal"
+            "description": "muestra cuántas veces se ha usado un emote en un canal",
+            "flags": {
+                "user": "Solo mensajes de este usuario",
+                "today": "Solo hoy"
+            }
         },
         "eLast": {
             "usage": "<emote> <canal>",
@@ -1304,11 +1267,10 @@
         },
         "emoteSet": {
             "usage": "<canal>",
-            "description": "muestra información sobre el emote-set actual de (7TV)"
-        },
-        "emoteSets": {
-            "usage": "<canal>",
-            "description": "muestra información sobre todos los emote-sets de (7TV) de un canal"
+            "description": "muestra información sobre el emote-set actual de (7TV)",
+            "flags": {
+                "all": "Todos los emote-sets del canal"
+            }
         },
         "eSearch": {
             "usage": "[bttv | ffz | seventv | jiltv] <emote>",
@@ -1413,7 +1375,8 @@
             "description": "devuelve el último timeout registrado de un usuario en un canal"
         },
         "leaderboard": {
-            "description": "muestra el ranking del minijuego de botties"
+            "description": "muestra el ranking del minijuego de botties",
+            "usage": "(prestige | treasure | losers)"
         },
         "lines": {
             "usage": "[today | yesterday | month | year | alltime] <canal>",
@@ -1443,13 +1406,6 @@
             "usage": "<usuario> <canal>",
             "description": "envía un enlace a los logs de un usuario en un canal"
         },
-        "loserboard": {
-            "description": "muestra el ranking de perdedores del minijuego de botties"
-        },
-        "maersuggest": {
-            "usage": "<texto>",
-            "description": "BabyRage marceeeeel"
-        },
         "mass": {
             "usage": "<Texto>",
             "description": "Menciona a todos los usuarios del canal"
@@ -1475,11 +1431,10 @@
         },
         "mostSent": {
             "usage": "<usuario> <canal>",
-            "description": "devuelve el mensaje más enviado de un usuario en un canal"
-        },
-        "mostSentChannel": {
-            "usage": "[alltime | today | yesterday | month] <canal>",
-            "description": "devuelve el mensaje más enviado de un canal"
+            "description": "devuelve el mensaje más enviado de un usuario en un canal",
+            "flags": {
+                "channel": "El mensaje más enviado de todo el canal, opcionalmente con periodo: today, yesterday, month, alltime"
+            }
         },
         "myBible": {
             "description": "muestra todos tus textos de la base de datos bible"
@@ -1517,9 +1472,6 @@
             "flags": {
                 "in": "Cambia las notificaciones de otro canal donde eres mod"
             }
-        },
-        "nextBirthday": {
-            "description": "muestra los próximos cumpleaños"
         },
         "optOut": {
             "description": "te da de baja de ser el objetivo de uno o todos los comandos",
@@ -1663,10 +1615,6 @@
             "usage": "<texto>",
             "description": "sugiere una función o reporta un bug"
         },
-        "suggestion": {
-            "usage": "[approve | finish | deletesilent] <id> o list",
-            "description": "gestiona sugerencias"
-        },
         "copySet": {
             "usage": "<canal / id de emote-set>",
             "description": "copia un emote-set a un set nuevo y lo activa"
@@ -1784,10 +1732,6 @@
         "autopresence": {
             "description": "Actualiza tus cosmetics de 7TV automáticamente."
         },
-        "error": {
-            "usage": "[finish | delete] <ID> o lista",
-            "description": "gestionar los errores almacenados"
-        },
         "setTitle": {
             "usage": "[nuevo título]",
             "description": "Muestra o cambia el título del stream"
@@ -1887,7 +1831,8 @@
                 "ffz": "En FFZ",
                 "jiltv": "En JilTV",
                 "source": "Plataforma (7tv, bttv, ffz, jiltv) o canal de donde viene el emote",
-                "in": "Ejecuta la acción en otros canales, varios separados por comas (solo admins)"
+                "in": "Ejecuta la acción en otros canales, varios separados por comas (solo admins)",
+                "for": "Elimina el emote de nuevo tras este tiempo, p. ej. 1d"
             }
         },
         "decoration": {
@@ -4843,7 +4788,8 @@
             "channel": "un nombre de canal",
             "users": "una lista de nombres, separados por comas",
             "platform": "7tv, bttv, ffz o jiltv",
-            "source": "una plataforma o un nombre de canal"
+            "source": "una plataforma o un nombre de canal",
+            "duration": "una duración entre 5m y 30d, como 30m, 2h, 1d o 1w"
         }
     },
     "stream": {
@@ -5093,7 +5039,8 @@
             "undoRemoved": "Eliminados: {emotes}",
             "undoAdded": "Añadidos de nuevo: {emotes}",
             "undoRenamed": "Nombre restaurado: {emotes}",
-            "undoSkipped": "No es posible: {emotes}"
+            "undoSkipped": "No es posible: {emotes}",
+            "permanent": "Ahora permanentes: {emotes}"
         },
         "noRights": "No tienes permisos de editor de ({platform}) en este canal. @{streamer} puede añadirte con el comando {prefix}7tveditor {user} susgeeOK",
         "notConnected": "susgeeDank ({platform}) no está conectado en este canal. El streamer puede hacerlo en el dashboard: {url}",
@@ -5105,7 +5052,11 @@
             "nothing": "susgeeDank Nada que deshacer en las últimas {hours} horas",
             "failed": "susgeeDank ({platform}) Esta acción ya no se puede deshacer",
             "done": "susgeeOK ({platform}) Deshecho"
-        }
+        },
+        "addedTemporary": "susgeeOK ({platform}) Emote {emote} añadido durante {delta|time}",
+        "addedManyTemporary": "susgeeOK ({platform}) Añadidos durante {delta|time}: {emotes}",
+        "permanent": "susgeeOK ({platform}) {emote} ahora es permanente",
+        "expired": "susgeeNoted ({platform}) Emotes temporales eliminados: {emotes}"
     },
     "jiltv": {
         "error": {

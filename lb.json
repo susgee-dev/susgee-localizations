@@ -385,11 +385,6 @@
         "prestigeAvailable": "du hues genuch botties fir dat nächst prestige. prestige {prestige} kascht {cost|number} botties",
         "treasureChest": "🎁 du hues eng schatzkëscht fonnt! du kritt {bonus} botties!"
     },
-    "bottiesBan": {
-        "admin": "susgeeDank du kanns keen admin vun de botties spären",
-        "ban": "susgeeOK {user|antiPing} gouf vun de botties gespaart",
-        "unban": "susgeeOK {user|antiPing} ass net méi vun de botties gespaart"
-    },
     "channel": {
         "joined": "susgeeOK kanal {channel} bäigetrueden",
         "parted": "kanal {channel} verlooss",
@@ -477,25 +472,15 @@
             "noSubscriptions": "(streamer muss sech op susgee.dev aloggen)"
         }
     },
-    "deleteSuggest": {
-        "botInfo": "de virschlag mat id {id} (text: {text}) gouf vun {user|antiPing} geläscht",
-        "entryDeleted": "virschlag mat der id {id} vun {user|antiPing} gouf geläscht",
-        "entryNotFound": "et gëtt kee virschlag mat der id {id} an der datenbank",
-        "error": "du hues keng berechtegung, de virschlag mat der id {id} ze läschen"
-    },
     "discord": {
         "link": "susgeeBot kuck op eisem discord eriwwer susgeePoint {link}"
     },
     "eCount": {
-        "entry": "{emote} gouf {count|plural(one|kéier, other|mol)} am kanal {channel|antiPing} benotzt",
+        "channel": "{emote} gouf {count|plural(one|kéier, other|mol)} am kanal {channel|antiPing} benotzt",
+        "channelToday": "d'emote {emote} gouf haut {count|plural(one|kéier, other|mol)} am kanal {channel|antiPing} benotzt",
+        "user": "{user|antiPing} huet d'emote {emote} {count|plural(one|kéier, other|mol)} am kanal {channel|antiPing} benotzt",
+        "userToday": "{user|antiPing} huet d'emote {emote} haut {count|plural(one|kéier, other|mol)} am kanal {channel|antiPing} benotzt",
         "noEntries": "susgeeDank keng enträg an der datenbank fonnt"
-    },
-    "eCountToday": {
-        "entry": "d'emote {emote} gouf haut {count|plural(one|kéier, other|mol)} am kanal {channel|antiPing} benotzt",
-        "noEntries": "susgeeDank keng enträg fir haut an der datenbank fonnt"
-    },
-    "eCountUser": {
-        "entry": "{user|antiPing} huet d'emote {emote} {entries|plural(one|kéier, other|mol)} am kanal {channel|antiPing} benotzt"
     },
     "eLast": {
         "entry": "emote {emote} gouf fir d'lescht den {date} am kanal {channel|antiPing} benotzt (virun {delta|time})",
@@ -673,10 +658,6 @@
         "success": "{user|antiPing} ass {type|include} an {count|plural(one|getrackte kanal, other|getrackte kanäl)} susgeePoint {link}",
         "vip": "vip"
     },
-    "maersuggest": {
-        "error": "susgeeDank noriicht net geschéckt",
-        "success": "BabyRage"
-    },
     "mass": {
         "noChatter": "susgeeDank chatter fir {channel|antiPing} konnten net geluede ginn"
     },
@@ -684,13 +665,9 @@
         "noEntries": "susgeeDank {user|antiPing} huet nach ni zu {channel|antiPing} geschwat",
         "success": "am meeschte geschéckt noriicht vun {user|antiPing} am kanal {channel|antiPing}",
         "message": "noriicht: {message}",
-        "count": "{count|plural(one|kéier, other|mol)}"
-    },
-    "mostSentChannel": {
-        "noEntries": "susgeeDank keng noriicht zu {channel|antiPing} {delta|include} fonnt",
-        "success": "am meeschte geschéckt noriicht {delta|include} zu {channel|antiPing}",
-        "message": "noriicht: {message}",
-        "count": "{count|plural(one|kéier, other|mol)}"
+        "count": "{count|plural(one|kéier, other|mol)}",
+        "noChannelEntries": "susgeeDank keng noriicht zu {channel|antiPing} {delta|include} fonnt",
+        "channelSuccess": "am meeschte geschéckt noriicht {delta|include} zu {channel|antiPing}"
     },
     "myReminder": {
         "noEntries": "susgeeDank du hues keng oppe reminder",
@@ -950,10 +927,7 @@
             "implemented": "ëmgesat"
         },
         "maxEntries": "susgeeDank du kanns net méi wéi 5 virschléi pro dag arechen",
-        "noEntries": "susgeeDank keng virschléi an der datenbank fonnt",
-        "notFound": "susgeeDank kee virschlag mat der id {id} fonnt",
         "notification": "susgeeOK virschlag \"{text}\" gouf {action|include}",
-        "response": "susgeeOK virschlag {id} vun {user|antiPing} gouf {action|include}",
         "success": "susgeeOK däi virschlag/däin ufro gouf gespäichert a gëtt manuell beaarbecht (id: {id})"
     },
     "topBans": {
@@ -1167,7 +1141,8 @@
             "description": "weist op d'dashboard vum kanal, wou gebuertsdagsnoriichte agestallt ginn"
         },
         "birthdays": {
-            "description": "gëtt all gespäichert gebuertsdeeg am aktuellen kanal zeréck"
+            "description": "gëtt all gespäichert gebuertsdeeg am aktuellen kanal zeréck, oder mat next déi nächst",
+            "usage": "(next)"
         },
         "blow": {
             "description": "💨 🎈"
@@ -1181,10 +1156,6 @@
         },
         "botties": {
             "description": "botties mini-spill"
-        },
-        "bottiesBan": {
-            "usage": "<notzer>",
-            "description": "spärt en notzer vun de botties"
         },
         "channel": {
             "usage": "[join | rejoin | part] <kanal>",
@@ -1260,10 +1231,6 @@
                 "disabled": "command ausgeschalt uleeën"
             }
         },
-        "deleteSuggest": {
-            "usage": "<id>",
-            "description": "läscht e virschlag"
-        },
         "discord": {
             "description": "schéckt de link op eisen discord"
         },
@@ -1280,15 +1247,11 @@
         },
         "eCount": {
             "usage": "<emote> <kanal>",
-            "description": "weist wéi oft en emote an engem kanal benotzt gouf"
-        },
-        "eCountToday": {
-            "usage": "<emote> <kanal>",
-            "description": "weist wéi oft en emote haut an engem kanal benotzt gouf"
-        },
-        "eCountUser": {
-            "usage": "<emote> <notzer> <kanal>",
-            "description": "weist wéi oft en notzer en emote an engem kanal benotzt huet"
+            "description": "weist wéi oft en emote an engem kanal benotzt gouf",
+            "flags": {
+                "user": "nëmme noriichte vun dësem notzer",
+                "today": "nëmmen haut"
+            }
         },
         "eLast": {
             "usage": "<emote> <kanal>",
@@ -1304,11 +1267,10 @@
         },
         "emoteSet": {
             "usage": "<kanal>",
-            "description": "weist informatiounen iwwer dat aktuellt (7TV) emote-set"
-        },
-        "emoteSets": {
-            "usage": "<kanal>",
-            "description": "weist informatiounen iwwer all (7TV) emote-sets vun engem kanal"
+            "description": "weist informatiounen iwwer dat aktuellt (7TV) emote-set",
+            "flags": {
+                "all": "all emote-sets vum kanal"
+            }
         },
         "eSearch": {
             "usage": "[bttv | ffz | seventv | jiltv] <emote>",
@@ -1413,7 +1375,8 @@
             "description": "gëtt de lëschte geloggten timeout vun engem notzer an engem kanal zeréck"
         },
         "leaderboard": {
-            "description": "weist d'leaderboard vum botties mini-spill"
+            "description": "weist d'leaderboard vum botties mini-spill",
+            "usage": "(prestige | treasure | losers)"
         },
         "lines": {
             "usage": "[today | yesterday | month | year | alltime] <kanal>",
@@ -1443,13 +1406,6 @@
             "usage": "<notzer> <kanal>",
             "description": "schéckt e link op user-logs an engem kanal"
         },
-        "loserboard": {
-            "description": "weist d'loserboard vum botties mini-spill"
-        },
-        "maersuggest": {
-            "usage": "<text>",
-            "description": "BabyRage marceeeeel"
-        },
         "mass": {
             "usage": "<Text>",
             "description": "pingt all notzer am kanal"
@@ -1475,11 +1431,10 @@
         },
         "mostSent": {
             "usage": "<notzer> <kanal>",
-            "description": "gëtt déi am meeschte geschéckt noriicht vun engem notzer an engem kanal zeréck"
-        },
-        "mostSentChannel": {
-            "usage": "[alltime | today | yesterday | month] <kanal>",
-            "description": "gëtt déi am meeschte geschéckt noriicht an engem kanal zeréck"
+            "description": "gëtt déi am meeschte geschéckt noriicht vun engem notzer an engem kanal zeréck",
+            "flags": {
+                "channel": "déi am meeschte geschéckt noriicht am ganze kanal, optional mat zäitraum: today, yesterday, month, alltime"
+            }
         },
         "myBible": {
             "description": "weist all texter vun dir an der bibel-datenbank"
@@ -1517,9 +1472,6 @@
             "flags": {
                 "in": "ännert d'benoriichtegunge vun engem anere kanal, wou s du mod bass"
             }
-        },
-        "nextBirthday": {
-            "description": "weist déi nächst gebuertsdeeg"
         },
         "optOut": {
             "description": "mellt dech of, vun engem oder all commands getraff ze ginn",
@@ -1663,10 +1615,6 @@
             "usage": "<text>",
             "description": "proposéiert e feature oder mellt e bug"
         },
-        "suggestion": {
-            "usage": "[approve | finish | deletesilent] <id> oder list",
-            "description": "geréiert virschléi"
-        },
         "copySet": {
             "usage": "<kanal / emote-set id>",
             "description": "kopéiert en emote-set an en neit set an aktivéiert et"
@@ -1784,10 +1732,6 @@
         "autopresence": {
             "description": "aktualiséiert deng 7TV cosmetics automatesch."
         },
-        "error": {
-            "usage": "[finish | delete] <ID> oder Lëscht",
-            "description": "Gespäichert Feeler verwalten"
-        },
         "setTitle": {
             "usage": "[neien titel]",
             "description": "weist oder ännert de stream-titel"
@@ -1887,7 +1831,8 @@
                 "ffz": "op FFZ",
                 "jiltv": "op JilTV",
                 "source": "plattform (7tv, bttv, ffz, jiltv) oder kanal, vun deem d'emote kënnt",
-                "in": "féiert d'aktioun an anere kanäl aus, e puer mat komma getrennt (nëmmen admins)"
+                "in": "féiert d'aktioun an anere kanäl aus, e puer mat komma getrennt (nëmmen admins)",
+                "for": "hëlt d'emote no dëser zäit erëm ewech, z. B. 1d"
             }
         },
         "decoration": {
@@ -4843,7 +4788,8 @@
             "channel": "e Kanalnumm",
             "users": "eng Lëscht vun Nimm, mat Kommae getrennt",
             "platform": "7tv, bttv, ffz oder jiltv",
-            "source": "eng Plattform oder e Kanalnumm"
+            "source": "eng Plattform oder e Kanalnumm",
+            "duration": "eng dauer tëscht 5m an 30d, wéi 30m, 2h, 1d oder 1w"
         }
     },
     "stream": {
@@ -5093,7 +5039,8 @@
             "undoRemoved": "ewechgeholl: {emotes}",
             "undoAdded": "erëm dobäigesat: {emotes}",
             "undoRenamed": "zeréck ëmbenannt: {emotes}",
-            "undoSkipped": "net méiglech: {emotes}"
+            "undoSkipped": "net méiglech: {emotes}",
+            "permanent": "elo dauerhaft: {emotes}"
         },
         "noRights": "du hues keng ({platform}) editor-rechter an dësem kanal. @{streamer} kann dech mam command {prefix}7tveditor {user} dobäisetzen susgeeOK",
         "notConnected": "susgeeDank ({platform}) ass an dësem kanal net verbonnen. de broadcaster kann dat am dashboard maachen: {url}",
@@ -5105,7 +5052,11 @@
             "nothing": "susgeeDank näischt réckgängeg ze maachen an de leschten {hours} stonnen",
             "failed": "susgeeDank ({platform}) dës aktioun kann net méi réckgängeg gemaach ginn",
             "done": "susgeeOK ({platform}) réckgängeg gemaach"
-        }
+        },
+        "addedTemporary": "susgeeOK ({platform}) emote {emote} fir {delta|time} dobäigesat",
+        "addedManyTemporary": "susgeeOK ({platform}) fir {delta|time} dobäigesat: {emotes}",
+        "permanent": "susgeeOK ({platform}) {emote} bleift elo dauerhaft",
+        "expired": "susgeeNoted ({platform}) temporär emotes ewechgeholl: {emotes}"
     },
     "jiltv": {
         "error": {

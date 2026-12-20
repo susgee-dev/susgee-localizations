@@ -385,11 +385,6 @@
         "prestigeAvailable": "You have enough Botties for the next Prestige. Prestige {prestige} costs {cost|number} Botties",
         "treasureChest": "🎁 You found a treasure chest! You receive {bonus} Botties!"
     },
-    "bottiesBan": {
-        "admin": "susgeeDank You cannot ban an admin from Botties",
-        "ban": "susgeeOK {user|antiPing} has been banned from Botties",
-        "unban": "susgeeOK {user|antiPing} is no longer banned from Botties"
-    },
     "channel": {
         "joined": "susgeeOK channel {channel} joined",
         "parted": "channel {channel} parted",
@@ -477,25 +472,15 @@
             "noSubscriptions": "(streamer has to log in on susgee.dev)"
         }
     },
-    "deleteSuggest": {
-        "botInfo": "the suggestion with id {id} (text: {text}) has been deleted by {user|antiPing}",
-        "entryDeleted": "suggestion with the id {id} from {user|antiPing} has been deleted",
-        "entryNotFound": "there is no suggestion with the id {id} in the database",
-        "error": "you do not have permission to delete the suggestion with the id {id}"
-    },
     "discord": {
         "link": "susgeeBot check out our discord susgeePoint {link}"
     },
     "eCount": {
-        "entry": "{emote} has been used {count|plural(one|time, other|times)} in channel {channel|antiPing}",
+        "channel": "{emote} has been used {count|plural(one|time, other|times)} in channel {channel|antiPing}",
+        "channelToday": "the emote {emote} has been used {count|plural(one|time, other|times)} today in the channel {channel|antiPing}",
+        "user": "{user|antiPing} used the emote {emote} {count|plural(one|time, other|times)} in the channel {channel|antiPing}",
+        "userToday": "{user|antiPing} used the emote {emote} {count|plural(one|time, other|times)} today in the channel {channel|antiPing}",
         "noEntries": "susgeeDank no entries found in the database"
-    },
-    "eCountToday": {
-        "entry": "the emote {emote} has been used {count|plural(one|time, other|times)} today in the channel {channel|antiPing}",
-        "noEntries": "susgeeDank no entries for today found in the database"
-    },
-    "eCountUser": {
-        "entry": "{user|antiPing} used the emote {emote} {entries|plural(one|time, other|times)} in the channel {channel|antiPing}"
     },
     "eLast": {
         "entry": "emote {emote} was last used on {date} in channel {channel|antiPing} ({delta|time} ago)",
@@ -673,10 +658,6 @@
         "success": "{user|antiPing} is {type|include} in {count|plural(one|tracked channel, other|tracked channels)} susgeePoint {link}",
         "vip": "vip"
     },
-    "maersuggest": {
-        "error": "susgeeDank message not sent",
-        "success": "BabyRage"
-    },
     "mass": {
         "noChatter": "susgeeDank failed to fetch chatters for {channel|antiPing}"
     },
@@ -684,13 +665,9 @@
         "noEntries": "susgeeDank {user|antiPing} has never chatted in {channel|antiPing}",
         "success": "most sent message from {user|antiPing} in channel {channel|antiPing}",
         "message": "message: {message}",
-        "count": "{count|plural(one|time, other|times)}"
-    },
-    "mostSentChannel": {
-        "noEntries": "susgeeDank haven't found any message in {channel|antiPing} for {delta|include}",
-        "success": "most sent message {delta|include} in {channel|antiPing}",
-        "message": "message: {message}",
-        "count": "{count|plural(one|time, other|times)}"
+        "count": "{count|plural(one|time, other|times)}",
+        "noChannelEntries": "susgeeDank haven't found any message in {channel|antiPing} for {delta|include}",
+        "channelSuccess": "most sent message {delta|include} in {channel|antiPing}"
     },
     "myReminder": {
         "noEntries": "susgeeDank you have no pending reminder",
@@ -950,10 +927,7 @@
             "implemented": "implemented"
         },
         "maxEntries": "susgeeDank you cannot submit more than 5 suggestions per day",
-        "noEntries": "susgeeDank no suggestions found in the database",
-        "notFound": "susgeeDank no suggestion found with the id {id}",
         "notification": "susgeeOK suggestion \"{text}\" has been {action|include}",
-        "response": "susgeeOK suggestion {id} from {user|antiPing} has been {action|include}",
         "success": "susgeeOK your suggestion/request has been saved and will be processed manually (id: {id})"
     },
     "topBans": {
@@ -1167,7 +1141,8 @@
             "description": "points to the channel dashboard, where birthday messages are set up"
         },
         "birthdays": {
-            "description": "returns all stored birthdays in the current channel"
+            "description": "returns all stored birthdays in the current channel, or the upcoming ones with next",
+            "usage": "(next)"
         },
         "blow": {
             "description": "💨 🎈"
@@ -1181,10 +1156,6 @@
         },
         "botties": {
             "description": "botties mini-game"
-        },
-        "bottiesBan": {
-            "usage": "<user>",
-            "description": "bans a user from using botties"
         },
         "channel": {
             "usage": "[join | rejoin | part] <channel>",
@@ -1260,10 +1231,6 @@
                 "disabled": "Create the command turned off"
             }
         },
-        "deleteSuggest": {
-            "usage": "<id>",
-            "description": "deletes a suggestion"
-        },
         "discord": {
             "description": "sends the link to our discord server"
         },
@@ -1280,15 +1247,11 @@
         },
         "eCount": {
             "usage": "<emote> <channel>",
-            "description": "shows how often an emote has been used in a channel"
-        },
-        "eCountToday": {
-            "usage": "<emote> <channel>",
-            "description": "shows how often an emote has been used in a channel today"
-        },
-        "eCountUser": {
-            "usage": "<emote> <user> <channel>",
-            "description": "shows how often an emote has been used by a user in a channel"
+            "description": "shows how often an emote has been used in a channel",
+            "flags": {
+                "user": "Only messages from this user",
+                "today": "Only today"
+            }
         },
         "eLast": {
             "usage": "<emote> <channel>",
@@ -1304,11 +1267,10 @@
         },
         "emoteSet": {
             "usage": "<channel>",
-            "description": "shows information about the current (7TV) emote-set"
-        },
-        "emoteSets": {
-            "usage": "<channel>",
-            "description": "shows information about all (7TV) emote-sets from a channel"
+            "description": "shows information about the current (7TV) emote-set",
+            "flags": {
+                "all": "All emote sets of the channel"
+            }
         },
         "eSearch": {
             "usage": "[bttv | ffz | seventv | jiltv] <emote>",
@@ -1413,7 +1375,8 @@
             "description": "returns the last logged timeout of a user in a channel"
         },
         "leaderboard": {
-            "description": "displays the leaderboard of the botties mini-game"
+            "description": "displays the leaderboard of the botties mini-game",
+            "usage": "(prestige | treasure | losers)"
         },
         "lines": {
             "usage": "[today | yesterday | month | year | alltime] <channel>",
@@ -1443,13 +1406,6 @@
             "usage": "<user> <channel>",
             "description": "sends a link to user-logs in a channel"
         },
-        "loserboard": {
-            "description": "displays the loserboard of the botties mini-game"
-        },
-        "maersuggest": {
-            "usage": "<text>",
-            "description": "BabyRage marceeeeel"
-        },
         "mass": {
             "usage": "<Text>",
             "description": "Pings every user in the channel"
@@ -1475,11 +1431,10 @@
         },
         "mostSent": {
             "usage": "<user> <channel>",
-            "description": "returns the most-sent message of a user in a channel"
-        },
-        "mostSentChannel": {
-            "usage": "[alltime | today | yesterday | month] <channel>",
-            "description": "returns the most-sent message in a channel"
+            "description": "returns the most-sent message of a user in a channel",
+            "flags": {
+                "channel": "Most sent message of the whole channel, optionally with a period: today, yesterday, month, alltime"
+            }
         },
         "myBible": {
             "description": "displays all texts from you in the bible database"
@@ -1517,9 +1472,6 @@
             "flags": {
                 "in": "Changes the notifications of another channel where you are a mod"
             }
-        },
-        "nextBirthday": {
-            "description": "displays the upcoming birthdays"
         },
         "optOut": {
             "description": "opts you out of being targeted by one or all commands",
@@ -1663,10 +1615,6 @@
             "usage": "<text>",
             "description": "suggests a feature or reports a bug"
         },
-        "suggestion": {
-            "usage": "[approve | finish | deletesilent] <id> or list",
-            "description": "manages suggestions"
-        },
         "copySet": {
             "usage": "<channel / emote-set id>",
             "description": "copies an emote-set into a new set and activates it"
@@ -1784,10 +1732,6 @@
         "autopresence": {
             "description": "Updates your 7TV cosmetics automatically."
         },
-        "error": {
-            "usage": "[finish | delete] <ID> or list",
-            "description": "manage stored errors"
-        },
         "setTitle": {
             "usage": "[new title]",
             "description": "Shows or changes the stream title"
@@ -1887,7 +1831,8 @@
                 "ffz": "On FFZ",
                 "jiltv": "On JilTV",
                 "source": "Platform (7tv, bttv, ffz, jiltv) or the channel the emote comes from",
-                "in": "Runs the action in other channels, several separated by commas (admins only)"
+                "in": "Runs the action in other channels, several separated by commas (admins only)",
+                "for": "Removes the emote again after this time, e.g. 1d"
             }
         },
         "decoration": {
@@ -4843,7 +4788,8 @@
             "channel": "a channel name",
             "users": "a list of names, separated by commas",
             "platform": "7tv, bttv, ffz or jiltv",
-            "source": "a platform or a channel name"
+            "source": "a platform or a channel name",
+            "duration": "a duration between 5m and 30d, like 30m, 2h, 1d or 1w"
         }
     },
     "stream": {
@@ -5093,7 +5039,8 @@
             "undoRemoved": "Removed: {emotes}",
             "undoAdded": "Added back: {emotes}",
             "undoRenamed": "Renamed back: {emotes}",
-            "undoSkipped": "Not possible: {emotes}"
+            "undoSkipped": "Not possible: {emotes}",
+            "permanent": "Now permanent: {emotes}"
         },
         "noRights": "You don't have ({platform}) editor rights in this channel. @{streamer} can add you with the command {prefix}7tveditor {user} susgeeOK",
         "notConnected": "susgeeDank ({platform}) is not connected in this channel. The broadcaster can do that on the dashboard: {url}",
@@ -5105,7 +5052,11 @@
             "nothing": "susgeeDank Nothing to undo in the last {hours} hours",
             "failed": "susgeeDank ({platform}) This action can no longer be undone",
             "done": "susgeeOK ({platform}) Undone"
-        }
+        },
+        "addedTemporary": "susgeeOK ({platform}) Added emote {emote} for {delta|time}",
+        "addedManyTemporary": "susgeeOK ({platform}) Added for {delta|time}: {emotes}",
+        "permanent": "susgeeOK ({platform}) {emote} is now permanent",
+        "expired": "susgeeNoted ({platform}) Temporary emotes removed: {emotes}"
     },
     "jiltv": {
         "error": {
