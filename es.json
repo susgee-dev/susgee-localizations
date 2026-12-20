@@ -3123,6 +3123,7 @@
                     "escalation": "Escalado"
                 },
                 "values": {
+                    "on": "activado",
                     "off": "apagado",
                     "empty": "vacío",
                     "defaultText": "texto predeterminado",

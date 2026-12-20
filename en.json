@@ -3123,6 +3123,7 @@
                     "escalation": "Escalation"
                 },
                 "values": {
+                    "on": "on",
                     "off": "off",
                     "empty": "empty",
                     "defaultText": "default text",

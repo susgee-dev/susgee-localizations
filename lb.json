@@ -3123,6 +3123,7 @@
                     "escalation": "Eskalatioun"
                 },
                 "values": {
+                    "on": "un",
                     "off": "aus",
                     "empty": "eidel",
                     "defaultText": "standardtext",
