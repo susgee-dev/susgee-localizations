@@ -73,11 +73,11 @@
             "added": "добавлен {date|time} назад"
         },
         "editor": {
-            "added": "susgeeOK {user|antiPing} добавлен как редактор 7TV",
+            "added": "susgeeOK {user|antiPing} добавлен как редактор",
             "bot": "susgeeDank меня не нужно добавлять как редактора",
-            "list": "susgeeOK в этом канале эти пользователи — редакторы (7TV) для этого бота: {editors}",
+            "list": "susgeeOK в этом канале эти пользователи — редакторы этого бота: {editors}",
             "noChanges": "susgeeDank ничего не изменилось",
-            "noEntries": "susgeeDank в этом канале нет редакторов (7TV) для этого бота",
+            "noEntries": "susgeeDank в этом канале нет редакторов для этого бота",
             "removed": "susgeeOK {user|antiPing} убран из редакторов 7tv",
             "self": "susgeeDank себя добавлять как редактора не нужно"
         },
@@ -550,6 +550,11 @@
             "added": "(JilTV) добавлено: {kind} \"{name}\"",
             "removed": "(JilTV) удалено: {kind} \"{name}\"",
             "renamed": "(JilTV) переименовано: {kind} \"{oldName}\" → \"{newName}\""
+        },
+        "cyex": {
+            "added": "(cyex) добавлено: {kind} \"{name}\"",
+            "removed": "(cyex) удалено: {kind} \"{name}\"",
+            "renamed": "(cyex) {kind} \"{oldName}\" переименовано в \"{newName}\""
         }
     },
     "gpt": {
@@ -611,6 +616,8 @@
         "cat": {
             "badges": "бейджи (7TV)",
             "jiltvBadges": "бейджи (JilTV)",
+            "cyexPaints": "краски (cyex)",
+            "cyexBadges": "бейджи (cyex)",
             "botties": "botties",
             "commands": "Команды",
             "paints": "краски (7TV)",
@@ -698,6 +705,7 @@
         "types": {
             "7tv": "косметика 7TV / глобальные эмоуты",
             "jiltv": "изменения косметики JilTV",
+            "cyex": "изменения косметики cyex",
             "twitch": "глобальные эмоуты / бейджи Twitch",
             "blog": "обновления Twitch blog",
             "changelog": "обновления ченджлога Twitch",
@@ -1273,8 +1281,8 @@
             }
         },
         "eSearch": {
-            "usage": "[bttv | ffz | seventv | jiltv] <эмоут>",
-            "description": "ищет эмоут на bttv/ffz/7tv/jiltv по имени"
+            "usage": "[bttv | ffz | seventv | jiltv | cyex] <эмоут>",
+            "description": "ищет эмоут на bttv/ffz/7tv/jiltv/cyex по имени"
         },
         "eval": {
             "usage": "<код>",
@@ -1812,7 +1820,7 @@
         },
         "remove": {
             "description": "Удаляет эмоуты из канала",
-            "usage": "<эмоут> (<эмоут> …)"
+            "usage": "<эмоут> (<эмоут> …) или -leastused (<количество>)"
         },
         "rename": {
             "description": "Переименовывает эмоут в канале",
@@ -1830,9 +1838,12 @@
                 "bttv": "На BTTV",
                 "ffz": "На FFZ",
                 "jiltv": "На JilTV",
+                "cyex": "На cyex",
                 "source": "Платформа (7tv, bttv, ffz, jiltv) или канал, откуда эмоут",
                 "in": "Выполняет действие в других каналах, несколько через запятую (только админы)",
-                "for": "Удаляет эмоут через это время, например 1d"
+                "for": "Удаляет эмоут через это время, например 1d",
+                "leastused": "показывает реже всего используемые эмоуты за последние 30 дней (по умолчанию 5, максимум 25)",
+                "confirm": "действительно удаляет их (вместе с -leastused)"
             }
         },
         "decoration": {
@@ -1872,6 +1883,14 @@
         "undo": {
             "description": "Отменяет твоё последнее действие с эмоутами в этом канале, в течение двух часов",
             "usage": "(<пользователь>)"
+        },
+        "cyexSa": {
+            "usage": "<пользователь>",
+            "description": "Показывает, как долго пользователь подписан на cyex"
+        },
+        "cyexUser": {
+            "usage": "<пользователь>",
+            "description": "ищет пользователя на cyex"
         }
     },
     "whisper": {
@@ -2563,6 +2582,10 @@
                 "fontName": "Название шрифта:",
                 "fontNotFoundTitle": "Шрифт не найден",
                 "fontNotFoundMessage": "Запрошенный шрифт не существует"
+            },
+            "cyex": {
+                "paintMetaTitle": "Краска cyex \"{name}\"",
+                "subscriberOnly": "Только для подписчиков cyex"
             }
         },
         "common": {
@@ -2672,6 +2695,7 @@
             "affiliate": "Статус компаньона",
             "7tv": "Косметика 7TV и глобальные эмоуты",
             "jiltv": "косметика JilTV",
+            "cyex": "косметика cyex",
             "twitchglobals": "Глобальные эмоуты и бейджи Twitch",
             "blog": "Блог Twitch",
             "changelog": "Ченджлог Twitch",
@@ -3294,6 +3318,7 @@
                 "unknown": "Статус неизвестен",
                 "flagsHint": "Флаги вроде -7tv, -bttv или from:bttv работают как раньше, какая бы платформа тут ни стояла.",
                 "connect": "Подключить {platform}",
+                "connectSoon": "Подключение скоро появится",
                 "connected": "Подключено как {account}",
                 "disconnect": "Отключить",
                 "notConnected": "Не подключено",
@@ -3801,7 +3826,7 @@
             },
             "types": {
                 "title": "Типы",
-                "lead": "Тринадцать типов. Одни следят за конкретным каналом, остальные глобальные.",
+                "lead": "Четырнадцать типов. Одни следят за конкретным каналом, остальные глобальные.",
                 "headers": {
                     "type": "Тип",
                     "fires": "Срабатывает когда",
@@ -3821,11 +3846,12 @@
                     "live": "Стример выходит в эфир и снова уходит в оффлайн.",
                     "title": "Стример меняет название или категорию.",
                     "bans": "Кого-то перманентно банят в канале, за которым ты следишь.",
-                    "emotes": "Стример добавляет, удаляет или переименовывает эмоуты в своём наборе 7TV, BTTV, FFZ или JilTV.",
+                    "emotes": "Стример добавляет, удаляет или переименовывает эмоуты в своём наборе 7TV, BTTV, FFZ, JilTV или cyex.",
                     "subgift": "Тебе дарят сабгифт где угодно на Twitch.",
                     "affiliate": "Канал становится компаньоном Twitch.",
                     "7tv": "7TV меняет глобальные эмоуты, краски или бейджи.",
                     "jiltv": "JilTV добавляет, переименовывает или удаляет пейнты, бейджи, декорации или шрифты.",
+                    "cyex": "cyex добавляет, переименовывает или удаляет пейнты или бейджи.",
                     "twitchglobals": "Twitch меняет глобальные эмоуты или бейджи.",
                     "blog": "Twitch публикует новую статью в блоге.",
                     "changelog": "Обновляется ченджлог для разрабов Twitch.",
@@ -5062,7 +5088,15 @@
         "addedTemporary": "susgeeOK ({platform}) Добавлен эмоут {emote} на {delta|time}",
         "addedManyTemporary": "susgeeOK ({platform}) Добавлены на {delta|time}: {emotes}",
         "permanent": "susgeeOK ({platform}) {emote} теперь остаётся навсегда",
-        "expired": "susgeeNoted ({platform}) Временные эмоуты удалены: {emotes}"
+        "expired": "susgeeNoted ({platform}) Временные эмоуты удалены: {emotes}",
+        "leastUsed": {
+            "preview": "susgeeNoted ({platform}) реже всего за последние {days|plural(one|день, few|дня, many|дней, other|дня)}: {emotes}",
+            "partial": "(данные только за {days|plural(one|день, few|дня, many|дней, other|дня)})",
+            "confirm": "удалить: {command}",
+            "noData": "susgeeDank ({platform}) для этого канала ещё нет данных об использовании эмоутов",
+            "none": "susgeeDank ({platform}) нечего удалять, эмоуты, добавленные за последние {days|plural(one|день, few|дня, many|дней, other|дня)}, защищены",
+            "undo": "отменить: {command}"
+        }
     },
     "jiltv": {
         "error": {
@@ -5099,11 +5133,13 @@
         "name": "{kind|include}: {name}",
         "rarity": "редкость: {rarity|include}",
         "owned": "{owned|plural(one|владелец, few|владельца, many|владельцев, other|владельца)} ({percent|number}%)",
+        "owners": "{owned|plural(one|владелец, few|владельца, many|владельцев, other|владельца)}",
         "rank": "#{rank} по числу владельцев",
         "active": "{active|plural(one|пользователь носит, few|пользователя носят, many|пользователей носят, other|пользователя носят)}",
         "exclusive": "эксклюзив",
         "tradeLocked": "нельзя обменять",
         "tenure": "за {months|plural(one|месяц, few|месяца, many|месяцев, other|месяца)} поддержки",
+        "subscriber": "только для подписчиков cyex",
         "designers": "автор: {designers}",
         "none": "нет активных: {kind|include}",
         "notFound": "susgeeDank {kind|include} или пользователь не найден",
@@ -5144,6 +5180,27 @@
             "seen": "замечен с {count|plural(one|бейджем, few|бейджами, many|бейджами, other|бейджа)}",
             "recent": "последние: {badges}",
             "unseen": "пока не замечен с бейджем"
+        }
+    },
+    "cyex": {
+        "error": {
+            "notFound": "susgeeDank (cyex) эмоут {emote} не найден",
+            "forbidden": "susgeeDank Подключённый аккаунт (cyex) не может менять этот сет",
+            "rateLimit": "susgeeDank (cyex) лимит запросов, попробуй чуть позже",
+            "invalidName": "susgeeDank (cyex) не разрешает это имя",
+            "nameTaken": "susgeeDank В сете (cyex) уже есть это имя",
+            "duplicate": "susgeeDank Эмоут уже есть в сете (cyex)",
+            "full": "susgeeDank Сет (cyex) заполнен",
+            "notConnected": "susgeeDank (cyex) не подключён в этом канале, стример может подключить его в дашборде",
+            "noSet": "susgeeDank У этого канала нет активного сета эмоутов на (cyex)",
+            "api": "susgeeDank (cyex) выдал ошибку, попробуй чуть позже"
+        },
+        "sub": {
+            "never": "никогда не был подписан",
+            "streak": "{days|plural(one|день, few|дня, many|дней, other|дня)} подряд"
+        },
+        "user": {
+            "set": "набор эмоутов: {set}"
         }
     }
 }

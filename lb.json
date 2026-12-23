@@ -73,12 +73,12 @@
             "added": "dobäigesat virun {date|time}"
         },
         "editor": {
-            "added": "susgeeOK {user|antiPing} als (7TV) editor dobäigesat",
+            "added": "susgeeOK {user|antiPing} als editor dobäigesat",
             "bot": "susgeeDank du brauchs mech net als editor dobäizesetzen",
-            "list": "susgeeOK an dësem kanal sinn dës notzer (7TV) editeure fir dëse bot: {editors}",
+            "list": "susgeeOK an dësem kanal sinn dës notzer editeure fir dëse bot: {editors}",
             "noChanges": "susgeeDank keng ännerunge gemaach",
-            "noEntries": "susgeeDank dëse kanal huet keng (7TV) editeure fir dëse bot",
-            "removed": "susgeeOK {user|antiPing} als (7TV) editor ewechgeholl",
+            "noEntries": "susgeeDank dëse kanal huet keng editeure fir dëse bot",
+            "removed": "susgeeOK {user|antiPing} als editor ewechgeholl",
             "self": "susgeeDank du brauchs dech net selwer als editor dobäizesetzen"
         },
         "emote": {
@@ -550,6 +550,11 @@
             "added": "(JilTV) {kind} \"{name}\" gouf dobäigesat",
             "removed": "(JilTV) {kind} \"{name}\" gouf ewechgeholl",
             "renamed": "(JilTV) {kind} \"{oldName}\" gouf ëmbenannt an \"{newName}\""
+        },
+        "cyex": {
+            "added": "(cyex) {kind} \"{name}\" gouf dobäigesat",
+            "removed": "(cyex) {kind} \"{name}\" gouf ewechgeholl",
+            "renamed": "(cyex) {kind} \"{oldName}\" gouf ëmbenannt an \"{newName}\""
         }
     },
     "gpt": {
@@ -611,6 +616,8 @@
         "cat": {
             "badges": "(7TV) Badges",
             "jiltvBadges": "(JilTV) badges",
+            "cyexPaints": "(cyex) paints",
+            "cyexBadges": "(cyex) badges",
             "botties": "botties",
             "commands": "commands",
             "paints": "(7TV) Paints",
@@ -698,6 +705,7 @@
         "types": {
             "7tv": "7TV cosmetics / global emote-ännerungen",
             "jiltv": "JilTV cosmetics-ännerungen",
+            "cyex": "cyex cosmetics-ännerungen",
             "twitch": "Twitch global emote / badge-ännerungen",
             "blog": "Twitch blog-updates",
             "changelog": "Twitch changelog-updates",
@@ -1273,8 +1281,8 @@
             }
         },
         "eSearch": {
-            "usage": "[bttv | ffz | seventv | jiltv] <emote>",
-            "description": "sicht en emote op bttv/ffz/7tv/jiltv nom numm"
+            "usage": "[bttv | ffz | seventv | jiltv | cyex] <emote>",
+            "description": "sicht en emote op bttv/ffz/7tv/jiltv/cyex nom numm"
         },
         "eval": {
             "usage": "<code>",
@@ -1812,7 +1820,7 @@
         },
         "remove": {
             "description": "hëlt emotes aus dem kanal ewech",
-            "usage": "<emote> (<emote> …)"
+            "usage": "<emote> (<emote> …) oder -leastused (<zuel>)"
         },
         "rename": {
             "description": "benennt en emote am kanal ëm",
@@ -1830,9 +1838,12 @@
                 "bttv": "op BTTV",
                 "ffz": "op FFZ",
                 "jiltv": "op JilTV",
+                "cyex": "op cyex",
                 "source": "plattform (7tv, bttv, ffz, jiltv) oder kanal, vun deem d'emote kënnt",
                 "in": "féiert d'aktioun an anere kanäl aus, e puer mat komma getrennt (nëmmen admins)",
-                "for": "hëlt d'emote no dëser zäit erëm ewech, z. B. 1d"
+                "for": "hëlt d'emote no dëser zäit erëm ewech, z. B. 1d",
+                "leastused": "weist déi mannst benotzten emotes vun de leschten 30 deeg (standard 5, héchstens 25)",
+                "confirm": "hëlt se wierklech ewech (mat -leastused)"
             }
         },
         "decoration": {
@@ -1872,6 +1883,14 @@
         "undo": {
             "description": "mécht deng lëscht emote-aktioun an dësem kanal réckgängeg, bis zu zwou stonnen duerno",
             "usage": "(<notzer>)"
+        },
+        "cyexSa": {
+            "usage": "<notzer>",
+            "description": "weist, wéi laang en notzer op cyex abonnéiert ass"
+        },
+        "cyexUser": {
+            "usage": "<notzer>",
+            "description": "sicht en notzer op cyex"
         }
     },
     "whisper": {
@@ -2563,6 +2582,10 @@
                 "fontName": "Font-numm:",
                 "fontNotFoundTitle": "Font net fonnt",
                 "fontNotFoundMessage": "De gefrote font existéiert net"
+            },
+            "cyex": {
+                "paintMetaTitle": "cyex-paint \"{name}\"",
+                "subscriberOnly": "nëmme fir cyex-abonnenten"
             }
         },
         "common": {
@@ -2672,6 +2695,7 @@
             "affiliate": "Affiliate-status",
             "7tv": "7TV-Cosmetics & global Emotes",
             "jiltv": "JilTV cosmetics",
+            "cyex": "cyex cosmetics",
             "twitchglobals": "Twitch global Emotes & Badges",
             "blog": "Twitch-blog",
             "changelog": "Twitch-changelog",
@@ -3294,6 +3318,7 @@
                 "unknown": "status onbekannt",
                 "flagsHint": "flags wéi -7tv, -bttv oder from:bttv funktionéieren nach ëmmer, egal wéi eng plattform hei agestallt ass.",
                 "connect": "mat {platform} verbannen",
+                "connectSoon": "verbanne kënnt geschwënn",
                 "connected": "verbonnen als {account}",
                 "disconnect": "Trennen",
                 "notConnected": "net verbonnen",
@@ -3801,7 +3826,7 @@
             },
             "types": {
                 "title": "Typen",
-                "lead": "dräizéng typen. e puer kucken op ee bestëmmte kanal, de rest ass global.",
+                "lead": "véierzéng typen. e puer kucken op ee bestëmmte kanal, de rest ass global.",
                 "headers": {
                     "type": "Typ",
                     "fires": "léist aus, wann",
@@ -3821,11 +3846,12 @@
                     "live": "e streamer geet live, an erëm offline.",
                     "title": "e streamer ännert säin titel oder seng kategorie.",
                     "bans": "een gëtt an deem kanal, deen s du kucks, dauerhaft verbannt.",
-                    "emotes": "e streamer setzt emotes an säin 7TV-, BTTV-, FFZ- oder JilTV-set dobäi, hëlt se ewech oder benennt se ëm.",
+                    "emotes": "e streamer setzt emotes an säin 7TV-, BTTV-, FFZ-, JilTV- oder cyex-set dobäi, hëlt se ewech oder benennt se ëm.",
                     "subgift": "du kritt e subgift, iergendwou op Twitch.",
                     "affiliate": "e kanal gëtt Twitch-affiliate.",
                     "7tv": "7TV ännert seng global emotes, paints oder badges.",
                     "jiltv": "JilTV setzt paints, badges, decorations oder fonts dobäi, benennt se ëm oder hëlt se ewech.",
+                    "cyex": "cyex setzt paints oder badges dobäi, benennt se ëm oder hëlt se ewech.",
                     "twitchglobals": "Twitch ännert seng global emotes oder badges.",
                     "blog": "Twitch publizéiert en neie blog-artikel.",
                     "changelog": "den Twitch-entwéckler-changelog gëtt aktualiséiert.",
@@ -5062,7 +5088,15 @@
         "addedTemporary": "susgeeOK ({platform}) emote {emote} fir {delta|time} dobäigesat",
         "addedManyTemporary": "susgeeOK ({platform}) fir {delta|time} dobäigesat: {emotes}",
         "permanent": "susgeeOK ({platform}) {emote} bleift elo dauerhaft",
-        "expired": "susgeeNoted ({platform}) temporär emotes ewechgeholl: {emotes}"
+        "expired": "susgeeNoted ({platform}) temporär emotes ewechgeholl: {emotes}",
+        "leastUsed": {
+            "preview": "susgeeNoted ({platform}) am mannsten benotzt an de leschten {days|plural(one|dag, other|deeg)}: {emotes}",
+            "partial": "(eréischt {days|plural(one|dag, other|deeg)} daten)",
+            "confirm": "ewechhuele mat {command}",
+            "noData": "susgeeDank ({platform}) fir dëse kanal gëtt et nach keng emote-notzung",
+            "none": "susgeeDank ({platform}) näischt ewechzehuelen, emotes vun de leschten {days|plural(one|dag, other|deeg)} si geschützt",
+            "undo": "réckgängeg mat {command}"
+        }
     },
     "jiltv": {
         "error": {
@@ -5099,11 +5133,13 @@
         "name": "{kind|include}: {name}",
         "rarity": "raritéit: {rarity|include}",
         "owned": "{owned|plural(one|besëtzer, other|besëtzer)} ({percent|number}%)",
+        "owners": "{owned|plural(one|besëtzer, other|besëtzer)}",
         "rank": "#{rank} no besëtzer",
         "active": "{active|plural(one|notzer dréit et, other|notzer droen et)}",
         "exclusive": "exklusiv",
         "tradeLocked": "net handelbar",
         "tenure": "fir {months|plural(one|mount, other|méint)} support",
+        "subscriber": "nëmme fir cyex-abonnenten",
         "designers": "vun {designers}",
         "none": "keen {kind|include} aktiv",
         "notFound": "susgeeDank keen {kind|include} oder notzer fonnt",
@@ -5144,6 +5180,27 @@
             "seen": "mat {count|plural(one|badge, other|badges)} gesinn",
             "recent": "lescht: {badges}",
             "unseen": "nach mat kengem badge gesinn"
+        }
+    },
+    "cyex": {
+        "error": {
+            "notFound": "susgeeDank (cyex) emote {emote} net fonnt",
+            "forbidden": "susgeeDank de verbonnenen (cyex)-account däerf an dësem set näischt änneren",
+            "rateLimit": "susgeeDank (cyex) rate-limit erreecht, probéier et gläich nach eng kéier",
+            "invalidName": "susgeeDank (cyex) erlaabt dësen numm net",
+            "nameTaken": "susgeeDank am (cyex)-set gëtt et dësen numm schonn",
+            "duplicate": "susgeeDank den emote ass schonn am (cyex)-set",
+            "full": "susgeeDank den (cyex)-set ass voll",
+            "notConnected": "susgeeDank (cyex) ass an dësem kanal net verbonnen, de broadcaster kann et am dashboard verbannen",
+            "noSet": "susgeeDank dëse kanal huet op (cyex) keen aktiven emote-set",
+            "api": "susgeeDank (cyex) hat e feeler, probéier et gläich nach eng kéier"
+        },
+        "sub": {
+            "never": "ni abonnéiert",
+            "streak": "{days|plural(one|dag, other|deeg)} um stéck"
+        },
+        "user": {
+            "set": "emote-set: {set}"
         }
     }
 }

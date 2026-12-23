@@ -73,11 +73,11 @@
             "added": "añadido hace {date|time}"
         },
         "editor": {
-            "added": "susgeeOK {user|antiPing} añadido como editor de 7TV",
+            "added": "susgeeOK {user|antiPing} añadido como editor",
             "bot": "susgeeDank no hace falta que me añadas como editor",
-            "list": "susgeeOK en este canal, estos usuarios son editores (7TV) de este bot: {editors}",
+            "list": "susgeeOK en este canal, estos usuarios son editores de este bot: {editors}",
             "noChanges": "susgeeDank no se ha hecho ningún cambio",
-            "noEntries": "susgeeDank este canal no tiene editores (7TV) para este bot",
+            "noEntries": "susgeeDank este canal no tiene editores para este bot",
             "removed": "susgeeOK {user|antiPing} eliminado como editor de 7tv",
             "self": "susgeeDank no hace falta que te añadas a ti mismo como editor"
         },
@@ -550,6 +550,11 @@
             "added": "(JilTV) se ha añadido {kind} \"{name}\"",
             "removed": "(JilTV) se ha eliminado {kind} \"{name}\"",
             "renamed": "(JilTV) {kind} \"{oldName}\" se ha renombrado a \"{newName}\""
+        },
+        "cyex": {
+            "added": "(cyex) se ha añadido {kind} \"{name}\"",
+            "removed": "(cyex) se ha quitado {kind} \"{name}\"",
+            "renamed": "(cyex) {kind} \"{oldName}\" se ha renombrado a \"{newName}\""
         }
     },
     "gpt": {
@@ -611,6 +616,8 @@
         "cat": {
             "badges": "badges de (7TV)",
             "jiltvBadges": "badges de (JilTV)",
+            "cyexPaints": "paints de (cyex)",
+            "cyexBadges": "badges de (cyex)",
             "botties": "botties",
             "commands": "comandos",
             "paints": "paints de (7TV)",
@@ -698,6 +705,7 @@
         "types": {
             "7tv": "cambios de cosmetics / emotes globales de 7TV",
             "jiltv": "cambios de cosmetics de JilTV",
+            "cyex": "cambios de cosmetics de cyex",
             "twitch": "cambios de emotes / badges globales de Twitch",
             "blog": "actualizaciones del blog de Twitch",
             "changelog": "actualizaciones del changelog de Twitch",
@@ -1273,8 +1281,8 @@
             }
         },
         "eSearch": {
-            "usage": "[bttv | ffz | seventv | jiltv] <emote>",
-            "description": "busca un emote en bttv/ffz/7tv/jiltv por nombre"
+            "usage": "[bttv | ffz | seventv | jiltv | cyex] <emote>",
+            "description": "busca un emote en bttv/ffz/7tv/jiltv/cyex por nombre"
         },
         "eval": {
             "usage": "<código>",
@@ -1812,7 +1820,7 @@
         },
         "remove": {
             "description": "Elimina emotes del canal",
-            "usage": "<emote> (<emote> …)"
+            "usage": "<emote> (<emote> …) o -leastused (<cantidad>)"
         },
         "rename": {
             "description": "Renombra un emote del canal",
@@ -1830,9 +1838,12 @@
                 "bttv": "En BTTV",
                 "ffz": "En FFZ",
                 "jiltv": "En JilTV",
+                "cyex": "En cyex",
                 "source": "Plataforma (7tv, bttv, ffz, jiltv) o canal de donde viene el emote",
                 "in": "Ejecuta la acción en otros canales, varios separados por comas (solo admins)",
-                "for": "Elimina el emote de nuevo tras este tiempo, p. ej. 1d"
+                "for": "Elimina el emote de nuevo tras este tiempo, p. ej. 1d",
+                "leastused": "muestra los emotes menos usados de los últimos 30 días (5 por defecto, máximo 25)",
+                "confirm": "los elimina de verdad (con -leastused)"
             }
         },
         "decoration": {
@@ -1872,6 +1883,14 @@
         "undo": {
             "description": "Deshace tu última acción de emotes en este canal, hasta dos horas después",
             "usage": "(<usuario>)"
+        },
+        "cyexSa": {
+            "usage": "<usuario>",
+            "description": "Muestra cuánto tiempo lleva un usuario suscrito en cyex"
+        },
+        "cyexUser": {
+            "usage": "<usuario>",
+            "description": "busca un usuario en cyex"
         }
     },
     "whisper": {
@@ -2563,6 +2582,10 @@
                 "fontName": "Nombre de la fuente:",
                 "fontNotFoundTitle": "Fuente no encontrada",
                 "fontNotFoundMessage": "La fuente que buscas no existe"
+            },
+            "cyex": {
+                "paintMetaTitle": "Paint de cyex \"{name}\"",
+                "subscriberOnly": "Solo para suscriptores de cyex"
             }
         },
         "common": {
@@ -2672,6 +2695,7 @@
             "affiliate": "Estado affiliate",
             "7tv": "Cosmetics y emotes globales de 7TV",
             "jiltv": "Cosmetics de JilTV",
+            "cyex": "Cosmetics de cyex",
             "twitchglobals": "Emotes y badges globales de Twitch",
             "blog": "Blog de Twitch",
             "changelog": "Changelog de Twitch",
@@ -3294,6 +3318,7 @@
                 "unknown": "Estado desconocido",
                 "flagsHint": "Flags como -7tv, -bttv o from:bttv siguen funcionando, da igual qué plataforma esté configurada aquí.",
                 "connect": "Conectar con {platform}",
+                "connectSoon": "La conexión llegará pronto",
                 "connected": "Conectado como {account}",
                 "disconnect": "Desconectar",
                 "notConnected": "No conectado",
@@ -3801,7 +3826,7 @@
             },
             "types": {
                 "title": "Tipos",
-                "lead": "Trece tipos. Algunos vigilan un canal concreto, el resto son globales.",
+                "lead": "Catorce tipos. Algunos vigilan un canal concreto, el resto son globales.",
                 "headers": {
                     "type": "Tipo",
                     "fires": "Salta cuando",
@@ -3821,11 +3846,12 @@
                     "live": "Un streamer se pone en directo, y se pone offline otra vez.",
                     "title": "Un streamer cambia su título o su categoría.",
                     "bans": "Alguien recibe un ban permanente en el canal que estás viendo.",
-                    "emotes": "Un streamer añade, quita o renombra emotes en su set de 7TV, BTTV, FFZ o JilTV.",
+                    "emotes": "Un streamer añade, quita o renombra emotes en su set de 7TV, BTTV, FFZ, JilTV o cyex.",
                     "subgift": "Recibes un subgift, en cualquier sitio de Twitch.",
                     "affiliate": "Un canal se hace Twitch affiliate.",
                     "7tv": "7TV cambia sus emotes globales, paints o badges.",
                     "jiltv": "JilTV añade, renombra o quita paints, badges, decoraciones o fuentes.",
+                    "cyex": "cyex añade, renombra o quita paints o badges.",
                     "twitchglobals": "Twitch cambia sus emotes o badges globales.",
                     "blog": "Twitch publica un artículo nuevo del blog.",
                     "changelog": "Se actualiza el changelog de desarrolladores de Twitch.",
@@ -5062,7 +5088,15 @@
         "addedTemporary": "susgeeOK ({platform}) Emote {emote} añadido durante {delta|time}",
         "addedManyTemporary": "susgeeOK ({platform}) Añadidos durante {delta|time}: {emotes}",
         "permanent": "susgeeOK ({platform}) {emote} ahora es permanente",
-        "expired": "susgeeNoted ({platform}) Emotes temporales eliminados: {emotes}"
+        "expired": "susgeeNoted ({platform}) Emotes temporales eliminados: {emotes}",
+        "leastUsed": {
+            "preview": "susgeeNoted ({platform}) menos usados en los últimos {days|plural(one|día, other|días)}: {emotes}",
+            "partial": "(solo {days|plural(one|día, other|días)} de datos)",
+            "confirm": "elimínalos con {command}",
+            "noData": "susgeeDank ({platform}) todavía no hay uso de emotes registrado en este canal",
+            "none": "susgeeDank ({platform}) nada que eliminar, los emotes añadidos en los últimos {days|plural(one|día, other|días)} están protegidos",
+            "undo": "deshacer con {command}"
+        }
     },
     "jiltv": {
         "error": {
@@ -5099,11 +5133,13 @@
         "name": "{kind|include}: {name}",
         "rarity": "rareza: {rarity|include}",
         "owned": "{owned|plural(one|dueño, other|dueños)} ({percent|number}%)",
+        "owners": "{owned|plural(one|dueño, other|dueños)}",
         "rank": "#{rank} con más dueños",
         "active": "{active|plural(one|usuario lo lleva, other|usuarios lo llevan)}",
         "exclusive": "exclusivo",
         "tradeLocked": "no intercambiable",
         "tenure": "por {months|plural(one|mes, other|meses)} de apoyo",
+        "subscriber": "solo para suscriptores de cyex",
         "designers": "de {designers}",
         "none": "ningún {kind|include} activo",
         "notFound": "susgeeDank no se encontró ningún {kind|include} ni usuario",
@@ -5144,6 +5180,27 @@
             "seen": "visto con {count|plural(one|badge, other|badges)}",
             "recent": "más reciente: {badges}",
             "unseen": "todavía no visto con ningún badge"
+        }
+    },
+    "cyex": {
+        "error": {
+            "notFound": "susgeeDank (cyex) no se encontró el emote {emote}",
+            "forbidden": "susgeeDank La cuenta de (cyex) conectada no puede cambiar este set",
+            "rateLimit": "susgeeDank (cyex) límite de peticiones alcanzado, inténtalo de nuevo en un momento",
+            "invalidName": "susgeeDank (cyex) no permite este nombre",
+            "nameTaken": "susgeeDank El set de (cyex) ya tiene este nombre",
+            "duplicate": "susgeeDank El emote ya está en el set de (cyex)",
+            "full": "susgeeDank El set de (cyex) está lleno",
+            "notConnected": "susgeeDank (cyex) no está conectado en este canal, el streamer puede conectarlo en el dashboard",
+            "noSet": "susgeeDank Este canal no tiene un set de emotes activo en (cyex)",
+            "api": "susgeeDank (cyex) tuvo un error, inténtalo de nuevo en un momento"
+        },
+        "sub": {
+            "never": "nunca suscrito",
+            "streak": "{days|plural(one|día, other|días)} seguidos"
+        },
+        "user": {
+            "set": "set de emotes: {set}"
         }
     }
 }
