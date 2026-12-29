@@ -1906,6 +1906,13 @@
         }
     },
     "web": {
+        "banner": {
+            "close": "Close banner",
+            "wrapped": {
+                "text": "Your Wrapped {year} is here",
+                "cta": "View"
+            }
+        },
         "forms": {
             "searching": "Searching…",
             "search": "Search",
@@ -4313,6 +4320,10 @@
                 "moveUp": "Move up",
                 "moveDown": "Move down",
                 "publish": "Publish",
+                "publishAt": "Publish at (optional)",
+                "publishAtHint": "Leave empty to publish right away. Until then only admins see the release, afterwards the notification goes out too.",
+                "schedule": "Schedule",
+                "scheduled": "scheduled for {date}",
                 "save": "Save",
                 "cancel": "Cancel",
                 "empty": "No changelog entries yet.",

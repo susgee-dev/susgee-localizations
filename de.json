@@ -1906,6 +1906,13 @@
         }
     },
     "web": {
+        "banner": {
+            "close": "Banner schliessen",
+            "wrapped": {
+                "text": "Dein Wrapped {year} ist da",
+                "cta": "Ansehen"
+            }
+        },
         "forms": {
             "searching": "Suche…",
             "search": "Suchen",
@@ -4313,6 +4320,10 @@
                 "moveUp": "Nach oben",
                 "moveDown": "Nach unten",
                 "publish": "Veröffentlichen",
+                "publishAt": "Veröffentlichen am (optional)",
+                "publishAtHint": "Leer lassen, um sofort zu veröffentlichen. Bis dahin sehen nur Admins den Eintrag, danach geht auch die Notification raus.",
+                "schedule": "Planen",
+                "scheduled": "geplant für {date}",
                 "save": "Speichern",
                 "cancel": "Abbrechen",
                 "empty": "Noch keine Changelog-Einträge.",

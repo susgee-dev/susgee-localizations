@@ -1906,6 +1906,13 @@
         }
     },
     "web": {
+        "banner": {
+            "close": "Banner zoumaachen",
+            "wrapped": {
+                "text": "Däi Wrapped {year} ass do",
+                "cta": "Kucken"
+            }
+        },
         "forms": {
             "searching": "sich…",
             "search": "sichen",
@@ -4313,6 +4320,10 @@
                 "moveUp": "No uewen",
                 "moveDown": "No ënnen",
                 "publish": "Verëffentlechen",
+                "publishAt": "Verëffentlechen um (optional)",
+                "publishAtHint": "Eidel loossen, fir direkt ze verëffentlechen. Bis dohin gesinn nëmmen Admins den Androg, duerno geet och d'Notification eraus.",
+                "schedule": "Plangen",
+                "scheduled": "geplangt fir {date}",
                 "save": "Späicheren",
                 "cancel": "Ofbriechen",
                 "empty": "Nach keng Changelog-Entréeën.",

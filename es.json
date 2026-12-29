@@ -1906,6 +1906,13 @@
         }
     },
     "web": {
+        "banner": {
+            "close": "Cerrar banner",
+            "wrapped": {
+                "text": "Tu Wrapped {year} ya está aquí",
+                "cta": "Ver"
+            }
+        },
         "forms": {
             "searching": "Buscando…",
             "search": "Buscar",
@@ -4313,6 +4320,10 @@
                 "moveUp": "Subir",
                 "moveDown": "Bajar",
                 "publish": "Publicar",
+                "publishAt": "Publicar el (opcional)",
+                "publishAtHint": "Déjalo vacío para publicar al momento. Hasta entonces solo lo ven los admins; después también se envía la notificación.",
+                "schedule": "Programar",
+                "scheduled": "programado para {date}",
                 "save": "Guardar",
                 "cancel": "Cancelar",
                 "empty": "Aún no hay entradas en el changelog.",
