@@ -4518,6 +4518,11 @@
                 "silentFrom": "From {month} on, nothing.",
                 "empty": "{month} stayed completely silent."
             },
+            "milestones": {
+                "kicker": "And here's how it added up.",
+                "mark": "Number {count} came on {date}.",
+                "half": "The halfway point was {date}."
+            },
             "channels": {
                 "kicker": "This is where you hung out.",
                 "home": "{share}% of everything you wrote ended up at {channel}.",

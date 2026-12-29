@@ -4518,6 +4518,11 @@
                 "silentFrom": "Vum {month} un koum näischt méi.",
                 "empty": "Am {month} koum guer näischt."
             },
+            "milestones": {
+                "kicker": "A sou ass dat zesummekomm.",
+                "mark": "D’Nummer {count} koum den {date}.",
+                "half": "D’Halschent war den {date} gepackt."
+            },
             "channels": {
                 "kicker": "Hei hues du dech erëmgedriwwen.",
                 "home": "Bei {channel} sinn {share}% vun allem gelant, wat s du geschriwwen hues.",

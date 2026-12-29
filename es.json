@@ -4518,6 +4518,11 @@
                 "silentFrom": "Desde {month}, nada.",
                 "empty": "En {month} no hubo nada de nada."
             },
+            "milestones": {
+                "kicker": "Y así se fue sumando.",
+                "mark": "El número {count} llegó el {date}.",
+                "half": "La mitad ya estaba el {date}."
+            },
             "channels": {
                 "kicker": "Aquí es donde pasabas el rato.",
                 "home": "El {share}% de todo lo que escribiste acabó en {channel}.",

@@ -4518,6 +4518,11 @@
                 "silentFrom": "С {month} — тишина.",
                 "empty": "{month} прошёл в полной тишине."
             },
+            "milestones": {
+                "kicker": "И вот как всё набиралось.",
+                "mark": "Номер {count} — {date}.",
+                "half": "Половина набралась к {date}."
+            },
             "channels": {
                 "kicker": "Вот где ты зависал.",
                 "home": "{share}% всего, что ты написал, ушло в {channel}.",
