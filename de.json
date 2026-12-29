@@ -4444,7 +4444,8 @@
                 "back": "Anderes Wrapped",
                 "optedOut": {
                     "title": "Hier gibts nichts",
-                    "body": "Dieser Account hat sein Wrapped nicht freigegeben. Falls das deiner ist: In den Einstellungen unter Privatsphäre kannst du es einschalten."
+                    "body": "Dieser Account hat sein Wrapped nicht freigegeben. Falls das deiner ist: In deinen User-Einstellungen unter Privatsphäre kannst du „Mein Wrapped erlauben“ einschalten.",
+                    "settings": "Zu deinen Einstellungen"
                 },
                 "notFound": {
                     "title": "Wer soll das sein?",

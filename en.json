@@ -4444,7 +4444,8 @@
                 "back": "Another Wrapped",
                 "optedOut": {
                     "title": "Nothing here",
-                    "body": "This account has not enabled its Wrapped. If it is yours, you can turn it on under Privacy in the settings."
+                    "body": "This account has not enabled its Wrapped. If it is yours, you can turn on “Allow my Wrapped” under Privacy in your user settings.",
+                    "settings": "To your settings"
                 },
                 "notFound": {
                     "title": "Who's that?",

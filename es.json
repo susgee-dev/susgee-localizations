@@ -4444,7 +4444,8 @@
                 "back": "Otro Wrapped",
                 "optedOut": {
                     "title": "Aquí no hay nada",
-                    "body": "Esta cuenta no ha activado su Wrapped. Si es la tuya, puedes activarlo en Privacidad, en los ajustes."
+                    "body": "Esta cuenta no ha activado su Wrapped. Si es la tuya, puedes activar «Permitir mi Wrapped» en Privacidad, en tus ajustes de usuario.",
+                    "settings": "Ir a tus ajustes"
                 },
                 "notFound": {
                     "title": "¿Quién es ese?",

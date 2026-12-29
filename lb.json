@@ -4444,7 +4444,8 @@
                 "back": "Anert Wrapped",
                 "optedOut": {
                     "title": "Hei gëtt et näischt",
-                    "body": "Dësen Account huet säi Wrapped net fräiginn. Wann dat däin ass: an den Astellungen ënner Privatsphär kanns du et uschalten."
+                    "body": "Dësen Account huet säi Wrapped net fräiginn. Wann dat däin ass: an dengen User-Astellungen ënner Privatsphär kanns du „Mäi Wrapped erlaben“ uschalten.",
+                    "settings": "Bei deng Astellungen"
                 },
                 "notFound": {
                     "title": "Wien soll dat sinn?",
