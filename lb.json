@@ -4519,7 +4519,6 @@
                 "empty": "Am {month} koum guer näischt."
             },
             "milestones": {
-                "kicker": "A sou ass dat zesummekomm.",
                 "mark": "D’Nummer {count} koum den {date}.",
                 "half": "D’Halschent war den {date} gepackt."
             },

@@ -4519,7 +4519,6 @@
                 "empty": "En {month} no hubo nada de nada."
             },
             "milestones": {
-                "kicker": "Y así se fue sumando.",
                 "mark": "El número {count} llegó el {date}.",
                 "half": "La mitad ya estaba el {date}."
             },

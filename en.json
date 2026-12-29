@@ -4519,7 +4519,6 @@
                 "empty": "{month} stayed completely silent."
             },
             "milestones": {
-                "kicker": "And here's how it added up.",
                 "mark": "Number {count} came on {date}.",
                 "half": "The halfway point was {date}."
             },

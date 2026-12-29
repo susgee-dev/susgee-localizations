@@ -4519,7 +4519,6 @@
                 "empty": "Im {month} kam gar nichts."
             },
             "milestones": {
-                "kicker": "Und so kam das zusammen.",
                 "mark": "Nummer {count} kam am {date}.",
                 "half": "Die Hälfte war am {date} geschafft."
             },
