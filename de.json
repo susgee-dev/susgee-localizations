@@ -3059,7 +3059,14 @@
                     "urlencode": "$(customapi https://decapi.me/youtube/latest_video?id=$(urlencode $(1)))",
                     "setStream": "Neuer Titel: $(settitle $(1:))"
                 },
-                "userCooldown": "Cooldown pro User (Sekunden)"
+                "userCooldown": "Cooldown pro User (Sekunden)",
+                "templatesLabel": "oder mit einer Vorlage starten:",
+                "templates": {
+                    "discord": "Komm auf unseren Discord: https://discord.gg/dein-link",
+                    "socials": "Folge $(channel) auch hier: YouTube https://youtube.com/@name | TikTok https://tiktok.com/@name",
+                    "lurk": "$(sender) lurkt jetzt. Viel Spass beim Zuschauen!",
+                    "hug": "$(sender) umarmt $(1|den ganzen Chat)"
+                }
             },
             "builtin": {
                 "title": "Built-in Commands",
@@ -3271,7 +3278,8 @@
                             "timeout": "Timeout von {user} über die Mod-Stats aufgehoben"
                         }
                     }
-                }
+                },
+                "search": "Verlauf durchsuchen…"
             },
             "timers": {
                 "title": "Timer",

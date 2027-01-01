@@ -3059,7 +3059,14 @@
                     "urlencode": "$(customapi https://decapi.me/youtube/latest_video?id=$(urlencode $(1)))",
                     "setStream": "Новое название: $(settitle $(1:))"
                 },
-                "userCooldown": "Кулдаун на пользователя (секунды)"
+                "userCooldown": "Кулдаун на пользователя (секунды)",
+                "templatesLabel": "или начни с шаблона:",
+                "templates": {
+                    "discord": "Заходи в наш Discord: https://discord.gg/твоя-ссылка",
+                    "socials": "$(channel) есть и здесь: YouTube https://youtube.com/@имя | TikTok https://tiktok.com/@имя",
+                    "lurk": "$(sender) теперь лурчит. Приятного просмотра!",
+                    "hug": "$(sender) обнимает $(1|весь чат)"
+                }
             },
             "builtin": {
                 "title": "Встроенные команды",
@@ -3271,7 +3278,8 @@
                             "timeout": "Таймаут {user} снят через мод-статистику"
                         }
                     }
-                }
+                },
+                "search": "Поиск по истории…"
             },
             "timers": {
                 "title": "Таймеры",

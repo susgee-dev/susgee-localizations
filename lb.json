@@ -3059,7 +3059,14 @@
                     "urlencode": "$(customapi https://decapi.me/youtube/latest_video?id=$(urlencode $(1)))",
                     "setStream": "Neien Titel: $(settitle $(1:))"
                 },
-                "userCooldown": "Cooldown pro notzer (sekonnen)"
+                "userCooldown": "Cooldown pro notzer (sekonnen)",
+                "templatesLabel": "oder mat enger virlag ufänken:",
+                "templates": {
+                    "discord": "komm op eisen discord: https://discord.gg/däin-link",
+                    "socials": "folleg $(channel) och hei: youtube https://youtube.com/@numm | tiktok https://tiktok.com/@numm",
+                    "lurk": "$(sender) lurkt elo. vill spaass beim nokucken!",
+                    "hug": "$(sender) dréckt $(1|de ganze chat)"
+                }
             },
             "builtin": {
                 "title": "Built-in Commands",
@@ -3271,7 +3278,8 @@
                             "timeout": "timeout vun {user} iwwer d'mod-stats opgehuewen"
                         }
                     }
-                }
+                },
+                "search": "verlaf duerchsichen…"
             },
             "timers": {
                 "title": "Timer",
