@@ -1033,6 +1033,11 @@
                 "replace": "<old emote> <new emote> (<new name>)",
                 "yoink": "<channel> <emote> (<new name>)",
                 "import": "<Channel / emote-set id>"
+            },
+            "params": {
+                "action": "add, remove, rename, replace, yoink or import.",
+                "emote": "Name or link of the emote.",
+                "name": "New name, for add, rename and replace."
             }
         },
         "7tvc": {
@@ -1060,7 +1065,10 @@
         },
         "7tvUser": {
             "usage": "<user>",
-            "description": "searches for a user on 7TV"
+            "description": "searches for a user on 7TV",
+            "params": {
+                "user": "Whose 7TV profile. Without it, yours."
+            }
         },
         "7tvlog": {
             "description": "shows recent emote changes in the channel"
@@ -1074,7 +1082,11 @@
         },
         "activeChannel": {
             "usage": "<user>",
-            "description": "sends a list of channels where a user has sent a message"
+            "description": "sends a list of channels where a user has sent a message",
+            "params": {
+                "user": "Whose channels. Without it, yours.",
+                "count": "Only the numbers, no list."
+            }
         },
         "addBetween": {
             "usage": "<fill-word> <split-word>",
@@ -1085,7 +1097,10 @@
         },
         "afk": {
             "usage": "<afk text>",
-            "description": "sets your status to AFK"
+            "description": "sets your status to AFK",
+            "params": {
+                "message": "What you are doing. Shown when someone mentions you."
+            }
         },
         "ambassador": {
             "usage": "[add | remove] <user> or list",
@@ -1327,7 +1342,10 @@
         },
         "gamba": {
             "usage": "<amount of botties | half | all | eg 20%>",
-            "description": "gamble your botties"
+            "description": "gamble your botties",
+            "params": {
+                "amount": "How many botties: a number, half, all or a percentage like 20%."
+            }
         },
         "give": {
             "usage": "<user> <amount of botties | half | all | eg 20%>",
@@ -1530,7 +1548,11 @@
         },
         "randLine": {
             "usage": "<user> <channel>",
-            "description": "sends a random message of a user"
+            "description": "sends a random message of a user",
+            "params": {
+                "user": "From whom. Without it, you.",
+                "channel": "In which channel. Without it, this one."
+            }
         },
         "randLineChannel": {
             "usage": "<channel>",
@@ -1700,7 +1722,10 @@
         },
         "weather": {
             "usage": "<location> or user <username>",
-            "description": "displays weather information on a given location"
+            "description": "displays weather information on a given location",
+            "params": {
+                "location": "A place, or user and a name for that person's saved location."
+            }
         },
         "whoAddedThisEmote": {
             "usage": "<emote>",
@@ -2046,7 +2071,11 @@
                 "aliases": "Aliases",
                 "permission": "Permission",
                 "cooldown": "Cooldown",
-                "flags": "Flags"
+                "flags": "Flags",
+                "parameters": "Parameters",
+                "optional": "optional",
+                "examples": "Examples",
+                "exampleUser": "viewer"
             },
             "bans": {
                 "description": "Search for bans by channel and/or user",
@@ -2593,6 +2622,20 @@
             "cyex": {
                 "paintMetaTitle": "cyex paint \"{name}\"",
                 "subscriberOnly": "cyex subscribers only"
+            },
+            "variables": {
+                "title": "Variables",
+                "description": "Placeholders for custom commands. Susgeebot replaces them when it answers.",
+                "metaTitle": "{name} · Variables",
+                "search": "Search variables…",
+                "empty": "No variable matches your search.",
+                "all": "All variables with examples",
+                "back": "Back to variables",
+                "forms": "Forms",
+                "examples": "Examples for a command text",
+                "allowlist": "Allowed addresses",
+                "usage": "Variables work in custom commands you create in the dashboard under Commands.",
+                "fromCommands": "Variables for custom commands"
             }
         },
         "common": {

@@ -1033,6 +1033,11 @@
                 "replace": "<Altes Emote> <Neues Emote> (<NeuerName>)",
                 "yoink": "<Channel> <Emote> (<NeuerName>)",
                 "import": "<Channel / Emote-Set-Id>"
+            },
+            "params": {
+                "action": "add, remove, rename, replace, yoink oder import.",
+                "emote": "Name oder Link des Emotes.",
+                "name": "Neuer Name, bei add, rename und replace."
             }
         },
         "7tvc": {
@@ -1060,7 +1065,10 @@
         },
         "7tvUser": {
             "usage": "<User>",
-            "description": "Sucht einen User auf 7TV"
+            "description": "Sucht einen User auf 7TV",
+            "params": {
+                "user": "Wessen 7TV-Profil. Ohne Angabe deines."
+            }
         },
         "7tvlog": {
             "description": "Zeigt die letzten Emote-Änderungen im Channel"
@@ -1074,7 +1082,11 @@
         },
         "activeChannel": {
             "usage": "<User>",
-            "description": "Sendet eine Liste der Channels, in denen ein User eine Nachricht geschickt hat"
+            "description": "Sendet eine Liste der Channels, in denen ein User eine Nachricht geschickt hat",
+            "params": {
+                "user": "Wessen Channels. Ohne Angabe deine.",
+                "count": "Nur die Zahlen, ohne Liste."
+            }
         },
         "addBetween": {
             "usage": "<Füllwort> <Trennwort>",
@@ -1085,7 +1097,10 @@
         },
         "afk": {
             "usage": "<AFK Text>",
-            "description": "Setzt deinen Status auf AFK"
+            "description": "Setzt deinen Status auf AFK",
+            "params": {
+                "message": "Was du gerade machst. Steht in der Antwort, wenn dich jemand erwähnt."
+            }
         },
         "ambassador": {
             "usage": "[add | remove] <User> oder list",
@@ -1327,7 +1342,10 @@
         },
         "gamba": {
             "usage": "<Anzahl Botties | half | all | z.b 20%>",
-            "description": "Verspiele deine Botties"
+            "description": "Verspiele deine Botties",
+            "params": {
+                "amount": "Wie viele Botties: eine Zahl, half, all oder ein Prozentwert wie 20%."
+            }
         },
         "give": {
             "usage": "<User> <Anzahl Botties | half | all | zB 20%>",
@@ -1530,7 +1548,11 @@
         },
         "randLine": {
             "usage": "<User> <Channel>",
-            "description": "Sendet eine zufällige Nachricht eines Users in einem Channel"
+            "description": "Sendet eine zufällige Nachricht eines Users in einem Channel",
+            "params": {
+                "user": "Von wem. Ohne Angabe von dir.",
+                "channel": "In welchem Channel. Ohne Angabe in diesem."
+            }
         },
         "randLineChannel": {
             "usage": "<Channel>",
@@ -1700,7 +1722,10 @@
         },
         "weather": {
             "usage": "<location> oder user <username>",
-            "description": "Sendet die Wetterinformationen für den angegebenen Ort"
+            "description": "Sendet die Wetterinformationen für den angegebenen Ort",
+            "params": {
+                "location": "Ein Ort, oder user und ein Name für den gespeicherten Ort dieser Person."
+            }
         },
         "whoAddedThisEmote": {
             "usage": "<emote>",
@@ -2046,7 +2071,11 @@
                 "aliases": "Aliase",
                 "permission": "Berechtigung",
                 "cooldown": "Cooldown",
-                "flags": "Flags"
+                "flags": "Flags",
+                "parameters": "Parameter",
+                "optional": "optional",
+                "examples": "Beispiele",
+                "exampleUser": "viewer"
             },
             "bans": {
                 "description": "Suche Bans nach Channel und/oder User",
@@ -2593,6 +2622,20 @@
             "cyex": {
                 "paintMetaTitle": "cyex-Paint „{name}“",
                 "subscriberOnly": "Nur für cyex-Abonnenten"
+            },
+            "variables": {
+                "title": "Variablen",
+                "description": "Platzhalter für Custom Commands. Susgeebot ersetzt sie beim Antworten.",
+                "metaTitle": "{name} · Variablen",
+                "search": "Variablen durchsuchen…",
+                "empty": "Keine Variable passt zu deiner Suche.",
+                "all": "Alle Variablen mit Beispielen",
+                "back": "Zurück zu den Variablen",
+                "forms": "Schreibweisen",
+                "examples": "Beispiele für einen Command-Text",
+                "allowlist": "Erlaubte Adressen",
+                "usage": "Variablen funktionieren in Custom Commands, die du im Dashboard unter Commands anlegst.",
+                "fromCommands": "Variablen für Custom Commands"
             }
         },
         "common": {

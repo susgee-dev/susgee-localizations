@@ -1033,6 +1033,11 @@
                 "replace": "<aalt emote> <neit emote> (<neien numm>)",
                 "yoink": "<kanal> <emote> (<neien numm>)",
                 "import": "<kanal / emote-set id>"
+            },
+            "params": {
+                "action": "add, remove, rename, replace, yoink oder import.",
+                "emote": "numm oder link vum emote.",
+                "name": "neien numm, bei add, rename a replace."
             }
         },
         "7tvc": {
@@ -1060,7 +1065,10 @@
         },
         "7tvUser": {
             "usage": "<notzer>",
-            "description": "sicht no engem notzer op 7TV"
+            "description": "sicht no engem notzer op 7TV",
+            "params": {
+                "user": "wiem säi 7TV-profil. ouni, däint."
+            }
         },
         "7tvlog": {
             "description": "weist déi lëscht emote-ännerungen am kanal"
@@ -1074,7 +1082,11 @@
         },
         "activeChannel": {
             "usage": "<notzer>",
-            "description": "schéckt eng lëscht vu kanäl, wou e notzer eng noriicht geschéckt huet"
+            "description": "schéckt eng lëscht vu kanäl, wou e notzer eng noriicht geschéckt huet",
+            "params": {
+                "user": "wiem seng channels. ouni, deng.",
+                "count": "just d'zuelen, ouni lëscht."
+            }
         },
         "addBetween": {
             "usage": "<fëllwuert> <trennwuert>",
@@ -1085,7 +1097,10 @@
         },
         "afk": {
             "usage": "<afk text>",
-            "description": "setzt däin status op AFK"
+            "description": "setzt däin status op AFK",
+            "params": {
+                "message": "wat s du grad méchs. steet an der äntwert, wann een dech ernimmt."
+            }
         },
         "ambassador": {
             "usage": "[add | remove] <notzer> oder list",
@@ -1327,7 +1342,10 @@
         },
         "gamba": {
             "usage": "<zuel botties | half | all | z. B. 20%>",
-            "description": "spill deng botties"
+            "description": "spill deng botties",
+            "params": {
+                "amount": "wéi vill botties: eng zuel, half, all oder e prozentsaz wéi 20%."
+            }
         },
         "give": {
             "usage": "<notzer> <zuel botties | half | all | z. B. 20%>",
@@ -1530,7 +1548,11 @@
         },
         "randLine": {
             "usage": "<notzer> <kanal>",
-            "description": "schéckt eng zoufälleg noriicht vun engem notzer"
+            "description": "schéckt eng zoufälleg noriicht vun engem notzer",
+            "params": {
+                "user": "vu wiem. ouni, vun dir.",
+                "channel": "a wéi engem channel. ouni, an dësem."
+            }
         },
         "randLineChannel": {
             "usage": "<kanal>",
@@ -1700,7 +1722,10 @@
         },
         "weather": {
             "usage": "<uert> oder user <username>",
-            "description": "weist wiederinformatiounen fir en uginnenen uert"
+            "description": "weist wiederinformatiounen fir en uginnenen uert",
+            "params": {
+                "location": "eng plaz, oder user an en numm fir déi gespäichert plaz vun där persoun."
+            }
         },
         "whoAddedThisEmote": {
             "usage": "<emote>",
@@ -2046,7 +2071,11 @@
                 "aliases": "Aliase",
                 "permission": "Berechtegung",
                 "cooldown": "Cooldown",
-                "flags": "Flags"
+                "flags": "Flags",
+                "parameters": "parameteren",
+                "optional": "optional",
+                "examples": "beispiller",
+                "exampleUser": "viewer"
             },
             "bans": {
                 "description": "sich bans no kanal an/oder notzer",
@@ -2593,6 +2622,20 @@
             "cyex": {
                 "paintMetaTitle": "cyex-paint \"{name}\"",
                 "subscriberOnly": "nëmme fir cyex-abonnenten"
+            },
+            "variables": {
+                "title": "variabelen",
+                "description": "plazhalter fir custom commands. Susgeebot ersetzt se beim äntweren.",
+                "metaTitle": "{name} · variabelen",
+                "search": "variabelen duerchsichen…",
+                "empty": "keng variabel passt op deng sich.",
+                "all": "all variabele mat beispiller",
+                "back": "zeréck bei d'variabelen",
+                "forms": "schreifweisen",
+                "examples": "beispiller fir en command-text",
+                "allowlist": "erlaabt adressen",
+                "usage": "variabele funktionéieren a custom commands, déi s du am dashboard ënner commands uleeës.",
+                "fromCommands": "variabele fir custom commands"
             }
         },
         "common": {

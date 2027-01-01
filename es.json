@@ -1033,6 +1033,11 @@
                 "replace": "<emote antiguo> <emote nuevo> (<nuevo nombre>)",
                 "yoink": "<canal> <emote> (<nuevo nombre>)",
                 "import": "<canal / id de emote-set>"
+            },
+            "params": {
+                "action": "add, remove, rename, replace, yoink o import.",
+                "emote": "Nombre o enlace del emote.",
+                "name": "Nombre nuevo, para add, rename y replace."
             }
         },
         "7tvc": {
@@ -1060,7 +1065,10 @@
         },
         "7tvUser": {
             "usage": "<usuario>",
-            "description": "busca un usuario en 7TV"
+            "description": "busca un usuario en 7TV",
+            "params": {
+                "user": "De quién es el perfil de 7TV. Sin él, el tuyo."
+            }
         },
         "7tvlog": {
             "description": "muestra los cambios recientes de emotes en el canal"
@@ -1074,7 +1082,11 @@
         },
         "activeChannel": {
             "usage": "<usuario>",
-            "description": "envía una lista de canales donde un usuario ha escrito un mensaje"
+            "description": "envía una lista de canales donde un usuario ha escrito un mensaje",
+            "params": {
+                "user": "De quién son los canales. Sin él, los tuyos.",
+                "count": "Solo los números, sin lista."
+            }
         },
         "addBetween": {
             "usage": "<palabra de relleno> <palabra separadora>",
@@ -1085,7 +1097,10 @@
         },
         "afk": {
             "usage": "<texto afk>",
-            "description": "pone tu estado en AFK"
+            "description": "pone tu estado en AFK",
+            "params": {
+                "message": "Lo que estás haciendo. Se muestra cuando alguien te menciona."
+            }
         },
         "ambassador": {
             "usage": "[add | remove] <usuario> o list",
@@ -1327,7 +1342,10 @@
         },
         "gamba": {
             "usage": "<cantidad de botties | half | all | p. ej. 20%>",
-            "description": "apuesta tus botties"
+            "description": "apuesta tus botties",
+            "params": {
+                "amount": "Cuántos botties: un número, half, all o un porcentaje como 20%."
+            }
         },
         "give": {
             "usage": "<usuario> <cantidad de botties | half | all | p. ej. 20%>",
@@ -1530,7 +1548,11 @@
         },
         "randLine": {
             "usage": "<usuario> <canal>",
-            "description": "envía un mensaje aleatorio de un usuario"
+            "description": "envía un mensaje aleatorio de un usuario",
+            "params": {
+                "user": "De quién. Sin él, tuyo.",
+                "channel": "En qué canal. Sin él, en este."
+            }
         },
         "randLineChannel": {
             "usage": "<canal>",
@@ -1700,7 +1722,10 @@
         },
         "weather": {
             "usage": "<ubicación> o user <usuario>",
-            "description": "muestra información del tiempo de una ubicación dada"
+            "description": "muestra información del tiempo de una ubicación dada",
+            "params": {
+                "location": "Un lugar, o user y un nombre para la ubicación guardada de esa persona."
+            }
         },
         "whoAddedThisEmote": {
             "usage": "<emote>",
@@ -2046,7 +2071,11 @@
                 "aliases": "Alias",
                 "permission": "Permiso",
                 "cooldown": "Cooldown",
-                "flags": "Flags"
+                "flags": "Flags",
+                "parameters": "Parámetros",
+                "optional": "opcional",
+                "examples": "Ejemplos",
+                "exampleUser": "viewer"
             },
             "bans": {
                 "description": "Busca bans por canal y/o usuario",
@@ -2593,6 +2622,20 @@
             "cyex": {
                 "paintMetaTitle": "Paint de cyex \"{name}\"",
                 "subscriberOnly": "Solo para suscriptores de cyex"
+            },
+            "variables": {
+                "title": "Variables",
+                "description": "Marcadores para comandos personalizados. Susgeebot los reemplaza al responder.",
+                "metaTitle": "{name} · Variables",
+                "search": "Buscar variables…",
+                "empty": "Ninguna variable coincide con tu búsqueda.",
+                "all": "Todas las variables con ejemplos",
+                "back": "Volver a las variables",
+                "forms": "Formas",
+                "examples": "Ejemplos para el texto de un comando",
+                "allowlist": "Direcciones permitidas",
+                "usage": "Las variables funcionan en los comandos personalizados que creas en el panel, en Comandos.",
+                "fromCommands": "Variables para comandos personalizados"
             }
         },
         "common": {
