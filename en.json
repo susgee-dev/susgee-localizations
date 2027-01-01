@@ -3749,6 +3749,37 @@
                 "description": "Built-in and custom commands in the last {days} days. Custom commands have only been counted recently.",
                 "calls": "Uses",
                 "users": "Users"
+            },
+            "setup": {
+                "title": "Getting started",
+                "progress": "{done} of {total} done",
+                "hide": "Hide",
+                "steps": {
+                    "commands": {
+                        "title": "Create your first custom command",
+                        "hint": "For example !discord or !socials."
+                    },
+                    "moderation": {
+                        "title": "Turn on moderation",
+                        "hint": "Filters against spam, caps and copypasta, with recommended values."
+                    },
+                    "alerts": {
+                        "title": "Set up an event",
+                        "hint": "Susgeebot thanks people for follows, subs, bits or raids."
+                    },
+                    "notifications": {
+                        "title": "Subscribe to notifications",
+                        "hint": "Live messages from streamers, emote updates and more."
+                    },
+                    "emotes": {
+                        "title": "Make Susgeebot an emote editor",
+                        "hint": "Then your chat can add and remove emotes. Further down under Emotes."
+                    },
+                    "team": {
+                        "title": "Bring in your team",
+                        "hint": "Ambassadors can edit this dashboard with you. Further down under Ambassadors."
+                    }
+                }
             }
         },
         "settings": {

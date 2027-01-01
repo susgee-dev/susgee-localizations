@@ -3749,6 +3749,37 @@
                 "description": "Built-in und Custom Commands in den letzten {days} Tagen. Custom Commands werden erst seit Kurzem gezählt.",
                 "calls": "Aufrufe",
                 "users": "User"
+            },
+            "setup": {
+                "title": "Erste Schritte",
+                "progress": "{done} von {total} erledigt",
+                "hide": "Ausblenden",
+                "steps": {
+                    "commands": {
+                        "title": "Ersten Custom Command anlegen",
+                        "hint": "Zum Beispiel !discord oder !socials."
+                    },
+                    "moderation": {
+                        "title": "Moderation einschalten",
+                        "hint": "Filter gegen Spam, Caps und Copypasta, mit empfohlenen Werten."
+                    },
+                    "alerts": {
+                        "title": "Ein Event einrichten",
+                        "hint": "Susgeebot bedankt sich für Follows, Subs, Bits oder Raids."
+                    },
+                    "notifications": {
+                        "title": "Benachrichtigungen abonnieren",
+                        "hint": "Live-Meldungen von Streamern, Emote-Updates und mehr."
+                    },
+                    "emotes": {
+                        "title": "Susgeebot zum Emote-Editor machen",
+                        "hint": "Dann kann dein Chat Emotes hinzufügen und entfernen. Weiter unten unter Emotes."
+                    },
+                    "team": {
+                        "title": "Dein Team dazuholen",
+                        "hint": "Ambassadors dürfen dieses Dashboard mitbearbeiten. Weiter unten unter Ambassadors."
+                    }
+                }
             }
         },
         "settings": {

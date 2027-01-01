@@ -3749,6 +3749,37 @@
                 "description": "built-in a custom commands an de leschte {days} deeg. custom commands ginn eréischt zënter kuerzem gezielt.",
                 "calls": "Benotzungen",
                 "users": "Notzer"
+            },
+            "setup": {
+                "title": "éischt schrëtt",
+                "progress": "{done} vun {total} erleedegt",
+                "hide": "verstoppen",
+                "steps": {
+                    "commands": {
+                        "title": "däin éischte custom command uleeën",
+                        "hint": "zum beispill !discord oder !socials."
+                    },
+                    "moderation": {
+                        "title": "moderatioun uschalten",
+                        "hint": "filteren géint spam, caps a copypasta, mat recommandéierte wäerter."
+                    },
+                    "alerts": {
+                        "title": "en event ariichten",
+                        "hint": "Susgeebot seet merci fir follows, subs, bits oder raids."
+                    },
+                    "notifications": {
+                        "title": "benoriichtegungen abonnéieren",
+                        "hint": "live-meldunge vu streamer, emote-updates a méi."
+                    },
+                    "emotes": {
+                        "title": "Susgeebot zum emote-editor maachen",
+                        "hint": "da kann däi chat emotes dobäisetzen an ewechhuelen. méi ënnen ënner emotes."
+                    },
+                    "team": {
+                        "title": "däin team dobäihuelen",
+                        "hint": "ambassadeuren däerfen dësen dashboard mat dir beaarbechten. méi ënnen ënner ambassadeuren."
+                    }
+                }
             }
         },
         "settings": {
