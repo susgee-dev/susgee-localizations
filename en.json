@@ -3511,7 +3511,8 @@
                         "length": "Very long messages.",
                         "copypasta": "Sending the same message several times within an hour.",
                         "selfpromo": "Phrases like “follow my channel” or “f4f”."
-                    }
+                    },
+                    "recommended": "Reset to recommended"
                 },
                 "phrases": {
                     "title": "Blocked phrases",

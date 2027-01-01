@@ -3511,7 +3511,8 @@
                         "length": "Sehr lange Nachrichten.",
                         "copypasta": "Wer dieselbe Nachricht innert einer Stunde mehrmals schickt.",
                         "selfpromo": "Sätze wie „follow my channel“ oder „f4f“."
-                    }
+                    },
+                    "recommended": "Empfohlene Werte setzen"
                 },
                 "phrases": {
                     "title": "Gesperrte Phrasen",
